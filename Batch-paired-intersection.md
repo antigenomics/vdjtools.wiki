@@ -1,9 +1,13 @@
 ## Paired intersection of sample batch
 
+### Usage example
+
 ```
 java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.BatchIntersectPair \
 -S mitcr test_metadata.txt test_batch
 ```
+
+### Arguments
 
 ```-S mitcr``` indicates input data format as MiTCR
 
@@ -20,6 +24,17 @@ The option is followed by metadata filename, of the following structure
 
 columns after **sample_id** are treated as metadata entries, they are appended to input and could be used further
 
-# Tabular output
+### Tabular output
 
 **test_aa.txt** - a melted table for all unique sample pairs will be generated. It will hold sample ids, metadata fields for both samples in pair, and intersection statistics: number of intersected clonotypes, correlation of clonotype frequencies within intersection, etc.
+
+### Graphical output
+
+In order to visualize the intersection using sample clustering one should additionally call the plotting script,
+
+```
+java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.BatchIntersectPairPlot \
+-f group test_aa.txt test
+```  
+
+Here ```-f group``` specifies that group field of metadata should be used as factor for coloring in cluster visualization
