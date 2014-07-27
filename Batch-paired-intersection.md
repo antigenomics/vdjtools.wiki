@@ -38,4 +38,12 @@ java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.BatchI
 -f group test_aa.txt test
 ```  
 
-Here ```-f group``` specifies that group field of metadata should be used as factor for coloring in cluster visualization
+Here ```-f group``` specifies that group field of metadata should be used as factor for coloring in cluster visualization.
+
+**test_hcl.pdf** will contain hierarchical clustering of samples
+
+![hcl](http://i.imgur.com/ELTR1Gb.png)
+
+**test_mds.pdf** will contain sample scatterplot built using multidimensional scaling technique
+
+![mds](http://i.imgur.com/fZ2YAqv.png)
