@@ -19,6 +19,26 @@ The framework is currently capable of processing the output of the following TCR
 
 * [Batch paired intersection](https://github.com/mikessh/vdjtools/wiki/batch-paired-intersection)
 
+### Analysis of hypermutations
+
+* Building hypermutation graph
+
+* Hypermutation statistics
+
+### Analysis of sample diversity
+
+* Lower bound diversity estimates
+
+* Rarefaction
+
+### Misc
+
+* Basic statistics
+
+* IMGT data processing
+
+
+
 
 
 
