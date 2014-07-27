@@ -16,6 +16,7 @@ The framework is currently capable of processing the output of the following TCR
 ### Cross-analysis of RepSeq samples
 
 [Paired intersection](https://github.com/mikessh/vdjtools/wiki/Paired-intersection)
+[Batch paired intersection](https://github.com/mikessh/vdjtools/wiki/Paired-intersection-batch)
 
 
 
