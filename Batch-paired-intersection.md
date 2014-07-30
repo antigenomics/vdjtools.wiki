@@ -1,5 +1,7 @@
 ## Paired intersection of sample batch
 
+aka all-vs-all intersection
+
 ### Usage example
 
 With metadata
