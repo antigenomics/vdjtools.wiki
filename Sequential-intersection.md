@@ -6,14 +6,14 @@ With metadata
 
 ```
 java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.IntersectSequential \
--c 100 -S simple -a -p -m metadata.txt out
+-c 100 -S mitcr -a -p -m metadata.txt out
 ```
 
 With file list
 
 ```
 java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.IntersectSequential \
--c 100 -S simple -a -p -t [-10,-0.5,4,10] sample1.txt sample2.txt sample3.txt sample4.txt out
+-c 100 -S mitcr -a -p -t [-10,-0.5,4,10] sample1.txt sample2.txt sample3.txt sample4.txt out
 ```
 
 ### Arguments
@@ -34,7 +34,9 @@ Those arguments should be followed by at least three sample file names and outpu
 
 ### Tabular output
 
-* "out_seq_summary.txt" holding general info on intersection: number of intersected clonotypes, correlation of clonotype frequencies within intersection, etc
+* "out_seq_summary.txt" holding general info on intersection for i-th and i+1-th samples: number of intersected clonotypes, correlation of clonotype frequencies within intersection, etc
+
+* "out_seq_summary_all.txt" same as above, but for all samples
 
 * "out_seq_collapsed.txt" holding collapsed time course for clonotype frequency table, only clonotypes detected in two or more sequential samples are shown
 
