@@ -31,3 +31,21 @@ java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.Inters
 ```-p``` option turns on plotting
 
 Those arguments should be followed by at least three sample file names and output prefix ("out") if ```-m``` is not specified, or output prefix only otherwise.
+
+### Tabular output
+
+* "out_seq_summary.txt" holding general info on intersection: number of intersected clonotypes, correlation of clonotype frequencies within intersection, etc
+
+* "out_seq_collapsed.txt" holding collapsed time course for clonotype frequency table, only clonotypes detected in two or more sequential samples are shown
+
+* "out_seq_table.txt" holding full time course for clonotype frequency table, only clonotypes detected in two or more sequential samples are shown
+
+### Graphical output
+
+* "out_seq_stackplot.pdf" stack area plot that displays the dynamic of top 100 clonotypes. Clonotype labels at corresponding peak positions are displayed.
+
+![stack](http://i.imgur.com/rXEGngj.png)
+
+* "out_seq_heatmap.pdf" a heatmap of all-versus-all sample intersection. Samples are ordered according to their timing
+
+![area](http://i.imgur.com/MGDRQwW.png)
