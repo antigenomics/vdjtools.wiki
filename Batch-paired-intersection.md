@@ -36,17 +36,17 @@ In order to visualize the intersection using sample clustering one should additi
 
 ```
 java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.BatchIntersectPairPlot \
--f col -m F test_aa.txt test
+-f col -m F out_batch_aa.txt out_clust
 ```  
 
-Here ```-f col``` specifies that "col" field of metadata should be used as factor for coloring in cluster visualization. If "col" is numeric or semi-numeric with at least 3 numeric values, gradient coloring will be applied, otherwise a discrete color set based on factor values will be used.
+Here the ```-f col``` specifies that "col" field of metadata should be used as factor for coloring in cluster visualization. If "col" is numeric or semi-numeric with at least 3 numeric values, gradient coloring will be applied, otherwise a discrete color set based on factor values will be used.
 
 The metric used for sample clustering is specified by ```-m``` argument, it could be overlap frequency (```F```), overlap diversity (```D```) or correlation within overlap (```R```)
 
-**test_hcl.pdf** will contain hierarchical clustering of samples
+**out_clust_hcl.pdf** will contain hierarchical clustering of samples
 
-![hcl](http://i.imgur.com/n4Npelv.png?1)
+![hcl](http://i.imgur.com/n4Npelv.png?1) ![hcl2](http://i.imgur.com/tfu32vC.png)
 
-**test_mds.pdf** will contain sample scatterplot built using multidimensional scaling technique
+**out_clust_mds.pdf** will contain sample scatterplot built using multidimensional scaling technique
 
-![mds](http://i.imgur.com/fZ2YAqv.png)
+![mds](http://i.imgur.com/mpzn0ri.png?1)
