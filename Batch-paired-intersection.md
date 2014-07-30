@@ -45,7 +45,7 @@ The metric used for sample clustering is specified by ```-m``` argument, it coul
 
 **out_clust_hcl.pdf** will contain hierarchical clustering of samples
 
-![hcl](http://i.imgur.com/n4Npelv.png?1) ![hcl2](http://i.imgur.com/tfu32vC.png)
+![hcl2](http://i.imgur.com/tfu32vC.png?1) ![hcl](http://i.imgur.com/n4Npelv.png?1)
 
 **out_clust_mds.pdf** will contain sample scatterplot built using multidimensional scaling technique
 
