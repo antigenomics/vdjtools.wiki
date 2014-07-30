@@ -9,6 +9,7 @@ The framework is currently capable of processing the output of the following TCR
 * MiTCR
 * MiGEC/CdrBlast
 * IgBlastWrapper
+* simple tab-delimited input also supported
 
 
 ## Usage examples
