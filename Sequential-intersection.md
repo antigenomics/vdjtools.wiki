@@ -1,0 +1,33 @@
+## Sequential intersection
+
+### Usage example
+
+With metadata
+
+```
+java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.IntersectSequential \
+-c 100 -S simple -a -p -m metadata.txt out
+```
+
+With file list
+
+```
+java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.IntersectSequential \
+-c 100 -S simple -a -p -t [-10,-0.5,4,10] sample1.txt sample2.txt sample3.txt sample4.txt out
+```
+
+### Arguments
+
+```-S mitcr``` indicates input data format as MiTCR
+
+```-m metadata.txt``` points to metadata table in tab-delimited format. Metadata table must contain a header and first two columns should specify file names and sample ids respectively. The table should also contain a 'time' column.
+
+```-t [t1,t2,t3,...]``` argument specifies time points in case no metadata is provided.
+
+```-c 100``` indicates that top 100 clonotypes should be subject to additional analyzed. In this case a table joint table for top 100 clonotypes appearing in at least two sequential samples will be generated, as well as corresponding stack area plot. All clonotypes below top are 100 collapsed. 
+
+```-a``` indicates that additional intersection of all-versus-all should be performed. In this case intersection heatmaps will be generated.
+
+```-p``` option turns on plotting
+
+Those arguments should be followed by at least three sample file names and output prefix ("out") if ```-m``` is not specified, or output prefix only otherwise.
