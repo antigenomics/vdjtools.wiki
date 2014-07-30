@@ -13,7 +13,7 @@ With file list
 
 ```
 java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.IntersectSequential \
--c 100 -S mitcr -a -p -t [-10,-0.5,4,10] sample1.txt sample2.txt sample3.txt sample4.txt out
+-c 100 -S mitcr -a -p -t [-10,-0.5,4,10] sample1.txt sample2.txt sample3.txt sample4.txt out_seq
 ```
 
 ### Arguments
@@ -30,7 +30,7 @@ java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.Inters
 
 ```-p``` option turns on plotting
 
-Those arguments should be followed by at least three sample file names and output prefix ("out") if ```-m``` is not specified, or output prefix only otherwise.
+Those arguments should be followed by at least three sample file names and output prefix ("out_seq") if ```-m``` is not specified, or output prefix only otherwise.
 
 ### Tabular output
 
