@@ -1,4 +1,6 @@
-## Sequential intersection aka Repertoire time course
+## Sequential intersection
+
+aka Repertoire time course
 
 ### Usage example
 
