@@ -19,6 +19,8 @@ The framework is currently capable of processing the output of the following TCR
 
 * [Batch paired intersection](https://github.com/mikessh/vdjtools/wiki/batch-paired-intersection)
 
+* [Sequential intersection](https://github.com/mikessh/vdjtools/wiki/sequential-intersection)
+
 ### Analysis of hypermutations
 
 * Building hypermutation graph
