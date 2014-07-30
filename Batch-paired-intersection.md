@@ -2,32 +2,33 @@
 
 ### Usage example
 
+With metadata
+
 ```
 java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.BatchIntersectPair \
--S mitcr test_metadata.txt test_batch
+-S mitcr -m metadata.txt out_batch
+```
+
+With sample list
+
+```
+java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.BatchIntersectPair \
+-S mitcr sample1.txt sample2.txt sample3.txt out_batch
 ```
 
 ### Arguments
 
 ```-S mitcr``` indicates input data format as MiTCR
 
-By default intersection is performed via amino acid matching of CDR3 regions, one could specify multiple intersection modes using ```-I``` option, e.g. ```-I nt,aa,ntV,aa!nt```
+By default intersection is performed via amino acid matching of CDR3 regions, one could specify multiple intersection modes using ```-i``` option, e.g. ```-i nt,aa,ntV,aa!nt```
 
-The option is followed by metadata filename, of the following structure
+```-m metadata.txt``` points to metadata table in tab-delimited format. See [metadata](https://github.com/mikessh/vdjtools/wiki/Metadata) section for details. Metadata columns will be appended to output tables to facilitate further analysis.
 
-| #file_name   | sample_id | group | ...
-|--------------|-----------|-------|----
-| sample_1.txt | sample_1  | 1     | ...
-| sample_2.txt | sample_2  | 1     | ...
-| sample_3.txt | sample_3  | 2     | ...
-| sample_4.txt | sample_4  | 3     | ...
-| ...          | ...       | ...   | ...
-
-columns after **sample_id** are treated as metadata entries, they are appended to input and could be used further
+Those arguments should be followed by at least three sample file names and output prefix ("out_batch") if ```-m``` is not specified, or output prefix only otherwise.
 
 ### Tabular output
 
-**test_aa.txt** - a melted table for all unique sample pairs will be generated. It will hold sample ids, metadata fields for both samples in pair, and intersection statistics: number of intersected clonotypes, correlation of clonotype frequencies within intersection, etc.
+**out_batch_aa.txt** - a melted table for all unique sample pairs will be generated. It will hold sample ids, metadata fields for both samples in pair, and intersection statistics: number of intersected clonotypes, correlation of clonotype frequencies within intersection, etc.
 
 ### Graphical output
 
@@ -35,14 +36,16 @@ In order to visualize the intersection using sample clustering one should additi
 
 ```
 java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.BatchIntersectPairPlot \
--f group test_aa.txt test
+-f col -m F test_aa.txt test
 ```  
 
-Here ```-f group``` specifies that group field of metadata should be used as factor for coloring in cluster visualization.
+Here ```-f col``` specifies that "col" field of metadata should be used as factor for coloring in cluster visualization. If "col" is numeric or semi-numeric with at least 3 numeric values, gradient coloring will be applied, otherwise a discrete color set based on factor values will be used.
+
+The metric used for sample clustering is specified by ```-m``` argument, it could be overlap frequency (```F```), overlap diversity (```D```) or correlation within overlap (```R```)
 
 **test_hcl.pdf** will contain hierarchical clustering of samples
 
-![hcl](http://i.imgur.com/ELTR1Gb.png)
+![hcl](http://i.imgur.com/n4Npelv.png?1)
 
 **test_mds.pdf** will contain sample scatterplot built using multidimensional scaling technique
 
