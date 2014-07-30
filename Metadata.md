@@ -16,8 +16,8 @@ The rules are:
 
 * Header is mandatory, first two columns should be named **file_name** and **sample_id**. Names of the remaining columns will be later used to specify metadata variable name
 
-* First two columns should contain file name (absolute path or relative path to directory from where VDJtools is called) and sample id respectively. Sample IDs should be unique. 
+* First two columns should contain file name (absolute path or relative path to directory from where VDJtools is called) and sample id respectively. Sample IDs should be unique 
 
-* Columns after **sample_id** are treated as metadata entries, they are appended to various output tables. There are also several cases when info from metadata is used during execution, e.g.
+* Columns after **sample_id** are treated as metadata entries, they are appended to various output tables. There are also several cases when info from metadata is used during execution:
 
-> **time** column is used to specify time points in SequentialIntersection
+    > The **time** column is used to specify time points in sequential intersection
