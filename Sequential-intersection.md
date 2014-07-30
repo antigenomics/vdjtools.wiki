@@ -20,7 +20,7 @@ java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.Inters
 
 ```-S mitcr``` indicates input data format as MiTCR
 
-```-m metadata.txt``` points to metadata table in tab-delimited format. Metadata table must contain a header and first two columns should specify file names and sample ids respectively. The table should also contain a 'time' column.
+```-m metadata.txt``` points to metadata table in tab-delimited format. See [metadata](https://github.com/mikessh/vdjtools/wiki/Metadata) section for details. The table should also contain a 'time' column.
 
 ```-t [t1,t2,t3,...]``` argument specifies time points in case no metadata is provided.
 
