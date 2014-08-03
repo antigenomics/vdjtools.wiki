@@ -22,7 +22,7 @@ The framework is currently capable of processing the output of the following TCR
 
 * [Sequential intersection](https://github.com/mikessh/vdjtools/wiki/sequential-intersection)
 
-* Apply sample as filter
+* Intersect/subtract a sample from sample collection
 
 * Decontamination
 
