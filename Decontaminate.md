@@ -1,6 +1,6 @@
 ## Remove cross-sample contamination
 
-DNA contamination can occur at library prep stage or during solid phase of Illumina sequencing. Those could result in artificial shared clonotypes for samples sequenced on the same lane. If no sophisticated method to like paired-end barcoding is applied, it is highly recommended to filter those before performing any kind of cross-sample analysis. 
+DNA contamination can occur at library prep stage or during solid phase of Illumina sequencing. Those could result in artificial shared clonotypes for samples sequenced on the same lane. If no sophisticated method to like paired-end barcoding is applied, it is highly recommended to filter those before performing any kind of cross-sample analysis. Clonotypes are intersected according to their CDR3 sequence and Variable segment allele
 
 ### Usage example
 
