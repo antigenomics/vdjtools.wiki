@@ -22,9 +22,9 @@ The framework is currently capable of processing the output of the following TCR
 
 * [Sequential intersection](https://github.com/mikessh/vdjtools/wiki/sequential-intersection)
 
-* Intersect/subtract a sample from sample collection
+* [Intersect/subtract a sample from sample collection](https://github.com/mikessh/vdjtools/wiki/apply-sample-as-filter)
 
-* Decontamination
+* [Decontamination](https://github.com/mikessh/vdjtools/wiki/decontamination)
 
 ### Analysis of hypermutations
 
