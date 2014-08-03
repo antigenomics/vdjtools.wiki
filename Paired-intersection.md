@@ -4,7 +4,7 @@
 
 ```
 java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.IntersectPair \
--S mitcr -c 100 -p A5-S23.txt A6-I202ob.txt test_pair
+-S mitcr -c 100 -p A5-S23.txt A6-I202ob.txt out_pair
 ```
 
 ### Arguments
@@ -15,22 +15,22 @@ java -cp vdjtools-1.0-SNAPSHOT.jar com.antigenomics.vdjtools.intersection.Inters
 
 ```-p``` option turns on plotting
 
-Those arguments are followed by two sample file names and output prefix ("test_pair")
+Those arguments are followed by two sample file names and output prefix ("out_pair")
 
 ### Tabular output
 
-* "test_pair_summary.txt" holding general info on intersection: number of intersected clonotypes, correlation of clonotype frequencies within intersection, etc
+* "out_pair_summary.txt" holding general info on intersection: number of intersected clonotypes, correlation of clonotype frequencies within intersection, etc
 
-* "test_pair_collapsed.txt" holding collapsed joint clonotype frequency table for two samples
+* "out_pair_collapsed.txt" holding collapsed joint clonotype frequency table for two samples
 
-* "test_pair_table.txt" holding full joint clonotype frequency table for two samples
+* "out_pair_table.txt" holding full joint clonotype frequency table for two samples
 
 ### Graphical output
 
-* "test_pair_scatter.pdf" with a scatterplot for intersected clonotypes and whole-sample marginal distributions. Note that both point size and marginal distributions are weighted by clonotype frequency
+* "out_pair_scatter.pdf" with a scatterplot for intersected clonotypes and whole-sample marginal distributions. Note that both point size and marginal distributions are weighted by clonotype frequency
 
 ![scatter](http://i.imgur.com/nR3PiF4.png)
 
-* "test_pair_difference.pdf" a stacked area plot visualizing difference between clonotype abundances in sample pair for top 100 clonotypes
+* "out_pair_difference.pdf" a stacked area plot visualizing difference between clonotype abundances in sample pair for top 100 clonotypes
 
 ![area](http://i.imgur.com/qkbXxOr.png)
