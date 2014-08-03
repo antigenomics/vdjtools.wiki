@@ -1,6 +1,6 @@
 ## Sequential intersection
 
-aka Repertoire time course
+aka Repertoire time course. Samples are first sorted by their timing, only clonotypes seen in two consequent samples are reported. Clonotypes are intersected according to their CDR3 sequence and Variable segment allele
 
 ### Usage example
 
