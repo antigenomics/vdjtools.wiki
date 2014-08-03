@@ -24,7 +24,7 @@ The framework is currently capable of processing the output of the following TCR
 
 * [Intersect/subtract a sample from sample collection](https://github.com/mikessh/vdjtools/wiki/apply-sample-as-filter)
 
-* [Decontamination](https://github.com/mikessh/vdjtools/wiki/decontamination)
+* [Remove cross-sample contamiantion](https://github.com/mikessh/vdjtools/wiki/decontamination)
 
 ### Analysis of hypermutations
 
