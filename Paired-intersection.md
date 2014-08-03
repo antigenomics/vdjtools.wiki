@@ -1,5 +1,7 @@
 ## Paired intersection
 
+Reports basic intersection of two samples. Clonotypes are intersected according to their CDR3 sequence and Variable segment allele
+
 ### Usage example
 
 ```
