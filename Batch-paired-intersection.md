@@ -1,6 +1,6 @@
 ## Paired intersection of sample batch
 
-aka all-vs-all intersection
+aka all-vs-all intersection. Clonotypes are intersected according to pre-defined criteria, e.g. CDR3 sequence and Variable segment allele or CDR3 amino acid sequence.
 
 ### Usage example
 
