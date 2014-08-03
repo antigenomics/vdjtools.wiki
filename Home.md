@@ -22,6 +22,10 @@ The framework is currently capable of processing the output of the following TCR
 
 * [Sequential intersection](https://github.com/mikessh/vdjtools/wiki/sequential-intersection)
 
+* Apply sample as filter
+
+* Decontamination
+
 ### Analysis of hypermutations
 
 * Building hypermutation graph
