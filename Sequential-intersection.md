@@ -52,7 +52,7 @@ Those arguments should be followed by at least three sample file names and outpu
 
 * "out_seq_heatcourse.pdf" a conventional heatmap (microarray style) of top 100 clonotypes. Rationale is that the stackplot could be sometimes misleading and difficult to interpret, e.g. when one is interested in behavior of individual clonotypes.
 
-![stack](http://i.imgur.com/VjcMwEM.png)
+![stack](http://i.imgur.com/NS9vEx0.png)
 
 * "out_seq_simmap.pdf" a similarity map based on all-versus-all sample intersection. Samples are ordered according to their timing
 
