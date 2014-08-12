@@ -46,10 +46,14 @@ Those arguments should be followed by at least three sample file names and outpu
 
 ### Graphical output
 
-* "out_seq_stackplot.pdf" stack area plot that displays the dynamic of top 100 clonotypes. Clonotype labels at corresponding peak positions are displayed.
+* "out_seq_stackplot.pdf" stack area plot that displays the dynamic of top 100 clonotypes. Useful to spot repertoire expansion/contraction following external stimuli. Clonotype labels are displayed at corresponding peak positions.
 
 ![stack](http://i.imgur.com/rXEGngj.png)
 
-* "out_seq_heatmap.pdf" a heatmap of all-versus-all sample intersection. Samples are ordered according to their timing
+* "out_seq_heatcourse.pdf" a conventional heatmap (microarray style) of top 100 clonotypes. Rationale is that the stackplot could be sometimes misleading and difficult to interpret, e.g. when one is interested in behavior of individual clonotypes.
+
+![stack](http://i.imgur.com/s9LyLhs.png)
+
+* "out_seq_simmap.pdf" a similarity map based on all-versus-all sample intersection. Samples are ordered according to their timing
 
 ![area](http://i.imgur.com/MGDRQwW.png)
