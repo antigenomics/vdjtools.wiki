@@ -1,5 +1,7 @@
 ## Intersect/subtract a sample from sample collection
 
+Retains/filters out all clonotypes found in a given sample (S) from other samples. Useful when S contains some specific cells of interest e.g. tumor-infiltrating T-cells or sorted tetramer+ T-cells.
+
 ### Usage example
 
 ```
