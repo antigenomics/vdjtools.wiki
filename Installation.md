@@ -34,3 +34,19 @@ This would also print the list of required R modules, so in case Rinstall fails,
 ***
 
 ## Compiling from source
+
+VDJtools package could be compiled from source code using [Apache Maven](http://maven.apache.org/).
+
+The only dependency that needs to be manually installed is [VDJdb](https://github.com/mikessh/vdjdb), used for clonotype annotation purposes:
+```
+git clone https://github.com/mikessh/vdjdb.git
+cd vdjdb
+mvn clean install
+```
+Then proceed with compiling VDJtools itself:
+```
+git clone https://github.com/mikessh/vdjtools.git
+cd vdjtools
+mvn clean install
+```
+Binaries could then be found at ```vdjtools/target/``` directory
