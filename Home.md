@@ -11,7 +11,7 @@ The framework is currently capable of processing the output of the following TCR
 * IgBlastWrapper
 * simple tab-delimited input also supported
 
-![alt text](images/workflow.png)
+![[/images/workflow.png]]
 
 ## Usage examples
 
