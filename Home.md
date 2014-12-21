@@ -29,5 +29,10 @@ As well as a simple tab-delimited file, see [Input](https://github.com/mikessh/v
 **NOTE:**
 > In theory the output of most RepSeq software could be collapsed to clonotype abundance tables. However, it is quite painful to develop a parser for each of those software, moreover it would be more technically appropriate to implement it at the RepSeq processing software side. Therefore I've only focused on developing a wrapper for IgBlast, which provides very accurate V-(D)-J alignments. Any contributions on this [issue](https://github.com/mikessh/vdjtools/issues/13) are welcome!
 
+# Future directions
 
-
+* Adding support for a comprehensive antibody repertoire analysis
+   * Hypermutation statistics
+   * Clonotype graphs
+* Working with CDR3 amino acid sequence motifs
+   * Implementation of PWM analysis framework
