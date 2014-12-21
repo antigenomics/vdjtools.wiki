@@ -4,6 +4,10 @@ VDJtools is an open-source Java/Groovy-based framework designed to facilitate an
 
 During my experience with RepSeq data analysis I've found myself surrounded by an overwhelming number in-house scripts and was re-inventing the bicycle too many times. Therefore I've decided to organize those scripts that are (presumably) of most use into a library that could be easily maintained, distributed and executed.
 
+# Features and workflow
+
+[[/images/workflow.png]]
+
 # Prerequisites
 
 ## Installation
@@ -24,10 +28,6 @@ As well as a simple tab-delimited file, see [Input](https://github.com/mikessh/v
 
 **NOTE:**
 > In theory the output of most RepSeq software could be collapsed to clonotype abundance tables. However, it is quite painful to develop a parser for each of those software, moreover it would be more technically appropriate to implement it at the RepSeq processing software side. Therefore I've only focused on developing a wrapper for IgBlast, which provides very accurate V-(D)-J alignments. Any contributions on this [issue](https://github.com/mikessh/vdjtools/issues/13) are welcome!
-
-# Features and workflow
-
-[[/images/workflow.png]]
 
 
 
