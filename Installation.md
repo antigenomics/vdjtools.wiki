@@ -1,0 +1,34 @@
+## Binaries
+
+### Core package
+
+First make sure that Java Runtime Environment (JRE) v1.7+, available [here](http://www.oracle.com/technetwork/java/javase/downloads/java-se-jre-7-download-432155.html), is installed on your system. Then download and unpack the binaries from the [latest release](https://github.com/mikessh/vdjtools/releases/latest).
+
+The program is then run by executing the following line 
+```
+java -jar vdjtools-X.X.X.jar
+```
+where ```X.X.X``` stands for the latest VDJtools version. This will bring up the list of available routines. To see the details (parameters, etc) for a specific routine execute
+```
+java -jar vdjtools-X.X.X.jar RoutineName -h
+```
+Additional argument (```-Xmx```) that sets the memory limit for Java Virtual Machine should be set for most cases. For example,
+```
+java -Xmx16G -jar vdjtools-X.X.X.jar RoutineName [arguments]
+```
+
+### Plotting routines
+
+All plotting in VDJtools framework is performed via running R scripts. Therefore one needs to install [R](http://www.r-project.org/) programming language and make sure that the 
+```
+Rscript --version
+```
+runs successfully. All R scripts were tested under R version 3.1.0.
+
+Then install all dependencies using 
+```
+java -jar vdjtools-X.X.X.jar Rinstall
+```
+This would also print the list of required R modules, so in case Rinstall fails, they could be later installed manually.
+
+## Compiling from source
