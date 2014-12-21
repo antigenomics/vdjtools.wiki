@@ -31,4 +31,6 @@ java -jar vdjtools-X.X.X.jar Rinstall
 ```
 This would also print the list of required R modules, so in case Rinstall fails, they could be later installed manually.
 
+***
+
 ## Compiling from source
