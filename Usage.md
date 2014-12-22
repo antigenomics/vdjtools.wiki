@@ -27,7 +27,7 @@ Output prefix could be either an output directory name (if ended with ```/```) o
 
 ## Usage examples
 
-There are several data bundles and shell scripts that cover most of VDJtools usage scenarios
+There are several data bundles and shell scripts that cover most of VDJtools usage scenarios. Those contain a folder with clonotype abundance tables, a metadata file and a shell script (```run.sh```) that contains a line-by-line execution of various VDJtools routines. The user should modify the shell script to ensure that ```$VDJTOOLS``` variable points to executable JAR file.
 
 ### Aging
 
