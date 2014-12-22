@@ -1,4 +1,4 @@
-## Binaries
+## Installing binaries
 
 ### Core package
 
