@@ -26,8 +26,6 @@ VDJtools could be run on most of commodity hardware setups and is optimized to t
 
 ### Input
 
-### Input
-
 The framework is currently capable to analyze the output of the following V-(D)-J junction mapping software:
 
 * [MiTCR](http://mitcr.milaboratory.com/)
