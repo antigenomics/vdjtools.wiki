@@ -1,0 +1,24 @@
+## Command line usage
+
+General way to execute VDJtools [routines](https://github.com/mikessh/vdjtools/wiki/Modules) would be the following,
+
+```
+java -Xmx16G -jar vdjtools-X.X.X.jar RoutineName [arguments] -S software -m metadata.txt output/prefix
+```
+
+Here ```-S software``` argument specifies the input [format](https://github.com/mikessh/vdjtools/wiki/Formats) type.
+
+The ```-m metadata.txt``` specifies [metadata](https://github.com/mikessh/vdjtools/wiki/Metadata) file containing relative sample paths, sample names and any other information that could be used later.
+
+Alternatively, ```-m``` argument could be substituted with a space-separated list of files, e.g.
+
+```
+java -Xmx16G -jar vdjtools-X.X.X.jar RoutineName -S software sample1.txt[.gz] sample2.txt[.gz] ... output/prefix
+```
+
+Whether not explicitly used (such as in *BatchIntersectPairPlot* routine) and applicable, plotting is turned on with ```-p``` argument.
+
+Output prefix could be either an output directory name (if ended with ```/```) or an output file prefix, which would be appended with an intuitive suffix and extension.
+
+**Note on memory usage:**
+> Some routines could be memory demanding, especially when running sample intersection routines with many large (~1,000,000 clonotypes) datasets. In this case Java Virtual Machine (JVM) could drop with ```java.lang.OutOfMemoryError: Java heap space``` exception. The memory limit for JVM is set manually using ```-Xmx?G``` parameter. Setting this parameter to 20-60Gb of memory should be enough for most purposes, e.g. 100 samples with 500,000 clonotypes on average.
