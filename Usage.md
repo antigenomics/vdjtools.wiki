@@ -26,3 +26,17 @@ Output prefix could be either an output directory name (if ended with ```/```) o
 ***
 
 ## Usage examples
+
+There are several data bundles and shell scripts that cover most of VDJtools usage scenarios
+
+### Aging
+
+lite bundle
+
+### HSCT
+
+Hematopoietic stem cell transfer is a great model for clonotype tracking
+
+### MS
+
+A usage example involving multiple sclerosis study will be here when the VDJtools paper is published :)
