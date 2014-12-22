@@ -31,6 +31,8 @@ As well as a simple tab-delimited file, see [Input](https://github.com/mikessh/v
 
 ## Future directions
 
+* Developing better visualization for clonotype tracking for categorical case
+   * Visualizing a case with multiple samples/tissues/time-courses
 * Adding support for a comprehensive antibody repertoire analysis
    * Hypermutation statistics
    * Clonotype graphs
