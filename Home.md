@@ -22,7 +22,7 @@ Note that the graphical output requires [R](http://www.r-project.org/) programmi
 
 ### Hardware
 
-VDJtools could be run on most of commodity hardware setups and is optimized to take advantage of parallel computations. The pipeline was successfully stress-tested using ~70 samples containing repertoire snapshot of around 500,000 T-cells from human donors on a server having 2x Intel Xeon E5-1620 and 64 Gb RAM. 
+VDJtools could be run on most of commodity hardware setups and is optimized to take advantage of parallel computations. The pipeline was successfully stress-tested using ~70 diverse samples containing repertoire snapshot of around 500,000 human T-cells on a server having 2x Intel Xeon E5-1620 and 64 Gb RAM. 
 
 ### Input
 
