@@ -31,7 +31,7 @@ There are several data bundles and shell scripts that cover most of VDJtools usa
 
 ### Aging
 
-lite bundle
+The lite version of this bundle is provided in VDJtools repository [here](https://github.com/mikessh/vdjtools/tree/master/examples).
 
 ### HSCT
 
