@@ -40,7 +40,8 @@ As well as a simple tab-delimited file, see [Input](https://github.com/mikessh/v
 * Developing better visualization for clonotype tracking for categorical case
    * Visualizing a case with multiple samples/tissues/time-courses
 * Adding support for a comprehensive antibody repertoire analysis
-   * Hypermutation statistics
-   * Clonotype graphs
+   * Hypermutation statistics (substitution rates, etc)
+   * Reconstruction of B-cell clonal lineages
+   * Visualization of hypermutation graphs 
 * Working with CDR3 amino acid sequence motifs
    * Implementation of PWM analysis framework
