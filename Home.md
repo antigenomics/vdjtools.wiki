@@ -20,6 +20,12 @@ As the core framework is complied into Java&trade; bytecode, it could in theory 
 
 Note that the graphical output requires [R](http://www.r-project.org/) programming language and corresponding modules to be installed. See the [Installation](https://github.com/mikessh/vdjtools/wiki/Installation) section for details.
 
+### Hardware
+
+VDJtools could be run on most of commodity hardware setups and is optimized to take advantage of parallel computations. The pipeline was successfully stress-tested using ~70 samples containing repertoire snapshot of around 500,000 T-cells from human donors on a server having 2x Intel Xeon E5-1620 and 64 Gb RAM. 
+
+### Input
+
 ### Input
 
 The framework is currently capable to analyze the output of the following V-(D)-J junction mapping software:
