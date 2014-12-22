@@ -1,5 +1,6 @@
 # Table of contents
 * [Home](https://github.com/mikessh/vdjtools/wiki)
+   * [Introduction](https://github.com/mikessh/vdjtools/wiki#introduction)
 * [Installation](https://github.com/mikessh/vdjtools/wiki/Installation)
    * [Installing binaries](https://github.com/mikessh/vdjtools/wiki/Installation#installing-binaries)
    * [Compiling from source](https://github.com/mikessh/vdjtools/wiki/Installation#compiling-from-source)
