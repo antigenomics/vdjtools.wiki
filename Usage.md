@@ -22,3 +22,7 @@ Output prefix could be either an output directory name (if ended with ```/```) o
 
 **Note on memory usage:**
 > Some routines could be memory demanding, especially when running sample intersection routines with many large (~1,000,000 clonotypes) datasets. In this case Java Virtual Machine (JVM) could drop with ```java.lang.OutOfMemoryError: Java heap space``` exception. The memory limit for JVM is set manually using ```-Xmx?G``` parameter. Setting this parameter to 20-60Gb of memory should be enough for most purposes, e.g. 100 samples with 500,000 clonotypes on average.
+
+***
+
+## Usage examples
