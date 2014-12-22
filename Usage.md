@@ -3,7 +3,7 @@
 General way to execute VDJtools [routines](https://github.com/mikessh/vdjtools/wiki/Modules) would be the following,
 
 ```
-java -Xmx16G -jar vdjtools-X.X.X.jar RoutineName [arguments] -S software -m metadata.txt output/prefix
+java -Xmx16G -jar vdjtools.jar RoutineName [arguments] -S software -m metadata.txt output/prefix
 ```
 
 Here ```-S software``` argument specifies the input [format](https://github.com/mikessh/vdjtools/wiki/Formats) type.
@@ -13,7 +13,7 @@ The ```-m metadata.txt``` specifies [metadata](https://github.com/mikessh/vdjtoo
 Alternatively, ```-m``` argument could be substituted with a space-separated list of files, e.g.
 
 ```
-java -Xmx16G -jar vdjtools-X.X.X.jar RoutineName -S software sample1.txt[.gz] sample2.txt[.gz] ... output/prefix
+java -Xmx16G -jar vdjtools.jar RoutineName -S software sample1.txt[.gz] sample2.txt[.gz] ... output/prefix
 ```
 
 Whether not explicitly used (such as in *BatchIntersectPairPlot* routine) and applicable, plotting is turned on with ```-p``` argument.
