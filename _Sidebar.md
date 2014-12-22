@@ -2,6 +2,7 @@
 * [Home](https://github.com/mikessh/vdjtools/wiki)
 * [Installation](https://github.com/mikessh/vdjtools/wiki/Installation)
    * [Installing binaries](https://github.com/mikessh/vdjtools/wiki/Installation#installing-binaries)
+   * [Compiling from source](https://github.com/mikessh/vdjtools/wiki/Installation#compiling-from-source)
 * [Usage](https://github.com/mikessh/vdjtools/wiki/Usage)
    * [Examples](https://github.com/mikessh/vdjtools/wiki/Examples)
 * [Input](https://github.com/mikessh/vdjtools/wiki/Input)
