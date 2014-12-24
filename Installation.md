@@ -29,9 +29,12 @@ Then install all dependencies using
 ```
 java -jar vdjtools.jar Rinstall
 ```
-This would also print the list of required R modules, so in case Rinstall fails, they could be installed manually in R using
+This would also print the list of required R modules, so in case ```Rinstall``` fails, they could be installed manually. To skip the ```Rinstall``` step run the following command in R:
 ```R
-install.packages("package_name")
+install.packages(c("ggplot2","reshape2","grid",
+                   "ape","MASS","plotrix",
+                   "RColorBrewer","FField","reshape",
+                   "gplots","gridExtra","circlize"))
 ```
 
 ***
@@ -41,13 +44,13 @@ install.packages("package_name")
 VDJtools could be compiled from source code using [Apache Maven](http://maven.apache.org/).
 
 The only dependency that needs to be manually installed is [VDJdb](https://github.com/mikessh/vdjdb), used for clonotype annotation purposes:
-```
+```bash
 git clone https://github.com/mikessh/vdjdb.git
 cd vdjdb
 mvn clean install
 ```
 Then proceed with compiling VDJtools itself:
-```
+```bash
 git clone https://github.com/mikessh/vdjtools.git
 cd vdjtools
 mvn clean install
