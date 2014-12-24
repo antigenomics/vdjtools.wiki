@@ -25,7 +25,7 @@ Rscript --version
 ```
 runs successfully. All R scripts were tested under R version 3.1.0.
 
-Then install all dependencies using 
+Then install all dependencies to a local library automatically using 
 ```
 java -jar vdjtools.jar Rinstall
 ```
