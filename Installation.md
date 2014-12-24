@@ -29,7 +29,7 @@ Then install all dependencies using
 ```
 java -jar vdjtools.jar Rinstall
 ```
-This would also print the list of required R modules, so in case ```Rinstall``` fails, they could be installed manually. To skip the ```Rinstall``` step run the following command in R:
+This would also print the list of required R modules, so in case ```Rinstall``` fails, they could be installed manually. To skip this step run the following command in R:
 ```R
 install.packages(c("ggplot2","reshape2","grid",
                    "ape","MASS","plotrix",
