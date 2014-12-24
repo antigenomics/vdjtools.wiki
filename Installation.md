@@ -29,7 +29,10 @@ Then install all dependencies using
 ```
 java -jar vdjtools.jar Rinstall
 ```
-This would also print the list of required R modules, so in case Rinstall fails, they could be later installed manually.
+This would also print the list of required R modules, so in case Rinstall fails, they could be installed manually in R using
+```R
+install.packages("package_name")
+```
 
 ***
 
