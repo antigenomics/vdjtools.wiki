@@ -33,9 +33,40 @@ There are several data bundles and shell scripts that cover most of VDJtools usa
 
 [[/images/age-logo.jpg]]
 
-[[/images/age-vusage.png]]
+The aging experiment involving 39 healthy donors of various ages and both genders (see this [paper](http://www.jimmunol.org/cgi/pmidlookup?view=long&pmid=24510963) for details). The full dataset could be downloaded using this [link](), while the lite version is provided in VDJtools [repository](https://github.com/mikessh/vdjtools/tree/master/examples) for the sake of convenience. One can run the full set of analysis routines on this dataset by first setting the path to VDJtools executable jar and sample metadata:
+```bash
+VDJTOOLS="java -Xmx6G -jar ../../target/vdjtools-1.0-SNAPSHOT.jar" # assuming you compiled from source
+PARAMS="-S mitcr -m samples/metadata.txt" # the data was processed using MiTCR
+```
+and then running routines sequentially
+```bash
+# Basic
+$VDJTOOLS CalcBasicStats $PARAMS ./out/0
+$VDJTOOLS CalcSpectratype $PARAMS ./out/1
+# -p for plotting, -f specifies metadata column for coloring, -n tells that factor is continuous
+$VDJTOOLS CalcSegmentUsage $PARAMS -p -f age -n ./out/2
+# - the following routines run on a single sample
+$VDJTOOLS PlotFancySpectratype -S mitcr ./samples/A4-i125.txt.gz ./out/3
+$VDJTOOLS PlotSpectratypeV -S mitcr ./samples/A4-i125.txt.gz ./out/4
+$VDJTOOLS PlotFancyVJUsage -S mitcr ./samples/A4-i125.txt.gz ./out/5
 
-A lite version of this bundle is provided in VDJtools repository [here](https://github.com/mikessh/vdjtools/tree/master/examples).
+# Diversity
+$VDJTOOLS CalcDiversityStats $PARAMS ./out/6
+# -l specifies metadata column used as label
+$VDJTOOLS RarefactionPlot $PARAMS -f age -n -l sample.id ./out/7
+
+# Intersect
+$VDJTOOLS IntersectPair -S mitcr -c 100 -p ./samples/A4-i189.txt.gz ./samples/A4-i190.txt.gz ./out/8
+$VDJTOOLS BatchIntersectPair $PARAMS ./out/9
+$VDJTOOLS BatchIntersectPairPlot -f age -n -l sample.id ./out/9
+
+# Annotation
+# - you can use flexible filter for scanning dataset that accepts regexp and Groovy syntax, '__' marks the column in annotation database aka VDJdb
+$VDJTOOLS ScanDatabase $PARAMS -f --filter "__origin__=~/EBV/" ./out/10
+```
+
+
+[[/images/age-vusage.png]]
 
 ### HSCT
 
