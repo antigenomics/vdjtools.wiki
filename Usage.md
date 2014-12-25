@@ -76,16 +76,16 @@ Below is an example of ```CalcSegmentUsage``` graphical output:
 
 [[/images/age-vusage.png]]
 
-### HSCT
+### Hematopoietic stem cell transfer (HSCT)
 
 [[/images/hsct-logo.jpg]]
 
-Hematopoietic stem cell transfer is a great model for clonotype tracking
+HSCT is a great model for clonotype tracking and studying how the diversity of immune repertoire restores after stem cell transplant.
 
 [[/images/hsct-stackplot.png]]
 
-### MS
+### multiple sclerosis (MS)
 
 [[/images/ms-logo.jpg]]
 
-A usage example involving multiple sclerosis study will be here when the VDJtools paper is published :)
+A usage example involving MS study will be here when the VDJtools paper is published :)
