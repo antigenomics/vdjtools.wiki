@@ -62,12 +62,14 @@ $VDJTOOLS RarefactionPlot $PARAMS -f age -n -l sample.id ./out/7
 
 # Intersect
 $VDJTOOLS IntersectPair -S mitcr -c 100 -p ./samples/A4-i189.txt.gz ./samples/A4-i190.txt.gz ./out/8
+# computes various metrics characterizing divergence between repertoires
 $VDJTOOLS BatchIntersectPair $PARAMS ./out/9
-# plotting routine is separated from time-consuming batch intersection 
+# plotting routine is separated from time-consuming batch intersection
+# sample clustering is performed on this stage
 $VDJTOOLS BatchIntersectPairPlot -f age -n -l sample.id ./out/9
 
 # Annotation
-# you can use flexible filter for scanning dataset that accepts regexp and Groovy syntax, 
+# you can use flexible filter for scanning dataset that accepts regexp syntax, 
 # '__' marks the column in annotation database aka VDJdb
 $VDJTOOLS ScanDatabase $PARAMS -f --filter "__origin__=~/EBV/" ./out/10
 ```
@@ -99,10 +101,14 @@ $VDJTOOLS CalcDiversityStats $PARAMS ./out/3
 $VDJTOOLS RarefactionPlot $PARAMS -f time -n -l sample.id ./out/4
 
 # Intersect
+# this routine by default detects clonotypes that are present in 2 or more samples
+# and builds a time course for them
 $VDJTOOLS IntersectSequential $PARAMS -c 100 -p ./out/5
 
 # Annotation
-$VDJTOOLS ScanDatabase $PARAMS -f --filter "__origin__.contains('CMV')||__origin__.contains('EBV')" ./out/6
+# can also use Groovy/Java syntax in filter
+$VDJTOOLS ScanDatabase $PARAMS -f --filter \
+"__origin__.contains('CMV')||__origin__.contains('EBV')" ./out/6
 ```
 
 Rarefaction plot shows how repertoire diversity is lost and restored during post-HSCT period. The output of ```ScanDatabase``` displays that CMV- and EBV-specific clonotypes start to dominate in the repertoire. Stackplot showing time course for the abundance of top 100 clonotypes is displayed below:
