@@ -80,7 +80,32 @@ Below is an example of ```CalcSegmentUsage``` graphical output:
 
 [[/images/hsct-logo.jpg]]
 
-HSCT is a great model for clonotype tracking and studying how the diversity of immune repertoire restores after stem cell transplant.
+HSCT is a great model for clonotype tracking and studying how the diversity of immune repertoire restores following myeloablation. An example dataset with four time points is available in VDJtools [repository](https://github.com/mikessh/vdjtools/tree/master/examples).
+
+As the samples were built using various TCR analysis software, they were all formatted in the same way to preserve minimal necessary information (```simple``` format). Therefore parameters should be set as following:
+```bash
+PARAMS="-S simple -m samples/metadata.txt"
+```
+
+The following analysis routines are 
+```bash
+# Basic
+$VDJTOOLS CalcBasicStats $PARAMS ./out/0
+$VDJTOOLS CalcSpectratype $PARAMS ./out/1
+$VDJTOOLS CalcSegmentUsage $PARAMS -p -f time -n ./out/2
+
+# Diversity
+$VDJTOOLS CalcDiversityStats $PARAMS ./out/3
+$VDJTOOLS RarefactionPlot $PARAMS -f time -n -l sample.id ./out/4
+
+# Intersect
+$VDJTOOLS IntersectSequential $PARAMS -c 100 -p ./out/5
+
+# Annotation
+$VDJTOOLS ScanDatabase $PARAMS -f --filter "__origin__.contains('CMV')||__origin__.contains('EBV')" ./out/6
+```
+
+Rarefaction plot shows how repertoire diversity is lost and restored during post-HSCT period. The output of ```ScanDatabase``` displays that CMV- and EBV-specific clonotypes start to dominate in the repertoire. Stackplot showing time course for the abundance of top 100 clonotypes is displayed below:
 
 [[/images/hsct-stackplot.png]]
 
