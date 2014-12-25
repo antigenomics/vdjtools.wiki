@@ -10,6 +10,9 @@
 * [Usage](https://github.com/mikessh/vdjtools/wiki/Usage)
    * [Command line usage](https://github.com/mikessh/vdjtools/wiki/Usage#command-line-usage)
    * [Usage examples](https://github.com/mikessh/vdjtools/wiki/Usage#usage-examples)
+      * [Aging](https://github.com/mikessh/vdjtools/wiki/Usage#aging)
+      * [HSCT]
+      * [MS]
 * [Input](https://github.com/mikessh/vdjtools/wiki/Input)
    * [Formats](https://github.com/mikessh/vdjtools/wiki/Formats)
    * [Metadata](https://github.com/mikessh/vdjtools/wiki/Metadata)
