@@ -115,8 +115,8 @@ Rarefaction plot shows how repertoire diversity is lost and restored during post
 
 [[/images/hsct-stackplot.png]]
 
-### multiple sclerosis (MS)
+### Multiple sclerosis (MS)
 
 [[/images/ms-logo.jpg]]
 
-A usage example involving MS study will be here when the VDJtools paper is published :)
+A usage example involving MS study will appear here when the VDJtools paper is published :)
