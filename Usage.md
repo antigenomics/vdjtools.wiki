@@ -31,16 +31,22 @@ There are several data bundles and shell scripts that cover most of VDJtools usa
 
 ### Aging
 
+[[/images/age-logo.jpg]]
+
 [[/images/age-vusage.png]]
 
 A lite version of this bundle is provided in VDJtools repository [here](https://github.com/mikessh/vdjtools/tree/master/examples).
 
 ### HSCT
 
-[[/images/hsct-stackplot.png]]
+[[/images/hsct-logo.jpg]]
 
 Hematopoietic stem cell transfer is a great model for clonotype tracking
 
+[[/images/hsct-stackplot.png]]
+
 ### MS
+
+[[/images/ms-logo.jpg]]
 
 A usage example involving multiple sclerosis study will be here when the VDJtools paper is published :)
