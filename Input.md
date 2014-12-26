@@ -12,7 +12,7 @@ VDJtools supports input files in form of tab-delimited clonotype abundance table
 
 * CDR3 amino acid sequence
 
-   * In case of non-coding nucleotide sequences, the convention is to translate both starting from V segment and backwards from J segment up to the CDR3 middle point, producing sequence like ```CASSLAgg?TNEKFF``` where ```gg?``` marks the incomplete codon (MiGEC) or use ```~``` symbol (MiTCR).
+   * In case of non-coding nucleotide sequences, the convention is to translate both starting from V segment and backwards from J segment up to the CDR3 middle point, producing sequence like ```CASSLAgg?TNEKFF``` where ```gg?``` marks the incomplete codon (MiGEC). This could also be replaced by ```~``` symbol (MiTCR).
 
 Clonotype abundance data is provided in the following fields:
 
