@@ -28,15 +28,24 @@ VDJtools currently supports for output types with the following table layouts:
 
 The table should be started by **two header lines** (default MiTCR output stores processing options and version in the first line), which are skipped by VDJtools. Clonotypes are then listed one at a line. Fields marked as &lt;unused&gt; are skipped by VDJtools but are necessary for correct table layout.
 
-|column1|column2|column3                   |column4       |column5         |column6       
-|-------|-------|--------------------------|--------------|----------------|--------------
-|count  | freq  |CDR3nt                    |&lt;unused&gt;|CDR3aa          |&lt;unused&gt;
-| 84    |0.0084 |TGCGCCAGCAG...GAGCTGTTTTTT|.             |CASSQEGTGYSGELFF|.             
+|column1|column2|column3                   
+|-------|-------|--------------------------
+|count  | freq  |CDR3nt                    
+| 84    |0.0084 |TGCGCCAGCAG...GAGCTGTTTTTT
 
-|column7|column8       |column9|column10      |column11
-|-------|--------------|-------|--------------|-------
-|V      |&lt;unused&gt;|J      |&lt;unused&gt;|D
-|TRBV4-1|.             |TRBJ2-2|.             |TRBD1
+|column4       |column5       |column6         |column7          
+|--------------|--------------|----------------|--------------   
+|&lt;unused&gt;|&lt;unused&gt;|CDR3aa          |&lt;unused&gt;    
+|.             |.             |CASSQEGTGYSGELFF|.   
+
+|column8|column9       |column10|column11      |column12
+|-------|--------------|--------|--------------|-------
+|V      |&lt;unused&gt;|J       |&lt;unused&gt;|D
+|TRBV4-1|.             |TRBJ2-2 |.             |TRBD1
+
+|column13|column14|column15|column16
+|--------|--------|--------|--------
+|16      |18      |26      |31
 
 
  
