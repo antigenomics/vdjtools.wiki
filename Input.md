@@ -83,7 +83,7 @@ To use this input type execute VDJtools routines with ```-S igblast``` argument.
 
 ### Simple
 
-Simple format is a lightweight clonotype abundance table format that allows to use data that was generated with software not currently supported by VDJtools and in-house processed data.
+Simple format is a lightweight clonotype abundance table format that allows to use data that was generated with software not currently supported by VDJtools / in-house processed data / incomplete data.
 
 To use this input type execute VDJtools routines with ```-S simple``` argument.
  
