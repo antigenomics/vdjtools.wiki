@@ -52,6 +52,8 @@ Table example:
 |Vend    |Dstart  |Dend    |Jstart
 |16      |18      |26      |31
 
+To use this input type execute VDJtools routines with ```-S mitcr``` argument.
+
 ### MiGEC
 
 Default output of [MiGEC](https://github.com/mikessh/migec) software can be directly used with VDJtools. The table should start with a **single header line**. The table should have the following columns:
@@ -70,4 +72,12 @@ Default output of [MiGEC](https://github.com/mikessh/migec) software can be dire
 |--------------------------|---------------------------|--------------------------|---------------------------
 |Last V nucleotide position|First D nucleotide position|Last D nucleotide position|First J nucleotide position
 |10                        |.                          |.                         |31
+
+To use this input type execute VDJtools routines with ```-S migec``` argument.
+
+### IgBlast
+
+As IgBlast doesn't provide means for clonotype abundance table generation, I wrote a small wrapper to handle this task (see [IgBlastWrapper](https://github.com/mikessh/igblastwrp) repository).
+
+To use this input type execute VDJtools routines with ```-S igblast``` argument.
  
