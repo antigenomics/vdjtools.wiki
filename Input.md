@@ -20,6 +20,10 @@ Clonotype **abundance** data is provided in the following fields:
 
 * *Frequency*: the share of clonotype in the sample. While seemingly redundant, this property is left for compatibility with cases when the sample represents a subset of another one, e.g. clonotypes from PBMCs filtered by intersection with lymph node clonotypes.
 
+The following fields are optional, but are used for computing various statistics and visualization:
+
+* *Vend*, *Dstart*, *Dend* and *Jstart* - marking V, D and J segment boundaries within CDR3 nucleotide sequence
+
 ### Formats
 
 VDJtools currently supports for output types with the following table layouts:
