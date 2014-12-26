@@ -16,6 +16,7 @@
 * [Input](https://github.com/mikessh/vdjtools/wiki/Input)
    * [Formats](https://github.com/mikessh/vdjtools/wiki/Input#formats)
       * [MiTCR](https://github.com/mikessh/vdjtools/wiki/Input#mitcr)
+      * [MiGEC](https://github.com/mikessh/vdjtools/wiki/Input#migec)
    * [Metadata](https://github.com/mikessh/vdjtools/wiki/Metadata)
 * [Analysis modules](https://github.com/mikessh/vdjtools/wiki/Modules)
    * [Basic](https://github.com/mikessh/vdjtools/wiki/Basic)
