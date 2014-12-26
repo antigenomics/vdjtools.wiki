@@ -80,4 +80,10 @@ To use this input type execute VDJtools routines with ```-S migec``` argument.
 As IgBlast doesn't provide means for clonotype abundance table generation, I wrote a small wrapper to handle this task (see [IgBlastWrapper](https://github.com/mikessh/igblastwrp) repository).
 
 To use this input type execute VDJtools routines with ```-S igblast``` argument.
+
+### Simple
+
+Simple format is a lightweight clonotype abundance table format that allows to use data that was generated with software not currently supported by VDJtools and in-house processed data.
+
+To use this input type execute VDJtools routines with ```-S simple``` argument.
  
