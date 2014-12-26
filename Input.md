@@ -28,9 +28,11 @@ The following fields are optional, but are used for computing various statistics
 
 VDJtools currently supports for output types with the following table layouts:
 
-**MiTCR**
+#### MiTCR
 
-The table should be started by **two header lines** (default MiTCR output stores processing options and version in the first line), which are skipped by VDJtools. Clonotypes are then listed one at a line. Fields marked as &lt;unused&gt; are skipped by VDJtools but are necessary for correct table layout.
+Output from [MiTCR](mitcr.milaboratory.com) can be used without any pre-processing. The table should be started by **two header lines** (default MiTCR output stores processing options and version in the first line), which are skipped by VDJtools. Clonotypes are then listed one at a line. Fields marked as &lt;unused&gt; are skipped by VDJtools but are necessary for correct table layout.
+
+Table example:
 
 |column1|column2|column3                   
 |-------|-------|--------------------------
