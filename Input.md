@@ -1,6 +1,6 @@
 ## Input
 
-VDJtools supports input files in form of tab-delimited clonotype abundance tables. To fully characterize a clonotype, the following fields are required:
+VDJtools supports input files in form of tab-delimited clonotype abundance tables. To fully characterize a **clonotype**, the following fields are required:
 
 * Variable (V) segment name
 
@@ -12,7 +12,9 @@ VDJtools supports input files in form of tab-delimited clonotype abundance table
 
 * CDR3 amino acid sequence
 
-   * In case of non-coding nucleotide sequences, the convention is to translate both starting from V segment and backwards from J segment up to the CDR3 middle point, producing sequence like **CASSLAgg?TNEKFF** where **gg?** marks the incomplete codon (MiGEC) or use **~** symbol (MiTCR).
+   * In case of non-coding nucleotide sequences, the convention is to translate both starting from V segment and backwards from J segment up to the CDR3 middle point, producing sequence like ```CASSLAgg?TNEKFF``` where ```gg?``` marks the incomplete codon (MiGEC) or use ```~``` symbol (MiTCR).
+
+Clonotype abundance data is provided in the following fields:
 
 * Clonotype count: number of reads or cDNA/DNA molecules in case [UMIs](https://github.com/mikessh/migec#migec-molecular-identifier-group-based-error-correction-pipeline) are used.
 
