@@ -28,7 +28,7 @@ VDJtools currently supports four input types with the following table layouts.
 
 ### MiTCR
 
-Output from [MiTCR](mitcr.milaboratory.com) in ```full``` mode can be used without any pre-processing. The table shoul start with **two header lines** (default MiTCR output stores processing options and version in the first line), which are skipped by VDJtools. Clonotypes are then listed one at a line. Fields marked as &lt;unused&gt; are skipped by VDJtools but are necessary for correct table layout.
+Output from [MiTCR](mitcr.milaboratory.com) software in ```full``` mode can be used without any pre-processing. The table shoul start with **two header lines** (default MiTCR output stores processing options and version in the first line), which are skipped by VDJtools. Clonotypes are then listed one at a line. Fields marked as &lt;unused&gt; are skipped by VDJtools but are necessary for correct table layout.
 
 Table example:
 
@@ -54,7 +54,7 @@ Table example:
 
 ### MiGEC
 
-Default output of [MiGEC](https://github.com/mikessh/migec) can be directly used with VDJtools. The table should start with a **single header line**. The table should have the following columns:
+Default output of [MiGEC](https://github.com/mikessh/migec) software can be directly used with VDJtools. The table should start with a **single header line**. The table should have the following columns:
 
 |column1|column2   |column3
 |-------|----------|----------------------------------
