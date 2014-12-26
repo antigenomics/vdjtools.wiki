@@ -10,6 +10,8 @@ Here ```-S software``` argument specifies the input [format](https://github.com/
 
 The ```-m metadata.txt``` specifies [metadata](https://github.com/mikessh/vdjtools/wiki/Metadata) file containing relative sample paths, sample names and any other information that could be used later.
 
+The ```-h``` provides help for specified routine.
+
 Alternatively, ```-m``` argument could be substituted with a space-separated list of files, e.g.
 
 ```
