@@ -24,11 +24,11 @@ The following fields are optional, but are used for computing various statistics
 
 * *Vend*, *Dstart*, *Dend* and *Jstart* - marking V, D and J segment boundaries within CDR3 nucleotide sequence
 
-VDJtools currently supports for output types with the following table layouts.
+VDJtools currently supports four input types with the following table layouts.
 
 ### MiTCR
 
-Output from [MiTCR](mitcr.milaboratory.com) can be used without any pre-processing. The table should be started by **two header lines** (default MiTCR output stores processing options and version in the first line), which are skipped by VDJtools. Clonotypes are then listed one at a line. Fields marked as &lt;unused&gt; are skipped by VDJtools but are necessary for correct table layout.
+Output from [MiTCR](mitcr.milaboratory.com) in ```full``` mode can be used without any pre-processing. The table should be started by **two header lines** (default MiTCR output stores processing options and version in the first line), which are skipped by VDJtools. Clonotypes are then listed one at a line. Fields marked as &lt;unused&gt; are skipped by VDJtools but are necessary for correct table layout.
 
 Table example:
 
@@ -52,5 +52,20 @@ Table example:
 |Vend    |Dstart  |Dend    |Jstart
 |16      |18      |26      |31
 
+### MiGEC
 
+|column1|column2   |column3
+|-------|----------|----------------------------------
+|Count  |Percentage|CDR3 nucleotide sequence
+|198    |0.0295    |TGTGCGAAAGAGAG...ACGGTATGGACGTCTGG
+
+|column4                 |column5     |column6   |column7
+|------------------------|------------|----------|----------
+|CDR3 amino acid sequence|V segments  |J segments|D segments
+|CAKERYSSSPDYYYYGMDVW    |IGHV3-NL1*01|IGHJ6*01  |.
+
+|column8                   |column9                    |column10                  |column11
+|--------------------------|---------------------------|--------------------------|---------------------------
+|Last V nucleotide position|First D nucleotide position|Last D nucleotide position|First J nucleotide position
+|10                        |.                          |.                         |31
  
