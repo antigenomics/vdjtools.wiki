@@ -1,4 +1,4 @@
-## Input
+## Formats
 
 Raw reads with mapped V-(D)-J junctions should assembled into clonotypes by the RepSeq processing software prior to post-analysis using VDJtools. VDJtools supports input files in form of tab-delimited clonotype abundance tables. To fully characterize a **clonotype**, the following fields are required:
 
@@ -24,11 +24,9 @@ The following fields are optional, but are used for computing various statistics
 
 * *Vend*, *Dstart*, *Dend* and *Jstart* - marking V, D and J segment boundaries within CDR3 nucleotide sequence
 
-### Formats
+VDJtools currently supports for output types with the following table layouts.
 
-VDJtools currently supports for output types with the following table layouts:
-
-#### MiTCR
+### MiTCR
 
 Output from [MiTCR](mitcr.milaboratory.com) can be used without any pre-processing. The table should be started by **two header lines** (default MiTCR output stores processing options and version in the first line), which are skipped by VDJtools. Clonotypes are then listed one at a line. Fields marked as &lt;unused&gt; are skipped by VDJtools but are necessary for correct table layout.
 
