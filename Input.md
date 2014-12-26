@@ -45,6 +45,7 @@ The table should be started by **two header lines** (default MiTCR output stores
 
 |column13|column14|column15|column16
 |--------|--------|--------|--------
+|Vend    |Dstart  |Dend    |Jstart
 |16      |18      |26      |31
 
 
