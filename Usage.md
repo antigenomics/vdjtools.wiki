@@ -8,9 +8,7 @@ java -Xmx16G -jar vdjtools.jar RoutineName [arguments] -S software -m metadata.t
 
 Here ```-S software``` argument specifies the input [format](https://github.com/mikessh/vdjtools/wiki/Formats) type.
 
-The ```-m metadata.txt``` specifies [metadata](https://github.com/mikessh/vdjtools/wiki/Metadata) file containing relative sample paths, sample names and any other information that could be used later.
-
-The ```-h``` provides help for specified routine.
+The ```-m metadata.txt``` argument specifies [metadata](https://github.com/mikessh/vdjtools/wiki/Metadata) file containing relative sample paths, sample names and any other information that could be used later.
 
 Alternatively, ```-m``` argument could be substituted with a space-separated list of files, e.g.
 
@@ -19,6 +17,8 @@ java -Xmx16G -jar vdjtools.jar RoutineName -S software sample1.txt[.gz] sample2.
 ```
 
 Whether not explicitly used (such as in *BatchIntersectPairPlot* routine) and applicable, plotting is turned on with ```-p``` argument.
+
+The ```-h``` argument will bring up help message for specified routine.
 
 Output prefix could be either an output directory name (if ended with ```/```) or an output file prefix, which would be appended with an intuitive suffix and extension.
 
