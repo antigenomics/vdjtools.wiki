@@ -8,13 +8,13 @@ VDJtools supports input files in form of tab-delimited clonotype abundance table
 
 * Joining (J) segment name
 
-* Complementarity determining region 3 (CDR3) nucleotide sequence
+* Complementarity determining region 3 nucleotide sequence (CDR3nt)
 
-* CDR3 amino acid sequence
+* CDR3 amino acid sequence (CDR3aa)
 
-   * In case of non-coding nucleotide sequences, the convention is to translate both starting from V segment and backwards from J segment up to the CDR3 middle point, producing sequence like ```CASSLAgg?TNEKFF``` where ```gg?``` marks the incomplete codon (MiGEC). This could also be replaced by ```~``` symbol (MiTCR).
+   * In case of non-coding nucleotide sequences, the convention is to translate both starting from V segment and backwards from J segment up to the CDR3 mid point, producing sequence like ```CASSLAgg?TNEKFF``` where ```gg?``` marks the incomplete codon (MiGEC). This could also be replaced by ```~``` symbol (MiTCR).
 
-Clonotype abundance data is provided in the following fields:
+Clonotype **abundance** data is provided in the following fields:
 
 * Clonotype count: number of reads or cDNA/DNA molecules in case [UMIs](https://github.com/mikessh/migec#migec-molecular-identifier-group-based-error-correction-pipeline) are used.
 
