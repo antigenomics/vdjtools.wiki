@@ -120,11 +120,12 @@ Simple format is a lightweight clonotype abundance table format that allows to u
 
 |column1|column2|column3|column4
 |-------|-------|-------|-------
-|count|frequency|CDR3nt|CDR3aa|V|D|J
+|count|frequency|CDR3nt|CDR3aa
 |1176|9.90E-02|TGTGCCAGC...AAGCTTTCTTT|CASTVDSLDTEAFF
 
 |column5|column6|column7
 |-------|-------|-------
+|V|D|J
 |TRBV12-4|.|TRBJ1-1
 
 
