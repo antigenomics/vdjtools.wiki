@@ -26,7 +26,7 @@ The following fields are optional, but are used for computing various statistics
 
 * *Vend*, *Dstart*, *Dend* and *Jstart* - marking V, D and J segment boundaries within CDR3 nucleotide sequence
 
-VDJtools also supports parsing somatic hypermutations (SHMs) in antibody sequences, as hypermutation analysis modules are planned to be added in future versions.
+VDJtools also supports parsing somatic hypermutations (*SHMs*) in antibody sequences, as hypermutation analysis modules are planned to be added in future versions.
 
 VDJtools could also read [gzip](http://www.gzip.org/)-compressed files, such files should have an ```.gz``` suffix. VDJtools currently supports four input types, specified by a mandatory ```-S``` argument, with the following table layouts.
 
@@ -174,11 +174,11 @@ Some of VDJtools routines require to define clonotype matching strategy. For exa
 
 |Shorthand|Rule|Note
 |---------|----|-----
-|strict|CDR3nt(AND)V(AND)J(AND)SHMs|Require match of full receptor nucleotide sequence
-|nt|CDR3nt| 
-|ntV|CDR3nt(AND)V| 
-|ntVJ|CDR3nt(AND)V(AND)J| 
-|aa|CDR3aa| 
-|aaV|CDR3aa(AND)V| 
-|aaVJ|CDR3aa(AND)V(AND)J| 
-|aa!nt|CDR3aa(NOT)CDR3nt|Removes nearly all contamination bias from overlap results. Should not be used for samples from the same donor/tracking experiments
+|strict|_CDR3nt_(AND)_V_(AND)_J_(AND)_SHMs_|Require match of full receptor nucleotide sequence
+|nt|_CDR3nt_| 
+|ntV|_CDR3nt_(AND)_V_| 
+|ntVJ|_CDR3nt_(AND)_V_(AND)_J_| 
+|aa|_CDR3aa_| 
+|aaV|_CDR3aa_(AND)_V_| 
+|aaVJ|_CDR3aa_(AND)_V_(AND)_J_| 
+|aa!nt|_CDR3aa_(AND)((NOT)_CDR3nt_)|Removes nearly all contamination bias from overlap results. Should not be used for samples from the same donor/tracking experiments
