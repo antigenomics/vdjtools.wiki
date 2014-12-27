@@ -21,10 +21,35 @@
       * [Simple](https://github.com/mikessh/vdjtools/wiki/Input#simple)
    * [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata)
    * [Intersection type](https://github.com/mikessh/vdjtools/wiki/Input#intersection-type)
+
+## Basic
+### CalcBasicStats
+### CalcSegmentUsage
+### CalcSpectratype
+### PlotFancySpectratype
+### PlotFancyVJUsage
+### PlotSpectratypeV
+### FilterNonFunctional
+
+
+
 * [Analysis modules](https://github.com/mikessh/vdjtools/wiki/Modules)
    * [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
    * [Basic](https://github.com/mikessh/vdjtools/wiki/Modules#basic)
+      * [CalcDiversityStats](https://github.com/mikessh/vdjtools/wiki/Modules#calcdiversitystats)
+      * [CalcDiversityStats](https://github.com/mikessh/vdjtools/wiki/Modules#calcdiversitystats)
    * [Diversity](https://github.com/mikessh/vdjtools/wiki/Modules#diversity)
+      * [CalcDiversityStats](https://github.com/mikessh/vdjtools/wiki/Modules#calcdiversitystats)
+      * [RarefactionPlot](https://github.com/mikessh/vdjtools/wiki/Modules#rarefactionplot)
+      * [DownSample](https://github.com/mikessh/vdjtools/wiki/Modules#downsample)
    * [Intersection](https://github.com/mikessh/vdjtools/wiki/Modules#intersection)
+      * [IntersectPair](https://github.com/mikessh/vdjtools/wiki/Modules#intersectpair)
+      * [BatchIntersectPair](https://github.com/mikessh/vdjtools/wiki/Modules#batchintersectpair)
+      * [BatchIntersectPairPlot](https://github.com/mikessh/vdjtools/wiki/Modules#batchintersectpairplot)
+      * [IntersectSequential](https://github.com/mikessh/vdjtools/wiki/Modules#intersectsequential)
+      * [PoolSamples](https://github.com/mikessh/vdjtools/wiki/Modules#poolsamples)
+      * [ApplySampleAsFilter](https://github.com/mikessh/vdjtools/wiki/Modules#applysampleasfilter)
+      * [Decontaminate](https://github.com/mikessh/vdjtools/wiki/Modules#decontaminate)
    * [Annotation](https://github.com/mikessh/vdjtools/wiki/Modules#annotation)
+      * [ScanDatabase](https://github.com/mikessh/vdjtools/wiki/Modules#scandatabase)
 * [VDJviz](https://github.com/mikessh/vdjtools/wiki/VDJviz)
