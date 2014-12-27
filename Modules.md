@@ -10,7 +10,7 @@ There are several parameters that are commonly used among analysis routines:
 |:-----------:|:-----------:|:----------:|------------
 |`-S`|`--software`|string|Software used to process RepSeq data. Currently supported: `mitcr`,`migec`,`igblast` and `simple`. See [Formats](https://github.com/mikessh/vdjtools/wiki/Input#formats) section
 |`-m`|`--metadata`|path|Path to metadata file. See [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
-|`-i`|`--intersect-type`|string| Intersection type, defining which clonotype characteristics will be used when checking if clonotypes match.
+|`-i`|`--intersect-type`|string| Intersection type, defining which clonotype characteristics will be used when checking if two clonotypes match. See [corresponding](https://github.com/mikessh/vdjtools/wiki/Input#intersection-type) section for details.
 |`-p`|`--plot`|| (_plotting_) Enable plotting for routines that supports it. See [this](https://github.com/mikessh/vdjtools/wiki/Installation#plotting-routines) section.
 |`-f`|`--factor`|string|(_plotting_) Name of the sample metadata column that should be treated as factor
 |`-n`|`--factor-numeric`||(_plotting_) Treat the factor as numeric?
