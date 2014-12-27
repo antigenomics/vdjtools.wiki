@@ -8,6 +8,8 @@ Raw reads with mapped V-(D)-J junctions should assembled into clonotypes by the 
 
 * Joining (*J*) segment name
 
+> NOTE: in case a comma separated list of segment names is provided, only the first one is selected
+
 * Complementarity determining region 3 nucleotide sequence (*CDR3nt*)
 
 * CDR3 amino acid sequence (*CDR3aa*)
@@ -115,6 +117,12 @@ To use this input type execute VDJtools routines with ```-S igblast``` argument.
 ### Simple
 
 Simple format is a lightweight clonotype abundance table format that allows to use data that was generated with software not currently supported by VDJtools / in-house processed data / incomplete data.
+
+|column1|column2|column3|column4|column5|column6|column7
+|-------|-------|-------|-------|-------|-------|-------
+|count|frequency|CDR3nt|CDR3aa|V|D|J
+|1176|9.90E-02|TGTGCCAGC...AAGCTTTCTTT|CASTVDSLDTEAFF|TRBV12-4|.|TRBJ1-1
+
 
 To use this input type execute VDJtools routines with ```-S simple``` argument.
  
