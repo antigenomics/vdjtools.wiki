@@ -77,7 +77,7 @@ To use this input type execute VDJtools routines with ```-S migec``` argument.
 
 ### IgBlast
 
-As IgBlast doesn't provide means for clonotype abundance table generation, I wrote a small wrapper to handle this task (see [IgBlastWrapper](https://github.com/mikessh/igblastwrp) repository).
+As IgBlast doesn't provide means for clonotype abundance table generation, I wrote a small wrapper to handle this task (see [IgBlastWrapper](https://github.com/mikessh/igblastwrp) repository). IgBlastWrapper should be run with ```-l 2``` argument to generate the full table.
 
 |column1|column2|column3|column4
 |-------|-------|-------|--------
@@ -109,6 +109,7 @@ As IgBlast doesn't provide means for clonotype abundance table generation, I wro
 |&lt;unused&gt;|&lt;unused&gt;|&lt;unused&gt;|mutations
 |.|.|.|2:1E0:2:1E0,13:T>A,4:V>E,FW2&#124;...
 
+See the IgBlastWrapper repository for details on hypermutation encoding.
 To use this input type execute VDJtools routines with ```-S igblast``` argument.
 
 ### Simple
