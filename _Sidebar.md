@@ -19,7 +19,7 @@
       * [MiGEC](https://github.com/mikessh/vdjtools/wiki/Input#migec)
       * [IgBlast](https://github.com/mikessh/vdjtools/wiki/Input#igblast)
       * [Simple](https://github.com/mikessh/vdjtools/wiki/Input#simple)
-   * [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#Metadata)
+   * [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata)
 * [Analysis modules](https://github.com/mikessh/vdjtools/wiki/Modules)
    * [Basic](https://github.com/mikessh/vdjtools/wiki/Basic)
    * [Diversity](https://github.com/mikessh/vdjtools/wiki/Diversity)
