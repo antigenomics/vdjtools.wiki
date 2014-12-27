@@ -1,6 +1,10 @@
 ## Analysis modules
 
-VDJtools software package contains a comprehensive set of immune repertoire post-analysis routines, which are subdivided into several analysis modules. This section provides command line usage syntax and parameter descriptions for each of the routines, as well as output example and description.
+VDJtools software package contains a comprehensive set of immune repertoire post-analysis routines, which are subdivided into several analysis modules. This section provides command line usage syntax and parameter descriptions for each of the routines, as well as output example and description. All commands should start with
+```
+java -jar vdjtools.jar
+```
+which is dropped from description for simplicity.
 
 ## Common parameters
 
@@ -18,6 +22,12 @@ There are several parameters that are commonly used among analysis routines:
 
 ## Basic
 ### CalcBasicStats
+This routine computes a set of basic sample statistics. 
+Command line usage:
+```
+CalcBasicStats [options] [sample1.txt sample2.txt sample3.txt ... if -m is not specified] output_prefix
+```
+
 ### CalcSegmentUsage
 ### CalcSpectratype
 ### PlotFancySpectratype
