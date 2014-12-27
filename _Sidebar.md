@@ -21,23 +21,16 @@
       * [Simple](https://github.com/mikessh/vdjtools/wiki/Input#simple)
    * [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata)
    * [Intersection type](https://github.com/mikessh/vdjtools/wiki/Input#intersection-type)
-
-## Basic
-### CalcBasicStats
-### CalcSegmentUsage
-### CalcSpectratype
-### PlotFancySpectratype
-### PlotFancyVJUsage
-### PlotSpectratypeV
-### FilterNonFunctional
-
-
-
 * [Analysis modules](https://github.com/mikessh/vdjtools/wiki/Modules)
    * [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
    * [Basic](https://github.com/mikessh/vdjtools/wiki/Modules#basic)
-      * [CalcDiversityStats](https://github.com/mikessh/vdjtools/wiki/Modules#calcdiversitystats)
-      * [CalcDiversityStats](https://github.com/mikessh/vdjtools/wiki/Modules#calcdiversitystats)
+      * [CalcBasicStats](https://github.com/mikessh/vdjtools/wiki/Modules#calcbasicstats)
+      * [CalcSegmentUsage](https://github.com/mikessh/vdjtools/wiki/Modules#calcsegmentusage)
+      * [CalcSpectratype](https://github.com/mikessh/vdjtools/wiki/Modules#calcspectratype)
+      * [PlotFancySpectratype](https://github.com/mikessh/vdjtools/wiki/Modules#plotfancyspectratype)
+      * [PlotFancyVJUsage](https://github.com/mikessh/vdjtools/wiki/Modules#plotfancyvjusage)
+      * [PlotSpectratypeV](https://github.com/mikessh/vdjtools/wiki/Modules#plotspectratypev)
+      * [FilterNonFunctional](https://github.com/mikessh/vdjtools/wiki/Modules#filternonfuncitonal)
    * [Diversity](https://github.com/mikessh/vdjtools/wiki/Modules#diversity)
       * [CalcDiversityStats](https://github.com/mikessh/vdjtools/wiki/Modules#calcdiversitystats)
       * [RarefactionPlot](https://github.com/mikessh/vdjtools/wiki/Modules#rarefactionplot)
