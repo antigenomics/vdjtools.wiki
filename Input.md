@@ -26,7 +26,7 @@ The following fields are optional, but are used for computing various statistics
 
 * *Vend*, *Dstart*, *Dend* and *Jstart* - marking V, D and J segment boundaries within CDR3 nucleotide sequence
 
-VDJtools could also read [gzip](http://www.gzip.org/)-compressed files, such files should have an ```.gz``` suffix. VDJtools currently supports four input types with the following table layouts.
+VDJtools could also read [gzip](http://www.gzip.org/)-compressed files, such files should have an ```.gz``` suffix. VDJtools currently supports four input types, specified by a mandatory ```-S``` argument, with the following table layouts.
 
 ### MiTCR
 
