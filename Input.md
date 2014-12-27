@@ -26,7 +26,7 @@ The following fields are optional, but are used for computing various statistics
 
 * *Vend*, *Dstart*, *Dend* and *Jstart* - marking V, D and J segment boundaries within CDR3 nucleotide sequence
 
-VDJtools currently supports four input types with the following table layouts.
+VDJtools could also read [gzip](http://www.gzip.org/)-compressed files, such files should have an ```.gz``` suffix. VDJtools currently supports four input types with the following table layouts.
 
 ### MiTCR
 
@@ -149,9 +149,18 @@ The rules are:
 
 * Header is mandatory, first two columns should be named **file_name** and **sample_id**. Names of the remaining columns will be later used to specify metadata variable name
 
-* First two columns should contain file name (absolute path or relative path to directory from where VDJtools is called) and sample id respectively. Sample IDs should be unique 
+* First two columns should contain the file name and sample id respectively. 
+   * The file name should be an absolute path (```/Users/username/somedir/file.txt```) or a path relative to the directory of parent metadata file
+   * Sample IDs should be unique 
 
-* Columns after **sample_id** are treated as metadata entries, they are appended to various output tables. There are also several cases when info from metadata is used during execution:
+* Columns after **sample_id** are treated as metadata entries. There are also several cases when info from metadata is used during execution:
+  * VDJtools plotting routines could be directed to use metadata fields for naming samples and creating intuitive legends
+    * Metadata fields are categorized as factor (contain only strings), numeric (contain only numbers) and semi-numeric (numbers and strings). Numeric and semi-numeric fields could be used for gradient coloring by plotting routines.
+  * The **time** column is used to specify time points in sequential intersection
 
-    > The **time** column is used to specify time points in sequential intersection
+Metadata is introduced to allow easy organizing files to be analyzed. VDJtools will also append metadata fields to its output tables to facilitate the exploration of analysis results.
+
+* When performing tasks that involve modifying clonotype abundance tables themselves, such as down-sampling, VDJtools will also provide a copy of metadata file pointing to newly generated samples.
+
+* Newly generated metadata file would contain an additional ```..filter..``` column, which has a comma-separated list of filters that were applied. For example the downsample routine run with ```-n 50000``` will append ```ds:50000``` to the ```..filter..``` column. Note that this column name is reserved and should not be modified.
  
