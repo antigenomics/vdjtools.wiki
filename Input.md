@@ -172,13 +172,13 @@ Metadata is introduced to allow easy organizing files to be analyzed. VDJtools w
 
 Some of VDJtools routines require to define clonotype matching strategy. For example a common situation is when one is interested in calculating overlap between samples or estimating the extent of convergent recombination, which is the number of distinct nucleotide CDR3 sequences per one CDR3 amino acid sequence. The list of strategies is given below.
 
-|Shorthand|Long name|Rule|Note
-|---------|---------|----|-----
-|strict|Strict|CDR3nt(AND)V(AND)J(AND)SHMs|Require match of full receptor nucleotide sequence
-|nt|Nucleotide|CDR3nt| 
-|ntV|NucleotideV|CDR3nt(AND)V| 
-|ntVJ|NucleotideVJ|CDR3nt(AND)V(AND)J| 
-|aa|AminoAcid|CDR3aa| 
-|aaV|AminoAcidV|CDR3aa(AND)V| 
-|aaVJ|AminoAcidVJ|CDR3aa(AND)V(AND)J| 
-|aa!nt|AminoAcidNonNucleotide|CDR3aa(NOT)CDR3nt|Removes nearly all contamination bias from overlap results. Should not be used for samples from the same donor/tracking experiments
+|Shorthand|Rule|Note
+|---------|----|-----
+|strict|CDR3nt(AND)V(AND)J(AND)SHMs|Require match of full receptor nucleotide sequence
+|nt|CDR3nt| 
+|ntV|CDR3nt(AND)V| 
+|ntVJ|CDR3nt(AND)V(AND)J| 
+|aa|CDR3aa| 
+|aaV|CDR3aa(AND)V| 
+|aaVJ|CDR3aa(AND)V(AND)J| 
+|aa!nt|CDR3aa(NOT)CDR3nt|Removes nearly all contamination bias from overlap results. Should not be used for samples from the same donor/tracking experiments
