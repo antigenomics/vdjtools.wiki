@@ -16,4 +16,28 @@ There are several parameters that are commonly used among analysis routines:
 |`-n`|`--factor-numeric`||(_plotting_) Treat the factor as numeric?
 |`-l`|`--label`|string|(_plotting_) Name of the sample metadata column that should be treated as label
 
-described above
+## Basic
+### CalcBasicStats
+### CalcSegmentUsage
+### CalcSpectratype
+### PlotFancySpectratype
+### PlotFancyVJUsage
+### PlotSpectratypeV
+### FilterNonFunctional
+
+## Diversity
+### CalcDiversityStats
+### RarefactionPlot
+### DownSample
+
+## Intersection
+### IntersectPair
+### BatchIntersectPair
+### BatchIntersectPairPlot
+### IntersectSequential
+### PoolSamples
+### ApplySampleAsFilter
+### Decontaminate
+
+## Annotation
+### ScanDatabase
