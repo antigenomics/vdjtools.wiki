@@ -87,7 +87,7 @@ As IgBlast doesn't provide means for clonotype abundance table generation, I wro
 |column5|column6|column7
 |-------|-------|-------
 |cdr1nt|cdr2nt|cdr3nt  
-|GGGCACGGCGACACTATCTTATCC|TTTGACCCTGAAGATGGCGAAATG|TGTGCAAGAGGGGG...TGGTTCGACCCCTGG
+|GGGCACG...ATCTTATCC|TTTGACC...GCGAAATG|TGTGCAAGAGG...TTCGACCCCTGG
 
 |column8|column9|column10
 |-------|-------|--------
@@ -107,7 +107,7 @@ As IgBlast doesn't provide means for clonotype abundance table generation, I wro
 |column17|column18|column19|column20
 |--------|--------|--------|--------
 |&lt;unused&gt;|&lt;unused&gt;|&lt;unused&gt;|mutations
-|.|.|.|2:1E0:2:1E0,8:G>A,2:Q>Q,FW2&#124;2:1E0:2:1E0,13:T>A,4:V>E,FW2&#124;2:1E0:2:1E0,37:A>G,12:K>R,FW2&#124;...
+|.|.|.|2:1E0:2:1E0,13:T>A,4:V>E,FW2&#124;...
 
 To use this input type execute VDJtools routines with ```-S igblast``` argument.
 
