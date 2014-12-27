@@ -150,7 +150,7 @@ Most VDJtools routines could be run with a sample batch. In this case the paths 
 * Header is mandatory, first two columns should be named **file_name** and **sample_id**. Names of the remaining columns will be later used to specify metadata variable name
 
 * First two columns should contain the file name and sample id respectively. 
-   * The file name should be an absolute path (```/Users/username/somedir/file.txt```) or a path relative to the directory of parent metadata file
+   * The file name should be an absolute path (```/Users/username/somedir/file.txt```) or a path relative to the directory of parent metadata file (```./file.txt```)
    * Sample IDs should be unique 
 
 * Columns after **sample_id** are treated as metadata entries. There are also several cases when info from metadata is used during execution:
