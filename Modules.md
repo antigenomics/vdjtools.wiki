@@ -10,6 +10,7 @@ There are several parameters that are commonly used among analysis routines:
 |-----------|-----------|----------|------------
 |`-S`|`--software`|string|Software used to process RepSeq data. Currently supported: `mitcr`,`migec`,`igblast` and `simple`. See [Formats](https://github.com/mikessh/vdjtools/wiki/Input#formats) section
 |`-m`|`--metadata`|path|Path to metadata file. See [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
-|`-p`|`--plot`||Enable plotting for routines that supports plotting. Also see [this](https://github.com/mikessh/vdjtools/wiki/Installation#plotting-routines) section.
+|plotting|||
+|`-p`|`--plot`||Enable plotting for routines that supports it. See [this](https://github.com/mikessh/vdjtools/wiki/Installation#plotting-routines) section.
 
 described above
