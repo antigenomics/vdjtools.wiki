@@ -174,7 +174,7 @@ Some of VDJtools routines require to define clonotype matching strategy. For exa
 
 |Shorthand|Rule|Note
 |---------|----|-----
-|strict|_CDR3nt_(AND)_V_(AND)_J_(AND)_SHMs_|Require match of full receptor nucleotide sequence
+|strict|_CDR3nt_(AND)_V_(AND)_J_(AND)_SHMs_|Require full match for receptor nucleotide sequence
 |nt|_CDR3nt_| 
 |ntV|_CDR3nt_(AND)_V_| 
 |ntVJ|_CDR3nt_(AND)_V_(AND)_J_| 
