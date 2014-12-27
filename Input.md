@@ -26,6 +26,8 @@ The following fields are optional, but are used for computing various statistics
 
 * *Vend*, *Dstart*, *Dend* and *Jstart* - marking V, D and J segment boundaries within CDR3 nucleotide sequence
 
+VDJtools also supports parsing somatic hypermutations (SHMs) in antibody sequences, as hypermutation analysis modules are planned to be added in future versions.
+
 VDJtools could also read [gzip](http://www.gzip.org/)-compressed files, such files should have an ```.gz``` suffix. VDJtools currently supports four input types, specified by a mandatory ```-S``` argument, with the following table layouts.
 
 ### MiTCR
@@ -165,4 +167,18 @@ Metadata is introduced to allow easy organizing files to be analyzed. VDJtools w
 * When performing tasks that involve modifying clonotype abundance tables themselves, such as down-sampling, VDJtools will also provide a copy of metadata file pointing to newly generated samples.
 
 * Newly generated metadata file would contain an additional ```..filter..``` column, which has a comma-separated list of filters that were applied. For example the downsample routine run with ```-n 50000``` will append ```ds:50000``` to the ```..filter..``` column. Note that this column name is reserved and should not be modified.
- 
+
+## Intersection type
+
+Some of VDJtools routines require to define clonotype matching strategy. For example a common situation is when one is interested in calculating overlap between samples or estimating the extent of convergent recombination, which is the number of distinct nucleotide CDR3 sequences per one CDR3 amino acid sequence. The list of strategies is given below.
+
+|Shorthand|Long name|Rule|Note
+|---------|---------|----|-----
+|strict|Strict|CDR3nt(AND)V(AND)J(AND)SHMs|Require match of full receptor nucleotide sequence
+|nt|Nucleotide|CDR3nt| 
+|ntV|NucleotideV|CDR3nt(AND)V| 
+|ntVJ|NucleotideVJ|CDR3nt(AND)V(AND)J| 
+|aa|AminoAcid|CDR3aa| 
+|aaV|AminoAcidV|CDR3aa(AND)V| 
+|aaVJ|AminoAcidVJ|CDR3aa(AND)V(AND)J| 
+|aa!nt|AminoAcidNonNucleotide|CDR3aa(NOT)CDR3nt|Removes nearly all contamination bias from overlap results. Should not be used for samples from the same donor/tracking experiments
