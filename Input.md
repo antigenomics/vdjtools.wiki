@@ -90,24 +90,24 @@ As IgBlast doesn't provide means for clonotype abundance table generation, I wro
 |GGGCACGGCGACACTATCTTATCC|TTTGACCCTGAAGATGGCGAAATG|TGTGCAAGAGGGGG...TGGTTCGACCCCTGG
 
 |column8|column9|column10
-|-------|-------|-------
+|-------|-------|--------
 |cdr1aa|cdr2aa|cdr3aa  
 |GHGDTILS|FDPEDGEM|CARGGSLNVVPPAANWFDPW
 
 |column11|column12|column13
-|-------|-------|-------
+|--------|--------|--------
 |inFrame|noStop|complete
 |true|true|true
 
 |column14|column15|column16
-|-------|-------|-------
+|--------|--------|--------
 |vSegment|dSegment|jSegment      
 |IGHV1-24*01|IGHD3-16*01|IGHJ5*01  
 
-|column17|column18|column19
-|-------|-------|-------
+|column17|column18|column19|column20
+|--------|--------|--------|--------
 |&lt;unused&gt;|&lt;unused&gt;|&lt;unused&gt;|mutations
-|.|.|.|2:1E0:2:1E0,8:G>A,2:Q>Q,FW2|2:1E0:2:1E0,13:T>A,4:V>E,FW2|2:1E0:2:1E0,37:A>G,12:K>R,FW2|...
+|.|.|.|2:1E0:2:1E0,8:G>A,2:Q>Q,FW2&#124;2:1E0:2:1E0,13:T>A,4:V>E,FW2&#124;2:1E0:2:1E0,37:A>G,12:K>R,FW2&#124;...
 
 To use this input type execute VDJtools routines with ```-S igblast``` argument.
 
