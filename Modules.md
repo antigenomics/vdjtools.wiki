@@ -9,7 +9,7 @@ There are several parameters that are commonly used among analysis routines:
 |Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
 |:-----------:|:-----------:|:----------:|------------
 |`-S`|`--software`|string|Software used to process RepSeq data. Currently supported: `mitcr`,`migec`,`igblast` and `simple`. See [Formats](https://github.com/mikessh/vdjtools/wiki/Input#formats) section
-|`-m`|`--metadata`|path|Path to metadata file. Should point to a tab-delimited file where the first two columns are sample path and sample id respectively, and the remaining columns are user-specified. See [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
+|`-m`|`--metadata`|path|Path to metadata file. Should point to a tab-delimited file with the first two columns containing sample path and sample id respectively, and the remaining columns containing user-specified data. See [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
 |`-i`|`--intersect-type`|string| [Intersection type](https://github.com/mikessh/vdjtools/wiki/Input#intersection-type), that specifies which clonotype characteristics will be used when checking if two clonotypes match.
 |`-h`|`--help`|| Brings up the help message for selected routine
 |`-p`|`--plot`|| (_plotting_) Enable plotting for routines that supports it. See [this](https://github.com/mikessh/vdjtools/wiki/Installation#plotting-routines) section.
