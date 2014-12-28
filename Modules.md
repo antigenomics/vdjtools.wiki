@@ -34,7 +34,7 @@ java -Xmx4G -jar vdjtools.jar CalcBasicStats \
 |:-----------:|:-----------:|:----------:|------------
 |`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
-|`-h`|`--help`||
+|`-h`|`--help`||Display help message
 
 **Tabular output**
 
@@ -60,6 +60,44 @@ The following table with `.basicstats.txt` suffix is generated,
 none
 
 ### CalcSegmentUsage
+
+This routine computes Variable (V) and Joining (J) segment usage vectors, i.e. the frequency of associated reads for each of V/J segments present in sample(s). If plotting is on, will also perform clustering for V/J usage vectors and samples _à la_ gene expression analysis.
+
+**Command line usage**
+
+```
+java -Xmx4G -jar vdjtools.jar CalcSegmentUsage \
+[options] [sample1.txt sample2.txt ... if -m is not specified] output_prefix
+```
+
+**Parameters**
+
+|Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
+|:-----------:|:-----------:|:----------:|------------
+|`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-u`|`--unweighted`||Instead of computing read frequency, will compute the frequency of clonotypes with specific /J segments
+|`-p`|`--plot`||Turns on plotting. See [Common parameters]
+|`-f`|`--factor`|string|Specifies plotting factor. See [Common parameters]
+|`-n`|`--numeric`||Specifies if plotting factor is numeric. See [Common parameters]
+|`-l`|`--label`|string|Specifies label used for plotting. See [Common parameters]
+|`-h`|`--help`||Display help message
+
+**Tabular output**
+
+The following tables with `.segments.[unw or w depending on -u parameter].[V or J].txt` suffix are generated,
+
+|Column|Description
+|------|-----------
+|sample_id|Sample unique identifier
+|...|Metadata columns. See [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
+|Segment name, e.g. TRBJ1-1|Segment frequency in a given sample
+|Next segment name, e.g. TRBJ1-2|...
+|...|...
+
+**Graphical output**
+
+none
 ### CalcSpectratype
 ### PlotFancySpectratype
 ### PlotFancyVJUsage
