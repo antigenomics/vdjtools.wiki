@@ -219,11 +219,12 @@ java -Xmx4G -jar vdjtools.jar PlotSpectratypeV [options] sample.txt output_prefi
 |:-----------:|:-----------:|:----------:|------------
 |`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-t`|`--top`|int|Number of top (by frequency) V segments to visualize. Should not exceed 12 default is 12
+|`-u`|`--unweighted`||Instead of counting read frequency, will count the number of unique clonotypes
 |`-h`|`--help`||Display help message
 
 **Tabular output**
 
-Following table with `.spectraV.txt` prefix is generated,
+Following table with `.spectraV.[unwt or wt depending on -u parameter].txt` prefix is generated,
 
 |Column|Description
 |------|-----------
@@ -235,7 +236,7 @@ Following table with `.spectraV.txt` prefix is generated,
 
 **Graphical output**
 
-The following image file with `.spectraV.pdf` suffix,
+The following image file with `.spectraV.[unwt or wt depending on -u parameter].pdf` suffix,
 
 [[/images/modules/basic-spectrav.png]]
 
