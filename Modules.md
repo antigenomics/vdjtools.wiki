@@ -170,6 +170,8 @@ Following table with `.fancyspectra.txt` prefix is generated,
 
 **Graphical output**
 
+The following pdf file with `.fancyspectra.pdf`,
+
 [[/images/modules/basic-fancyspectra.png]]
 
 
