@@ -297,6 +297,8 @@ Following plot with `.qstat.pdf` prefix is generated,
 
 ### RarefactionPlot
 
+Plots rarefaction curves for specified list of samples, that is, the dependencies between sample diversity and sample size. Those curves are interpolated from 0 to the current sample size and then extrapolated up to the size of the largest of samples, allowing comparison of diversity estimates. Interpolation and extrapolation are based on multinomial models, see [Colwell *et al*](http://viceroy.eeb.uconn.edu/estimates/EstimateSPages/EstSUsersGuide/References/ColwellEtAl2012.pdf)) for details.
+
 **Graphical output**
 
 [[/images/modules/diversity-rarefaction.png]]
