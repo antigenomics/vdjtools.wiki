@@ -1,10 +1,6 @@
 ## Analysis modules
 
-VDJtools software package contains a comprehensive set of immune repertoire post-analysis routines, which are subdivided into several analysis modules. This section provides command line usage syntax and parameter descriptions for each of the routines, as well as output example and description. All commands should start with
-```
-java -jar vdjtools.jar
-```
-which is dropped from description for simplicity.
+VDJtools software package contains a comprehensive set of immune repertoire post-analysis routines, which are subdivided into several analysis modules. This section provides command line usage syntax and parameter descriptions for each of the routines, as well as output example and description.
 
 ## Common parameters
 
@@ -27,8 +23,9 @@ This routine computes a set of basic sample statistics, such as read counts, num
 
 **Command line usage**
 
-```
-CalcBasicStats [options] [sample1.txt sample2.txt ... if -m is not specified] output_prefix
+```bash
+java -Xmx4G -jar vdjtools.jar CalcBasicStats \
+[options] [sample1.txt sample2.txt ... if -m is not specified] output_prefix
 ```
 
 **Parameters**
@@ -42,6 +39,7 @@ CalcBasicStats [options] [sample1.txt sample2.txt ... if -m is not specified] ou
 **Tabular output**
 
 The following table with `.basicstats.txt` suffix is generated,
+
 |Column|Description
 |------|-----------
 |metadata columns|See [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
@@ -57,6 +55,7 @@ The following table with `.basicstats.txt` suffix is generated,
 |convergence|Mean number of unique CDR3 nucleotide sequences per a single CDR3 amino acid sequence they are translated to
 
 **Graphical output**
+
 none
 
 ### CalcSegmentUsage
