@@ -34,7 +34,7 @@ java -Xmx4G -jar vdjtools.jar CalcBasicStats \
 |:-----------:|:-----------:|:----------:|------------
 |`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
-|`-h`|`--help`||See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-h`|`--help`||
 
 **Tabular output**
 
