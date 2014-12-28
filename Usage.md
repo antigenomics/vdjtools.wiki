@@ -113,7 +113,7 @@ $VDJTOOLS ScanDatabase $PARAMS -f --filter \
 "__origin__.contains('CMV')||__origin__.contains('EBV')" ./out/6
 ```
 
-Rarefaction plot shows how repertoire diversity is lost and restored during post-HSCT period. The output of ```ScanDatabase``` displays that CMV- and EBV-specific clonotypes start to dominate in the repertoire. Stackplot showing time course for the abundance of top 100 clonotypes is displayed below:
+Rarefaction plot shows how repertoire diversity is lost and restored during post-HSCT period. The output of ```ScanDatabase``` displays that CMV- and EBV-specific clonotypes start to dominate in the repertoire: they comprise ~4% of repertoire prior to HSCT, but increase more than 2-fold in post-HSCT period. Stackplot showing time course for the abundance of top 100 clonotypes is displayed below:
 
 [[/images/hsct-stackplot.png]]
 
