@@ -2,6 +2,8 @@
 
 VDJtools software package contains a comprehensive set of immune repertoire post-analysis routines, which are subdivided into several analysis modules. This section provides command line usage syntax and parameter descriptions for each of the routines, as well as output example and description.
 
+***
+
 ## Common parameters
 
 There are several parameters that are commonly used among analysis routines:
@@ -16,6 +18,8 @@ There are several parameters that are commonly used among analysis routines:
 |`-f`|`--factor`|string|(_plotting_) Name of the sample metadata column that should be treated as factor
 |`-n`|`--factor-numeric`||(_plotting_) Treat the factor as numeric?
 |`-l`|`--label`|string|(_plotting_) Name of the sample metadata column that should be treated as label
+
+***
 
 ## Basic
 ### CalcBasicStats
@@ -59,6 +63,8 @@ The following table with `.basicstats.txt` suffix is generated,
 
 none
 
+***
+
 ### CalcSegmentUsage
 
 This routine computes Variable (V) and Joining (J) segment usage vectors, i.e. the frequency of associated reads for each of V/J segments present in sample(s). If plotting is on, will also perform clustering for V/J usage vectors and samples _à la_ gene expression analysis.
@@ -101,6 +107,8 @@ Images, having the same name as tables, with the exception of `.pdf` extension, 
 
 [[/images/modules/basic-segmentusage.png]]
 
+***
+
 ### CalcSpectratype
 
 Calculates [spectratype](http://www.jimmunol.org/content/152/10/5109.full.pdf+html), that is, histogram of read counts by CDR3 nucleotide length
@@ -138,6 +146,8 @@ The following table with `.spectratype.[aa or nt  depending on -a parameter].[un
 
 none
 
+***
+
 ### PlotFancySpectratype
 
 Plots a spectratype that also displays CDR3 lengths for top N clonotypes in a given sample.
@@ -174,6 +184,7 @@ The following image file with `.fancyspectra.pdf` suffix,
 
 [[/images/modules/basic-fancyspectra.png]]
 
+***
 
 ### PlotFancyVJUsage
 
@@ -203,9 +214,11 @@ An image having the same name as the output table, with the exception of `.pdf` 
 
 [[/images/modules/basic-fancyvj.png]]
 
+***
+
 ### PlotSpectratypeV
 
-Plots a spectratype that also displays CDR3 length distribution for clonotypes from top N Variable segment families.
+Plots a detailed spectratype containing additional info displays CDR3 length distribution for clonotypes from top N Variable segment families.
 
 **Command line usage**
 
@@ -240,7 +253,39 @@ The following image file with `.spectraV.[unwt or wt depending on -u parameter].
 
 [[/images/modules/basic-spectrav.png]]
 
+***
+
 ### FilterNonFunctional
+
+Filters non-functional (non-coding) clonotypes, i.e. the ones that contain a stop codon or frameshift in their receptor sequence
+
+**Command line usage**
+
+```
+java -Xmx4G -jar vdjtools.jar FilterNonFunctional \
+[options] [sample1.txt sample2.txt ... if -m is not specified] output_prefix
+```
+
+**Parameters**
+
+|Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
+|:-----------:|:-----------:|:----------:|------------
+|`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-e`|`--negative`||Negative filtering, i.e. only non-functional clonotypes are retained
+|`-h`|`--help`||Display help message
+
+**Tabular output**
+
+Outputs filtered samples to the path specified by output prefix and creates a corresponding metadata file. Will also append `ncfilter:[retain or remove based on -e option]` to `..filter..` metadata column.
+
+Creates a filter summary file with a `ncfilter.summary.txt` suffix containing info on the number of unique clonotypes that passed the filtering process, their total frequency and count.
+
+**Graphical output**
+
+none
+
+***
 
 ## Diversity
 ### CalcDiversityStats
