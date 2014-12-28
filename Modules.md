@@ -300,7 +300,7 @@ Following plot with `.qstat.pdf` prefix is generated,
 Plots rarefaction curves for specified list of samples, that is, the dependencies between sample diversity and sample size. Those curves are interpolated from 0 to the current sample size and then extrapolated up to the size of the largest of samples, allowing comparison of diversity estimates. Interpolation and extrapolation are based on multinomial models, see [Colwell *et al*](http://viceroy.eeb.uconn.edu/estimates/EstimateSPages/EstSUsersGuide/References/ColwellEtAl2012.pdf)) for details.
 
 ```
-java -Xmx4G -jar vdjtools.jar CalcSegmentUsage \
+java -Xmx4G -jar vdjtools.jar RarefactionPlot \
 [options] [sample1.txt sample2.txt ... if -m is not specified] output_prefix
 ```
 
@@ -320,8 +320,21 @@ java -Xmx4G -jar vdjtools.jar CalcSegmentUsage \
 
 **Tabular output**
 
+The following table with `rarefaction.[intersection type shorthand].txt` is generated:
+
+|Column|Definition
+|------|----------
+|sample_id|Sample unique identifier
+|...|Sample metadata columns, see [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
+|x|Subsample size, reads
+|mean|Mean diversity at given size
+|ciL|Lower bound of 95% confidence interval
+|ciU|Upper bound of 95% confidence interval
+|type|Data point type: `0=interpolation`, `1=exact`, `2=extrapolation`
 
 **Graphical output**
+
+The following figure with the same suffix as output table and `.pdf` extension is generated:
 
 [[/images/modules/diversity-rarefaction.png]]
 
