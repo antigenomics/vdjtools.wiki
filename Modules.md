@@ -170,7 +170,7 @@ Following table with `.fancyspectra.txt` prefix is generated,
 
 **Graphical output**
 
-The following pdf file with `.fancyspectra.pdf` suffix,
+The following image file with `.fancyspectra.pdf` suffix,
 
 [[/images/modules/basic-fancyspectra.png]]
 
@@ -235,7 +235,7 @@ Following table with `.spectraV.txt` prefix is generated,
 
 **Graphical output**
 
-The following pdf file with `.spectraV.pdf` suffix,
+The following image file with `.spectraV.pdf` suffix,
 
 [[/images/modules/basic-spectrav.png]]
 
