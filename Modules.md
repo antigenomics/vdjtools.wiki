@@ -111,7 +111,7 @@ Images, having the same name as tables, with the exception of `.pdf` extension, 
 
 ### CalcSpectratype
 
-Calculates [spectratype](http://www.jimmunol.org/content/152/10/5109.full.pdf+html), that is, histogram of read counts by CDR3 nucleotide length
+Calculates [spectratype](http://www.jimmunol.org/content/152/10/5109.full.pdf+html), that is, histogram of read counts by CDR3 nucleotide length. The spectratype is useful to detect pathological and highly clonal repertoires, as the spectratype of non-expanded T- and B-cells has a symmetric gaussian-like distribution.
 
 **Command line usage**
 
@@ -150,7 +150,7 @@ none
 
 ### PlotFancySpectratype
 
-Plots a spectratype that also displays CDR3 lengths for top N clonotypes in a given sample.
+Plots a spectratype that also displays CDR3 lengths for top N clonotypes in a given sample. This plot allows to detect the highly-expanded clonotypes.
 
 **Command line usage**
 
@@ -218,7 +218,7 @@ An image having the same name as the output table, with the exception of `.pdf` 
 
 ### PlotSpectratypeV
 
-Plots a detailed spectratype containing additional info displays CDR3 length distribution for clonotypes from top N Variable segment families.
+Plots a detailed spectratype containing additional info displays CDR3 length distribution for clonotypes from top N Variable segment families. This plot is useful to detect type 1 and type 2 repertoire [biases](http://www.nature.com/nri/journal/v6/n12/fig_tab/nri1977_T1.html), that could arise under pathological conditions.
 
 **Command line usage**
 
