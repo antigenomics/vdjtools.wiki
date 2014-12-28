@@ -85,7 +85,7 @@ java -Xmx4G -jar vdjtools.jar CalcSegmentUsage \
 
 **Tabular output**
 
-The following tables with `.segments.[unw or w depending on -u parameter].[V or J].txt` suffix are generated,
+The following tables with `.segments.[unwt or wt depending on -u parameter].[V or J].txt` suffix are generated,
 
 |Column|Description
 |------|-----------
@@ -97,11 +97,47 @@ The following tables with `.segments.[unw or w depending on -u parameter].[V or 
 
 **Graphical output**
 
-Images, having the same name as tables, with the exception of `.pdf` extension are created if plotting is on, displaying segment usage heatmap and hierarchical clustering for samples and segment.
+Images, having the same name as tables, with the exception of `.pdf` extension are created if plotting is on. They display segment usage heatmap and hierarchical clustering for samples and segment.
 
 [[/images/modules/basic-segmentusage.png]]
 
 ### CalcSpectratype
+
+Calculate [spectratype](http://www.jimmunol.org/content/152/10/5109.full.pdf+html), that is, histogram of read counts by CDR3 nucleotide length
+
+**Command line usage**
+
+```
+java -Xmx4G -jar vdjtools.jar CalcSpectratype \
+[options] [sample1.txt sample2.txt ... if -m is not specified] output_prefix
+```
+
+**Parameters**
+
+|Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
+|:-----------:|:-----------:|:----------:|------------
+|`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-u`|`--unweighted`||Instead of computing read frequency, will compute the frequency of clonotypes with specific CDR3 length
+|`-a`|`--amino-acid`||Will use CDR3 amino acid sequences for calculation instead of nucleotide ones
+|`-h`|`--help`||Display help message
+
+**Tabular output**
+
+The following table with `.spectratype.[aa or nt  depending on -a parameter].[unwt or wt depending on -u parameter].txt` suffix is generated,
+
+|Column|Description
+|------|-----------
+|sample_id|Sample unique identifier
+|...|Metadata columns. See [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
+|CDR3 length, e.g. 22|Frequency of reads with a given CDR3 length in a given sample
+|Next CDR3 length, 23|...
+|...|...
+
+**Graphical output**
+
+none
+
 ### PlotFancySpectratype
 [[/images/modules/basic-fancyspectra.png]]
 ### PlotFancyVJUsage
