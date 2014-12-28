@@ -42,6 +42,7 @@ The following table with `.basicstats.txt` suffix is generated,
 
 |Column|Description
 |------|-----------
+|sample_id|Sample unique identifier
 |...|Metadata columns. See [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
 |count|Number of reads in a given sample
 |diversity|Number of clonotypes in a given sample
