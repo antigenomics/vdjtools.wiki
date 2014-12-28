@@ -334,7 +334,7 @@ The following table with `rarefaction.[intersection type shorthand].txt` is gene
 
 **Graphical output**
 
-The following figure with the same suffix as output table and `.pdf` extension is generated:
+A figure with the same suffix as output table and `.pdf` extension is provided. Solid and dashed lines mark interpolated and extrapolated regions of rarefaction curves respectively, points mark exact sample size and diversity. Shaded areas mark 95% confidence intervals.
 
 [[/images/modules/diversity-rarefaction.png]]
 
