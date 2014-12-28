@@ -103,8 +103,11 @@ Images, having the same name as tables, with the exception of `.pdf` extension a
 
 ### CalcSpectratype
 ### PlotFancySpectratype
+[[/images/modules/basic-fancyspectra.png]]
 ### PlotFancyVJUsage
+[[/images/modules/basic-fancyvj.png]]
 ### PlotSpectratypeV
+[[/images/modules/basic-spectrav.png]]
 ### FilterNonFunctional
 
 ## Diversity
