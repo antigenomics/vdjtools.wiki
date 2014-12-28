@@ -258,7 +258,7 @@ The following image file with `.spectraV.[unwt or wt depending on -u parameter].
 ## Diversity
 ### CalcDiversityStats
 ### RarefactionPlot
-### DownSample
+### PlotQuantileStats
 
 ## Intersection
 ### IntersectPair
@@ -301,6 +301,7 @@ none
 
 ***
 
+### Downsample
 ### ApplySampleAsFilter
 ### Decontaminate
 
