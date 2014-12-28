@@ -97,7 +97,8 @@ The following tables with `.segments.[unw or w depending on -u parameter].[V or 
 
 **Graphical output**
 
-none
+[[/images/basic-segmentusage.txt]]
+
 ### CalcSpectratype
 ### PlotFancySpectratype
 ### PlotFancyVJUsage
