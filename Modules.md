@@ -258,7 +258,7 @@ The following image file with `.spectraV.[unwt or wt depending on -u parameter].
 ## Diversity
 ### PlotQuantileStats
 
-Plots a three-layer donut chart of repertoire clonality. 
+Plots a three-layer donut chart to visualize the repertoire clonality. 
 * First layer ("set") includes the frequency of singleton ("1", met once), doubleton ("2", met twice) and high-order ("3+", met three or more times) clonotypes. Singleton and doubleton frequency is an important factor in estimating the total repertoire diversity, e.g. Chao1 diversity estimator (see [Colwell *et al*](http://viceroy.eeb.uconn.edu/estimates/EstimateSPages/EstSUsersGuide/References/ColwellEtAl2012.pdf)). We have also recently [shown](http://www.ncbi.nlm.nih.gov/pubmed/24510963) that in whole blood samples, singletons have very nice correlation with the number of naive T-cells, which are the backbone of immune repertoire diversity.
 * The second layer ("quantile"), displays the abundance of top 20% ("Q1"), next 20% ("Q2"), ... (up to "Q5") clonotypes for clonotypes from "3+" set. In our experience this quantile plot is a simple and efficient way to display repertoire clonality.
 * The last layer ("top") displays the individual abundances of top N clonotypes.
@@ -274,22 +274,22 @@ java -Xmx4G -jar vdjtools.jar PlotQuantileStats [options] sample.txt output_pref
 |Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
 |:-----------:|:-----------:|:----------:|------------
 |`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
-|`-t`|`--top`|int|Number of top clonotypes to visualize. Should not exceed 20, default is 10
+|`-t`|`--top`|int|Number of top clonotypes to visualize. Should not exceed 10, default is 5
 |`-h`|`--help`||Display help message
 
 **Tabular output**
 
-Following table with `.fancyspectra.txt` prefix is generated,
+Following table with `.qstat.txt` prefix is generated,
 
 |Column|Description
 |------|-----------
-|Len|Length of CDR3 nucleotide sequence
-|Other|Frequency of clonotypes with a given CDR3 length, other than top N
-|Clonotype#N, e.g. CASRLLRAGSTEAFF| Clonotype frequency, at the corresponding CDR3 length
-|Clonotype#N-1|...
-|...|...
+|Type|Detalization level: `set`, `quantile` or `top`
+|Name|Variable name: "1", "Q1", "CASSLAPGATNEKLFF", etc
+|Value|Corresponding relative abundance
 
 **Graphical output**
+
+Following plot with `.qstat.pdf` prefix is generated,
 
 [[/images/modules/diversity-qstat.png]]
 
