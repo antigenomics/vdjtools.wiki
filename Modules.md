@@ -153,7 +153,7 @@ java -Xmx4G -jar vdjtools.jar PlotFancySpectratype [options] sample.txt output_p
 |Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
 |:-----------:|:-----------:|:----------:|------------
 |`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
-|`-t`|`--top`|int|Number of top clonotypes to visualize
+|`-t`|`--top`|int|Number of top clonotypes to visualize. Should not exceed 20, default is 10
 |`-h`|`--help`||Display help message
 
 **Tabular output**
@@ -204,7 +204,41 @@ An image having the same name as the output table, with the exception of `.pdf` 
 [[/images/modules/basic-fancyvj.png]]
 
 ### PlotSpectratypeV
+
+Plots a spectratype that also displays CDR3 length distribution for clonotypes from top N Variable segment families.
+
+**Command line usage**
+
+```
+java -Xmx4G -jar vdjtools.jar PlotSpectratypeV [options] sample.txt output_prefix
+```
+
+**Parameters**
+
+|Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
+|:-----------:|:-----------:|:----------:|------------
+|`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-t`|`--top`|int|Number of top (by frequency) V segments to visualize. Should not exceed 12 default is 12
+|`-h`|`--help`||Display help message
+
+**Tabular output**
+
+Following table with `.spectraV.txt` prefix is generated,
+
+|Column|Description
+|------|-----------
+|Len|Length of CDR3 nucleotide sequence
+|Other|Frequency of clonotypes with a given CDR3 length, having V segments other than the top N
+|Segment#N, e.g. TRBV10-1| Frequency of clonotypes with a given V segment at the corresponding CDR3 length
+|Segment#N-1|...
+|...|...
+
+**Graphical output**
+
+The following pdf file with `.spectraV.pdf` suffix,
+
 [[/images/modules/basic-spectrav.png]]
+
 ### FilterNonFunctional
 
 ## Diversity
