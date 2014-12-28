@@ -257,7 +257,7 @@ The following image file with `.spectraV.[unwt or wt depending on -u parameter].
 
 ### FilterNonFunctional
 
-Filters non-functional (non-coding) clonotypes, i.e. the ones that contain a stop codon or frameshift in their receptor sequence
+Filters non-functional (non-coding) clonotypes, i.e. the ones that contain a stop codon or frameshift in their receptor sequence. Those clonotypes do not have any functional role, but they are useful for dissecting and studying the V-(D)-J recombination machinery as they do not pass thymic selection.
 
 **Command line usage**
 
