@@ -256,9 +256,25 @@ The following image file with `.spectraV.[unwt or wt depending on -u parameter].
 ***
 
 ## Diversity
-### CalcDiversityStats
-### RarefactionPlot
 ### PlotQuantileStats
+
+**Graphical output**
+
+[[/images/modules/diversity-qstat.png]]
+
+***
+
+### RarefactionPlot
+
+**Graphical output**
+
+[[/images/modules/diversity-rarefaction.png]]
+
+***
+
+### CalcDiversityStats
+
+***
 
 ## Intersection
 ### IntersectPair
