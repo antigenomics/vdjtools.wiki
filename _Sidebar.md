@@ -30,7 +30,7 @@
       * [PlotFancySpectratype](https://github.com/mikessh/vdjtools/wiki/Modules#plotfancyspectratype)
       * [PlotFancyVJUsage](https://github.com/mikessh/vdjtools/wiki/Modules#plotfancyvjusage)
       * [PlotSpectratypeV](https://github.com/mikessh/vdjtools/wiki/Modules#plotspectratypev)
-      * [FilterNonFunctional](https://github.com/mikessh/vdjtools/wiki/Modules#filternonfuncitonal)
+      * [FilterNonFunctional](https://github.com/mikessh/vdjtools/wiki/Modules#filternonfunctional)
    * [Diversity](https://github.com/mikessh/vdjtools/wiki/Modules#diversity)
       * [CalcDiversityStats](https://github.com/mikessh/vdjtools/wiki/Modules#calcdiversitystats)
       * [RarefactionPlot](https://github.com/mikessh/vdjtools/wiki/Modules#rarefactionplot)
