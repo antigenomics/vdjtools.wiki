@@ -83,10 +83,10 @@ java -Xmx4G -jar vdjtools.jar CalcSegmentUsage \
 |`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-u`|`--unweighted`||Instead of computing read frequency, will compute the number of unique clonotypes with specific /J segments
-|`-p`|`--plot`||Turns on plotting. See [Common parameters]
-|`-f`|`--factor`|string|Specifies plotting factor. See [Common parameters]
-|`-n`|`--numeric`||Specifies if plotting factor is numeric. See [Common parameters]
-|`-l`|`--label`|string|Specifies label used for plotting. See [Common parameters]
+|`-p`|`--plot`||Turns on plotting. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-f`|`--factor`|string|Specifies plotting factor. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-n`|`--numeric`||Specifies if plotting factor is numeric. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-l`|`--label`|string|Specifies label used for plotting. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-h`|`--help`||Display help message
 
 **Tabular output**
@@ -298,6 +298,28 @@ Following plot with `.qstat.pdf` prefix is generated,
 ### RarefactionPlot
 
 Plots rarefaction curves for specified list of samples, that is, the dependencies between sample diversity and sample size. Those curves are interpolated from 0 to the current sample size and then extrapolated up to the size of the largest of samples, allowing comparison of diversity estimates. Interpolation and extrapolation are based on multinomial models, see [Colwell *et al*](http://viceroy.eeb.uconn.edu/estimates/EstimateSPages/EstSUsersGuide/References/ColwellEtAl2012.pdf)) for details.
+
+```
+java -Xmx4G -jar vdjtools.jar CalcSegmentUsage \
+[options] [sample1.txt sample2.txt ... if -m is not specified] output_prefix
+```
+
+**Parameters**
+
+|Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
+|:-----------:|:-----------:|:----------:|------------
+|`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-i`|`--intersect-type`|string| Set the intersection type used to collapse clonotypes before computing diversity. Defaults to `strict` (don't collapse at all). See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-s`|`--steps`|integer|Set the total number of points in the rarefaction curve, default is `101`
+|`-f`|`--factor`|string|Specifies plotting factor. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-n`|`--numeric`||Specifies if plotting factor is numeric. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-l`|`--label`|string|Specifies label used for plotting. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+| |`--wide-plot`||Set wide plotting area
+|`-h`|`--help`||Display help message
+
+**Tabular output**
+
 
 **Graphical output**
 
