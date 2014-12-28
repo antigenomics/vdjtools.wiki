@@ -103,7 +103,7 @@ Images, having the same name as tables, with the exception of `.pdf` extension a
 
 ### CalcSpectratype
 
-Calculate [spectratype](http://www.jimmunol.org/content/152/10/5109.full.pdf+html), that is, histogram of read counts by CDR3 nucleotide length
+Calculates [spectratype](http://www.jimmunol.org/content/152/10/5109.full.pdf+html), that is, histogram of read counts by CDR3 nucleotide length
 
 **Command line usage**
 
