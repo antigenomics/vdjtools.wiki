@@ -170,7 +170,7 @@ Following table with `.fancyspectra.txt` prefix is generated,
 
 **Graphical output**
 
-The following pdf file with `.fancyspectra.pdf`,
+The following pdf file with `.fancyspectra.pdf` suffix,
 
 [[/images/modules/basic-fancyspectra.png]]
 
@@ -199,7 +199,7 @@ A matrix with rows corresponding to different J segments and columns correspondi
 
 **Graphical output**
 
-An image having the same name as the output table, with the exception of `.pdf` extension is generated.
+An image having the same name as the output table, with the exception of `.pdf` extension is generated. Arcs correspond to different V and J segments, scaled to their frequency in sample. Ribbons represent V-J pairings and their size is scaled to the pairing frequency. 
 
 [[/images/modules/basic-fancyvj.png]]
 
