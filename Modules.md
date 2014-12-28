@@ -76,7 +76,7 @@ java -Xmx4G -jar vdjtools.jar CalcSegmentUsage \
 |:-----------:|:-----------:|:----------:|------------
 |`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
-|`-u`|`--unweighted`||Instead of computing read frequency, will compute the frequency of clonotypes with specific /J segments
+|`-u`|`--unweighted`||Instead of computing read frequency, will compute the number of unique clonotypes with specific /J segments
 |`-p`|`--plot`||Turns on plotting. See [Common parameters]
 |`-f`|`--factor`|string|Specifies plotting factor. See [Common parameters]
 |`-n`|`--numeric`||Specifies if plotting factor is numeric. See [Common parameters]
@@ -118,7 +118,7 @@ java -Xmx4G -jar vdjtools.jar CalcSpectratype \
 |:-----------:|:-----------:|:----------:|------------
 |`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
-|`-u`|`--unweighted`||Instead of computing read frequency, will compute the frequency of clonotypes with specific CDR3 length
+|`-u`|`--unweighted`||Instead of computing read frequency, will compute the number of unique clonotypes with specific CDR3 length
 |`-a`|`--amino-acid`||Will use CDR3 amino acid sequences for calculation instead of nucleotide ones
 |`-h`|`--help`||Display help message
 
@@ -176,7 +176,33 @@ The following pdf file with `.fancyspectra.pdf`,
 
 
 ### PlotFancyVJUsage
+
+Plots a [circos](http://circos.ca/)-style V-J usage plot displaying the frequency of various V-J junctions.
+
+**Command line usage**
+
+```
+java -Xmx4G -jar vdjtools.jar PlotFancyVJUsage [options] sample.txt output_prefix
+```
+
+**Parameters**
+
+|Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
+|:-----------:|:-----------:|:----------:|------------
+|`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-u`|`--unweighted`||Instead of computing read frequency, will compute the number of unique clonotypes with specific V-J junctions
+|`-h`|`--help`||Display help message
+
+**Tabular output**
+
+A matrix with rows corresponding to different J segments and columns corresponding to different V segments. Each cells contains the frequency of a give V-J junction. The file has `.fancyvj.[unwt or wt depending on -u parameter].txt` suffix.
+
+**Graphical output**
+
+An image having the same name as the output table, with the exception of `.pdf` extension is generated.
+
 [[/images/modules/basic-fancyvj.png]]
+
 ### PlotSpectratypeV
 [[/images/modules/basic-spectrav.png]]
 ### FilterNonFunctional
