@@ -97,7 +97,9 @@ The following tables with `.segments.[unw or w depending on -u parameter].[V or 
 
 **Graphical output**
 
-[[/images/basic-segmentusage.txt]]
+Images, having the same name as tables, with the exception of `.pdf` extension are created if plotting is on, displaying segment usage heatmap and hierarchical clustering for samples and segment.
+
+[[/modules/basic-segmentusage.txt]]
 
 ### CalcSpectratype
 ### PlotFancySpectratype
