@@ -342,6 +342,47 @@ A figure with the same suffix as output table and `.pdf` extension is provided. 
 
 ### CalcDiversityStats
 
+Computes a set of diversity statistics, including observed diversity.
+
+The estimates computed on original data could be biased by uneven sampling depth (sample size), of those only `chaoE` is properly normalized to be compared between samples. While not good for between-sample comparison, the lower bound total diversity estimates provided for original data are most useful for studying the fundamental properties of repertoires under study, i.e. to answer how large could the repertoire diversity of entire organism. 
+
+
+```
+java -Xmx4G -jar vdjtools.jar CalcDiversityStats \
+[options] [sample1.txt sample2.txt ... if -m is not specified] output_prefix
+```
+
+**Parameters**
+
+|Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
+|:-----------:|:-----------:|:----------:|------------
+|`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-i`|`--intersect-type`|string| Set the intersection type used to collapse clonotypes before computing diversity. Defaults to `strict` (don't collapse at all). See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-x`|`--downsample-to`|integer|Set the sample size to interpolate the diversity estimates via resampling. Default = size of smallest sample. Applies to diversity estimates stored in `.resampled.txt` table
+|`-X`|`--extrapolate-to`|integer|Set the sample size to extrapolate the diversity estimates. Default = size of largest sample. Currently, only applies to `chaoE` diversity estimate.
+|`-h`|`--help`||Display help message
+
+**Tabular output**
+
+Two tables with `diversity.[intersection type shorthand].txt` and `diversity.[intersection type shorthand].resampled.txt` are generated, containing diversity estimates computed on original and down-sampled datasets respectively.
+
+Note that `chaoE` estimate is only present in the table generated for original samples. Both tables contain means and standard deviations of diversity estimates. Also note that standard deviation and mean values for down-sampled datasets are computed based on N=3 re-samples.
+
+|Column|Definition
+|------|----------
+|sample_id|Sample unique identifier
+|...|Sample metadata columns, see [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
+|x|Subsample size, reads
+|mean|Mean diversity at given size
+|ciL|Lower bound of 95% confidence interval
+|ciU|Upper bound of 95% confidence interval
+|type|Data point type: `0=interpolation`, `1=exact`, `2=extrapolation`
+
+**Graphical output**
+
+none
+
 ***
 
 ## Intersection
