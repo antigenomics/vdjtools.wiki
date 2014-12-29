@@ -381,15 +381,18 @@ Two tables with `diversity.[intersection type shorthand].txt` and `diversity.[in
 
 Note that `chaoE` estimate is only present in the table generated for original samples. Both tables contain means and standard deviations of diversity estimates. Also note that standard deviation and mean values for down-sampled datasets are computed based on N=3 re-samples.
 
+Here is an example column layout, similar between both output tables
+
 |Column|Definition
 |------|----------
 |sample_id|Sample unique identifier
 |...|Sample metadata columns, see [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
-|x|Subsample size, reads
-|mean|Mean diversity at given size
-|ciL|Lower bound of 95% confidence interval
-|ciU|Upper bound of 95% confidence interval
-|type|Data point type: `0=interpolation`, `1=exact`, `2=extrapolation`
+|reads|Number of reads in the sample
+|diversity|Diversity of the original sample
+|extrapolate_reads / resample_reads|The reads used to extrapolate (`chaoE` case) or re-sample in order to compute present diversity estiamtes
+|&lt;_name_&gt;_mean|Mean value of the diversity estimate &lt;_name_&gt;
+|&lt;_name_&gt;_std|Standard deviation of the diversity estimate &lt;_name_&gt;
+|...|...
 
 **Graphical output**
 
