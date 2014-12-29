@@ -299,6 +299,8 @@ Following plot with `.qstat.pdf` prefix is generated,
 
 Plots rarefaction curves for specified list of samples, that is, the dependencies between sample diversity and sample size. Those curves are interpolated from 0 to the current sample size and then extrapolated up to the size of the largest of samples, allowing comparison of diversity estimates. Interpolation and extrapolation are based on multinomial models, see [Colwell *et al*](http://viceroy.eeb.uconn.edu/estimates/EstimateSPages/EstSUsersGuide/References/ColwellEtAl2012.pdf) for details.
 
+**Command line usage**
+
 ```
 java -Xmx4G -jar vdjtools.jar RarefactionPlot \
 [options] [sample1.txt sample2.txt ... if -m is not specified] output_prefix
@@ -342,13 +344,20 @@ A figure with the same suffix as output table and `.pdf` extension is provided. 
 
 ### CalcDiversityStats
 
-Computes a set of diversity statistics, including observed diversity, [Chao](http://viceroy.eeb.uconn.edu/estimates/EstimateSPages/EstSUsersGuide/References/ColwellEtAl2012.pdf) and [Efron-Thisted](www.jstor.org/stable/2335721) lower bound total diversity (LBTD) estimates, [Shannon-Weaver](http://www.esajournals.org/doi/abs/10.2307/1934352) and [Inverse Simpson](http://www.esajournals.org/doi/abs/10.2307/1934352) diversity indices, [extrapolated Chao diversity estimate](http://viceroy.eeb.uconn.edu/estimates/EstimateSPages/EstSUsersGuide/References/ColwellEtAl2012.pdf) (`chaoE`).
+Computes a set of diversity statistics, including
+* Observed diversity
+* [Chao](http://viceroy.eeb.uconn.edu/estimates/EstimateSPages/EstSUsersGuide/References/ColwellEtAl2012.pdf) and [Efron-Thisted](www.jstor.org/stable/2335721) lower bound total diversity (LBTD) estimates
+* [Shannon-Weaver](http://www.esajournals.org/doi/abs/10.2307/1934352) and [Inverse Simpson](http://www.esajournals.org/doi/abs/10.2307/1934352) diversity indices
+* [Extrapolated Chao diversity estimate](http://viceroy.eeb.uconn.edu/estimates/EstimateSPages/EstSUsersGuide/References/ColwellEtAl2012.pdf) (`chaoE`).
 
-The estimates computed on original data could be biased by uneven sampling depth (sample size), of those only `chaoE` is properly normalized to be compared between samples. While not good for between-sample comparison, the LBTD estimates provided for original data are most useful for studying the fundamental properties of repertoires under study, i.e. to answer the question how large the repertoire diversity of an entire organism could be.
+Diversity stats are computed in two modes: using original data and via several re-sampling steps (usually down-sampling to the size of smallest dataset).
 
-Estimates computed using re-sampling are useful for between-sample comparison, e.g. we have successfully used the re-sampled (normalized) observed diversity to measure the repertoire aging trends (see [this](http://www.ncbi.nlm.nih.gov/pubmed/24510963) paper).
+* The estimates computed on original data could be biased by uneven sampling depth (sample size), of those only `chaoE` is properly normalized to be compared between samples. While not good for between-sample comparison, the LBTD estimates provided for original data are most useful for studying the fundamental properties of repertoires under study, i.e. to answer the question how large the repertoire diversity of an entire organism could be.
+* Estimates computed using re-sampling are useful for between-sample comparison, e.g. we have successfully used the re-sampled (normalized) observed diversity to measure the repertoire aging trends (see [this](http://www.ncbi.nlm.nih.gov/pubmed/24510963) paper).
 
 In our recent experience the `chaoE` estimate and LBTD estimates compared on re-sampled data provide best results for between-sample comparisons.
+
+**Command line usage**
 
 ```
 java -Xmx4G -jar vdjtools.jar CalcDiversityStats \
