@@ -58,22 +58,25 @@ $VDJTOOLS PlotSpectratypeV -S mitcr ./samples/A4-i125.txt.gz ./out/4
 $VDJTOOLS PlotFancyVJUsage -S mitcr ./samples/A4-i125.txt.gz ./out/5
 
 # Diversity
-$VDJTOOLS CalcDiversityStats $PARAMS ./out/6
+$VDJTOOLS PlotQuantileStats -S mitcr ./samples/A4-i125.txt.gz ./out/6
+# Compute the resampling-based diversity estimates by selecting half
+# of the reads (all samples contain 10000 reads)
+$VDJTOOLS CalcDiversityStats $PARAMS -x 5000 ./out/7
 # -l specifies metadata column used as label
-$VDJTOOLS RarefactionPlot $PARAMS -f age -n -l sample.id ./out/7
+$VDJTOOLS RarefactionPlot $PARAMS -f age -n -l sample.id ./out/8
 
 # Intersect
-$VDJTOOLS IntersectPair -S mitcr -c 100 -p ./samples/A4-i189.txt.gz ./samples/A4-i190.txt.gz ./out/8
+$VDJTOOLS IntersectPair -S mitcr -c 100 -p ./samples/A4-i189.txt.gz ./samples/A4-i190.txt.gz ./out/9
 # computes various metrics characterizing divergence between repertoires
-$VDJTOOLS BatchIntersectPair $PARAMS ./out/9
+$VDJTOOLS BatchIntersectPair $PARAMS ./out/10
 # plotting routine is separated from time-consuming batch intersection
 # sample clustering is performed on this stage
-$VDJTOOLS BatchIntersectPairPlot -f age -n -l sample.id ./out/9
+$VDJTOOLS BatchIntersectPairPlot -f age -n -l sample.id ./out/10
 
 # Annotation
 # you can use flexible filter for scanning dataset that accepts regexp syntax, 
 # '__' marks the column in annotation database aka VDJdb
-$VDJTOOLS ScanDatabase $PARAMS -f --filter "__origin__=~/EBV/" ./out/10
+$VDJTOOLS ScanDatabase $PARAMS -f --filter "__origin__=~/EBV/" ./out/11
 ```
 
 Below is an example of ```CalcSegmentUsage``` graphical output:
