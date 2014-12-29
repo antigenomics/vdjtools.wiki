@@ -388,8 +388,8 @@ Here is an example column layout, similar between both output tables
 |sample_id|Sample unique identifier
 |...|Sample metadata columns, see [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
 |reads|Number of reads in the sample
-|diversity|Diversity of the original sample
-|extrapolate_reads / resample_reads|The reads used to extrapolate (`chaoE` case) or re-sample in order to compute present diversity estiamtes
+|diversity|Diversity of the original sample (after collapsing to unique clonotypes according to `-i` parameter)
+|extrapolate_reads / resample_reads|The reads used to extrapolate or re-sample in order to compute present diversity estiamtes
 |&lt;_name_&gt;_mean|Mean value of the diversity estimate &lt;_name_&gt;
 |&lt;_name_&gt;_std|Standard deviation of the diversity estimate &lt;_name_&gt;
 |...|...
