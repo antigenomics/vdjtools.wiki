@@ -402,6 +402,39 @@ none
 
 ## Intersection
 ### IntersectPair
+
+Intersects clonotype lists from a pair of samples. 
+
+**Command line usage**
+
+```
+java -Xmx4G -jar vdjtools.jar IntersectPair [options] sample1.txt sample2.txt output_prefix
+```
+
+**Parameters**
+
+|Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
+|:-----------:|:-----------:|:----------:|------------
+|`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-i`|`--intersect-type`|string| Sample intersection rule. Defaults to `strict`. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-t`|`--top`|int|Number of top clonotypes to visualize on stack are plot and provide in the collapsed joint table. Should not exceed 100, default is 200
+|`-p`|`--plot`||Turns on plotting. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-h`|`--help`||Display help message
+
+**Tabular output**
+
+Two joint clonotype abundance tables with `table.[intersection type shorthand].txt` and `table.[intersection type shorthand].collapsed.txt` suffices are generated. The latter one is collapsed up to top N clonotypes.
+
+**Graphical output**
+
+A composite plot having `.paired.[intersection type shorthand].scatter.pdf` suffix is generated. It contains a scatterplot of clonotype abundances that show overlapping clonotypes and a linear regression. Point size is scaled to clonotype abundance. The plot also contains two marginal histograms each composed of the overlapping (red) and total clonotype (grey) abundance distributions in corresponding sample. Histograms are weighted by clonotype abundance, i.e. they show read distribution by clonotype size.
+
+[[/images/modules/intersect-pair-scatter.png]]
+
+The second plot file with `.pair.table.[intersection type shorthand].collapsed.pdf` suffix contains a clonotype abundance stack area plot. It shows details for top N clonotypes, as well as collapsed ("NotShown") and non-overlapping ("NonOverlapping") clonotypes. Clonotype CDR3 amino acid sequence is plotted against the sample where the clonotype reaches maximum abundance. 
+
+[[/images/modules/intersect-pair-stack.png]]
+
 ### BatchIntersectPair
 ### BatchIntersectPairPlot
 ### IntersectSequential
