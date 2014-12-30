@@ -423,7 +423,9 @@ java -Xmx4G -jar vdjtools.jar IntersectPair [options] sample1.txt sample2.txt ou
 
 **Tabular output**
 
-Two joint clonotype abundance tables with `table.[intersection type shorthand].txt` and `table.[intersection type shorthand].collapsed.txt` suffices are generated. The latter one is collapsed up to top N clonotypes.
+Two joint clonotype abundance tables with `table.[intersection type shorthand].txt` and `table.[intersection type shorthand].collapsed.txt` suffices are generated. The latter one is collapsed up to top N clonotypes. See tabular output in [IntersectSequential](https://github.com/mikessh/vdjtools/wiki/Modules#intersectsequential) section for detailed description of table fields.
+
+A summary table (`pair.[intersection type shorthand].summary.txt` suffix) containing information on sample overlap size, etc, is also provided. See tabular output in [BatchIntersectPair](https://github.com/mikessh/vdjtools/wiki/Modules#batchintersectpair) section for details.
 
 **Graphical output**
 
