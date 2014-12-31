@@ -460,7 +460,7 @@ java -Xmx4G -jar vdjtools.jar BatchIntersectPair \
 
 **Tabular output**
 
-A table suffixed `intersect.batch.[intersection type shorthand].summary.txt` with a comprehensive information on sample pair intersections is generated. This table is non-redundant: it contains `N * (N - 1) / 2` rows corresponding to upper diagonal of matrix of possible pairs `(i,j)`.
+A table suffixed `intersect.batch.[intersection type shorthand].summary.txt` with a comprehensive information on sample pair intersections is generated. This table is non-redundant: it contains `N * (N - 1) / 2` rows corresponding to upper diagonal of matrix of possible pairs `(i,j)`. Table layout is given below.
 
 |General info
 |-----
