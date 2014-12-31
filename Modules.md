@@ -530,6 +530,10 @@ java -Xmx4G -jar vdjtools.jar BatchIntersectPairPlot \
 |`-l`|`--label`|string|Specifies label used for plotting. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-h`|`--help`||Display help message
 
+**Tabular output**
+
+**Graphical output**
+
 ### IntersectSequential
 ### PoolSamples
 
