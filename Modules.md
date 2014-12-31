@@ -482,7 +482,7 @@ A table suffixed `intersect.batch.[intersection type shorthand].summary.txt` wit
 |freq21|...
 |R|Correlation between relative abundances of overlapping clonotypes in first and second samples
 |D|The diversity of overlap, equals to `div12 / (div1 * div2)`
-|F|Relative abundance of overlapping clonotypes, equals to `&radic;(freq1*freq2)`
+|F|Relative abundance of overlapping clonotypes, equals to `&#x221a;(freq1*freq2)`
 
 **Graphical output**
 
