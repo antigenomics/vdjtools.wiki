@@ -403,7 +403,7 @@ none
 ## Intersection
 ### IntersectPair
 
-Intersects clonotype lists from a pair of samples. 
+Intersects clonotype lists from a pair of samples.
 
 **Command line usage**
 
@@ -423,21 +423,71 @@ java -Xmx4G -jar vdjtools.jar IntersectPair [options] sample1.txt sample2.txt ou
 
 **Tabular output**
 
-Two joint clonotype abundance tables with `table.[intersection type shorthand].txt` and `table.[intersection type shorthand].collapsed.txt` suffices are generated. The latter one is collapsed up to top N clonotypes. See tabular output in [IntersectSequential](https://github.com/mikessh/vdjtools/wiki/Modules#intersectsequential) section for detailed description of table fields.
+Two joint clonotype abundance tables with `paired.[intersection type shorthand].table.txt` and `paired.[intersection type shorthand].table.collapsed.txt` suffices are generated. The latter one is collapsed up to top N clonotypes. See tabular output in [IntersectSequential](https://github.com/mikessh/vdjtools/wiki/Modules#intersectsequential) section for detailed description of table fields.
 
-A summary table (`pair.[intersection type shorthand].summary.txt` suffix) containing information on sample overlap size, etc, is also provided. See tabular output in [BatchIntersectPair](https://github.com/mikessh/vdjtools/wiki/Modules#batchintersectpair) section for details.
+A summary table (`paired.[intersection type shorthand].summary.txt` suffix) containing information on sample overlap size, etc, is also provided. See tabular output in [BatchIntersectPair](https://github.com/mikessh/vdjtools/wiki/Modules#batchintersectpair) section for details.
 
 **Graphical output**
 
-A composite plot having `.paired.[intersection type shorthand].scatter.pdf` suffix is generated. It contains a scatterplot of clonotype abundances that show overlapping clonotypes and a linear regression. Point size is scaled to clonotype abundance. The plot also contains two marginal histograms each composed of the overlapping (red) and total clonotype (grey) abundance distributions in corresponding sample. Histograms are weighted by clonotype abundance, i.e. they show read distribution by clonotype size.
+A composite plot having `paired.[intersection type shorthand].scatter.pdf` suffix is generated. It contains a scatterplot of clonotype abundances that show overlapping clonotypes and a linear regression. Point size is scaled to clonotype abundance. The plot also contains two marginal histograms each composed of the overlapping (red) and total clonotype (grey) abundance distributions in corresponding sample. Histograms are weighted by clonotype abundance, i.e. they show read distribution by clonotype size.
 
 [[/images/modules/intersect-pair-scatter.png]]
 
-The second plot file with `.pair.table.[intersection type shorthand].collapsed.pdf` suffix contains a clonotype abundance stack area plot. It shows details for top N clonotypes, as well as collapsed ("NotShown") and non-overlapping ("NonOverlapping") clonotypes. Clonotype CDR3 amino acid sequence is plotted against the sample where the clonotype reaches maximum abundance. 
+The second plot file with `.paired.[intersection type shorthand].table.collapsed.pdf` suffix contains a clonotype abundance stack area plot. It shows details for top N clonotypes, as well as collapsed ("NotShown") and non-overlapping ("NonOverlapping") clonotypes. Clonotype CDR3 amino acid sequence is plotted against the sample where the clonotype reaches maximum abundance. 
 
 [[/images/modules/intersect-pair-stack.png]]
 
 ### BatchIntersectPair
+
+Performs clonotype list intersections between all possible pairs of provided samples. At least 3 samples should be provided. Note that this is one of most memory-demanding routines, as it will load all samples into memory at once (unless used with `--low-mem` option). While this tool provides only a tabular output, it should be used together with [BatchIntersectPairPlot](https://github.com/mikessh/vdjtools/wiki/Modules#batchintersectpairplot) which performs cluster analysis and visualization.
+
+**Command line usage**
+
+```
+java -Xmx4G -jar vdjtools.jar BatchIntersectPair \
+[options] [sample1.txt sample2.txt sample3.txt ... if -m is not specified] output_prefix
+```
+
+**Parameters**
+
+|Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
+|:-----------:|:-----------:|:----------:|------------
+|`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-i`|`--intersect-type`|string| Sample intersection rule. Defaults to `aa`. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+| |`--low-mem`||Low memory mode, will keep only a pair of samples in memory during execution, but run much slower.
+|`-h`|`--help`||Display help message
+
+**Tabular output**
+
+A table suffixed `intersect.batch.[intersection type shorthand].summary.txt` with a comprehensive information on sample pair intersections is generated. This table is non-redundant: it contains `N * (N - 1) / 2` rows corresponding to upper diagonal of matrix of possible pairs `(i,j)`.
+
+|Column|Description
+|------|-----------
+|1_sample_id|First sample unique identifier
+|2_sample_id|Second sample unique identifier
+|1_...|First sample metadata columns. See [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
+|2_...|Second sample metadata columns
+|div1|Total number of clonotypes in the first sample after identical clonotypes are collapsed based on intersection type `-i`
+|div2|Same as above, second sample
+|div12|Number of overlapping clonotypes
+|div21|Same as above
+|count1|Total number of reads in the first sample
+|count2|...
+|count12|For clonotypes **overlapping** between two samples: total number of reads they have in the **first** sample
+|count21|...
+|freq1|Total clonotype relative abundance for the first sample (should be 1.0 if sample is unaltered)
+|freq2|...
+|freq12|For clonotypes **overlapping** between two samples: their sum of relative abundances in the **first** sample
+|freq21|...
+|R|Correlation between relative abundances of overlapping clonotypes in first and second samples
+|D|The diversity of overlap, equals to `div12 / (div1 * div2)`
+|F|Relative abundance of overlapping clonotypes, equals to `&radic;(freq1*freq2)`
+
+**Graphical output**
+
+none
+
 ### BatchIntersectPairPlot
 ### IntersectSequential
 ### PoolSamples
