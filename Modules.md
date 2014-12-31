@@ -481,6 +481,12 @@ A table suffixed `intersect.batch.[intersection type shorthand].summary.txt` wit
 |freq2|...
 |freq12|For clonotypes **overlapping** between two samples: their sum of relative abundances in the **first** sample
 |freq21|...
+
+|Overlap metrics
+|-----
+
+|Column|Description
+|------|-----------
 |R|Correlation between relative abundances of overlapping clonotypes in first and second samples
 |D|The diversity of overlap, equals to `div12 / (div1 * div2)`
 |F|Relative abundance of overlapping clonotypes, equals to `sqrt(freq1*freq2)`
@@ -489,6 +495,12 @@ A table suffixed `intersect.batch.[intersection type shorthand].summary.txt` wit
 |vjJSD|Same as above for the concatenated Variable and Joining segment usage distributions, i.e. histograms with `#V unique segments + #J unique segments` bins each
 |vj2JSD|Same as above for the Variable-Joining junction usage matrix, i.e. histograms with `#V unique segments * #J unique segments` bins each
 |sJSD|Jensen-Shannon divergence of spectratypes
+
+|Sample metadata
+|-----
+
+|Column|Description
+|------|-----------
 |1_...|First sample metadata columns. See [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
 |2_...|Second sample metadata columns
 
