@@ -523,7 +523,7 @@ java -Xmx4G -jar vdjtools.jar BatchIntersectPairPlot \
 
 |Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
 |:-----------:|:-----------:|:----------:|------------
-|`-m`|`--measure`|Specifies which sample overlap metric to use. Defaults to `F2`. Allowed values: `R`,`D`,`F`,`F2`,`vJSD`,`vjJSD`,`vj2JSD` and `sJSD`. See tabular output of BatchIntersectPair for details. 
+|`-m`|`--measure`|string|Specifies which sample overlap metric to use. Defaults to `F2`. Allowed values: `R`,`D`,`F`,`F2`,`vJSD`,`vjJSD`,`vj2JSD` and `sJSD`. See tabular output of BatchIntersectPair for details. 
 |`-i`|`--intersect-type`|string| Intersection type, should be the same as used in BatchIntersectPair. Defaults to `aa`. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-f`|`--factor`|string|Specifies plotting factor. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-n`|`--numeric`||Specifies if plotting factor is numeric. Also determines how the post-hoc tests for relation between factor value and clustering are performed. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
