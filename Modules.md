@@ -466,8 +466,6 @@ A table suffixed `intersect.batch.[intersection type shorthand].summary.txt` wit
 |------|-----------
 |1_sample_id|First sample unique identifier
 |2_sample_id|Second sample unique identifier
-|1_...|First sample metadata columns. See [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
-|2_...|Second sample metadata columns
 |div1|Total number of clonotypes in the first sample after identical clonotypes are collapsed based on intersection type `-i`
 |div2|Same as above, second sample
 |div12|Number of overlapping clonotypes
@@ -482,7 +480,14 @@ A table suffixed `intersect.batch.[intersection type shorthand].summary.txt` wit
 |freq21|...
 |R|Correlation between relative abundances of overlapping clonotypes in first and second samples
 |D|The diversity of overlap, equals to `div12 / (div1 * div2)`
-|F|Relative abundance of overlapping clonotypes, equals to &#x221a;`&#x221a;(freq1*freq2)`
+|F|Relative abundance of overlapping clonotypes, equals to `sqrt(freq1*freq2)`
+|F2|Given fi1 and fi2 are the frequency of i'th overlapping clonotype in sample 1 and 2 respectively, equals to `sum(sqrt(fi1 * fi2), i=1..div12)`
+|vJSD|[Jensen-Shannon divergence](https://www.cise.ufl.edu/~anand/sp06/jensen-shannon.pdf) of Variable segment usage distribution between two samples
+|vjJSD|Same as above for the concatenated Variable and Joining segment usage histograms (with `#V unique segments + #J unique segments` number of bins)
+|vj2JSD|Same as above for the Variable-Joining junction usage matrix  (with `#V unique segments * #J unique segments` number of bins)
+|sJSD|Jensen-Shannon divergence of spectratypes
+|1_...|First sample metadata columns. See [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
+|2_...|Second sample metadata columns
 
 **Graphical output**
 
