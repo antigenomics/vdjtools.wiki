@@ -532,7 +532,16 @@ java -Xmx4G -jar vdjtools.jar BatchIntersectPairPlot \
 
 **Tabular output**
 
+Three auxillary tables are generated:
+* Table prefixed `mds.coords.[value of -i argument].[value of -m argument].txt` contains coordinates of samples computed using multi-dimensional scaling (MDS)
+* In case `-n` is not specified a table prefixed `mds.perms.[value of -i argument].[value of -m argument].txt` contains results of within- and between-cluster distances generated using sample label permutation
+* In case `-k` is specified, a table prefixed `mds.cut$k.[value of -i argument].[value of -m argument].txt` is generated. It contains cluster labels for samples obtained using dendrogram cutting
+
 **Graphical output**
+
+[[/images/modules/intersect-batch-dendro.png]]
+[[/images/modules/intersect-batch-mds.png]]
+[[/images/modules/intersect-batch-mds-perms.png]]
 
 ### IntersectSequential
 ### PoolSamples
