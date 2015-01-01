@@ -534,14 +534,22 @@ java -Xmx4G -jar vdjtools.jar BatchIntersectPairPlot \
 
 Three auxillary tables are generated:
 * Table prefixed `mds.coords.[value of -i argument].[value of -m argument].txt` contains coordinates of samples computed using multi-dimensional scaling (MDS)
-* In case `-n` is not specified a table prefixed `mds.perms.[value of -i argument].[value of -m argument].txt` contains results of within- and between-cluster distances generated using sample label permutation
-* In case `-k` is specified, a table prefixed `mds.cut$k.[value of -i argument].[value of -m argument].txt` is generated. It contains cluster labels for samples obtained using dendrogram cutting
+* In case `-n` is not specified a table prefixed `perms.[value of -i argument].[value of -m argument].txt` contains results of within- and between-cluster distances generated using sample label permutation
+* In case `-k` is specified, a table prefixed `hc.cut$k.[value of -i argument].[value of -m argument].txt` is generated. It contains cluster labels for samples obtained using dendrogram cutting
 
 **Graphical output**
 
+Hierarchical clustering output is stored in a file prefixed `hc.[value of -i argument].[value of -m argument].pdf`. Clustering is performed using `hcl` util in R with default parameters. Distances are scaled as `-log10(.)` and `(1-.)/2` for relative overlap size and correlation respectively; in case of Jensen-Shannon divergence no scaling is performed. Node colors correspond to factor value.
+
 [[/images/modules/intersect-batch-dendro.png]]
+
+Multi-dimensional scaling is performed using `isoMDS` function from `MASS` R package with number of dimensions set as `k=2`.
+
 [[/images/modules/intersect-batch-mds.png]]
-[[/images/modules/intersect-batch-mds-perms.png]]
+
+A plot showing the significance of sample distances within- and between-groups is generated in case the factor is non-numeric (`-n`). It contains a histogram of distances obtained using permutations with red vertical line indicating the observed distance and P-value.
+
+[[/images/modules/intersect-batch-perms.png]]
 
 ### IntersectSequential
 ### PoolSamples
