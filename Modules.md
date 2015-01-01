@@ -593,9 +593,20 @@ Summary table suffixed `sequential.[value of -i argument].summary.txt` is create
 
 Two joint clonotype abundance tables with `sequential.[intersection type shorthand].table.txt` and `sequential.[intersection type shorthand].table.collapsed.txt` suffices are generated. The latter one is collapsed up to top N clonotypes. Those tables contain the following columns.
 
+> NOTE: When several clonotype variants are present in samples that correspond to the same clonotype under `-i` conditions (e.g. several Variable segment variants when `-i nt` is set), only the most frequent form is taket to final output.
 
 |Column|Description
 |------|-----------
+|count|Clonotype count, normalized so that clonotypes with smallest frequency have count of `1`
+|freq|Clonotype frequency, computed as geometric mean of clonotype frequencies in intersected samples. If clonotype is missing, its frequency is set to `1e-9`
+|cdr3nt|CDR3 nucleotide sequence, see [Input](https://github.com/mikessh/vdjtools/wiki/Input) section
+|cdr3aa|CDR3 amino acid sequence
+|v|Variable segment
+|d|Diversity segment
+|j|Joining segment
+|peak|Index of a time point at which given clonotype reaches its maximum frequency
+|&lt;sample name&gt;|Frequency of a given clonotype at corresponding sample
+|...|
 
 **Graphical output**
 
