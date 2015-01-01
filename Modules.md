@@ -15,9 +15,9 @@ There are several parameters that are commonly used among analysis routines:
 |`-i`|`--intersect-type`|string| [Intersection type](https://github.com/mikessh/vdjtools/wiki/Input#intersection-type), that specifies which clonotype features (CDR3 sequence, V/J segments, hypermutations) will be compared when checking if two clonotypes match. Allowed values: `strict`,`nt`,`ntV`,`ntVJ`,`aa`,`aaV`,`aaVJ` and `aa!nt`.
 |`-h`|`--help`|| Brings up the help message for selected routine
 |`-p`|`--plot`|| (_plotting_) Enable plotting for routines that supports it. See [this](https://github.com/mikessh/vdjtools/wiki/Installation#plotting-routines) section.
-|`-f`|`--factor`|string|(_plotting_) Name of the sample metadata column that should be treated as factor
+|`-f`|`--factor`|string|(_plotting_) Name of the sample metadata column that should be treated as factor. If the name contains spaces, the argument should be surrounded with double quotes, e.g. `-f "Treatment type"`
 |`-n`|`--factor-numeric`||(_plotting_) Treat the factor as numeric?
-|`-l`|`--label`|string|(_plotting_) Name of the sample metadata column that should be treated as label
+|`-l`|`--label`|string|(_plotting_) Name of the sample metadata column that should be treated as label. If the name contains spaces, the argument should be surrounded with double quotes, e.g. `-l "Patient id"`
 
 ***
 
@@ -533,25 +533,28 @@ java -Xmx4G -jar vdjtools.jar BatchIntersectPairPlot \
 **Tabular output**
 
 Three auxillary tables are generated:
-* Table prefixed `mds.coords.[value of -i argument].[value of -m argument].txt` contains coordinates of samples computed using multi-dimensional scaling (MDS)
-* In case `-n` is not specified a table prefixed `perms.[value of -i argument].[value of -m argument].txt` contains results of within- and between-cluster distances generated using sample label permutation
-* In case `-k` is specified, a table prefixed `hc.cut$k.[value of -i argument].[value of -m argument].txt` is generated. It contains cluster labels for samples obtained using dendrogram cutting
+* Table suffixed `mds.coords.[value of -i argument].[value of -m argument].txt` contains coordinates of samples computed using multi-dimensional scaling (MDS)
+* In case `-n` is not specified a table suffixed `perms.[value of -i argument].[value of -m argument].txt` contains results of within- and between-cluster distances generated using sample label permutation
+* In case `-k` is specified, a table suffixed `hc.cut$k.[value of -i argument].[value of -m argument].txt` is generated. It contains cluster labels for samples obtained using dendrogram cutting
 
 **Graphical output**
 
-Hierarchical clustering output is stored in a file prefixed `hc.[value of -i argument].[value of -m argument].pdf`. Clustering is performed using `hcl` util in R with default parameters. Distances are scaled as `-log10(.)` and `(1-.)/2` for relative overlap size and correlation respectively; in case of Jensen-Shannon divergence no scaling is performed. Node colors correspond to factor value.
+Hierarchical clustering output is stored in a file suffixed `hc.[value of -i argument].[value of -m argument].pdf`. Clustering is performed using `hcl` util in R with default parameters. Distances are scaled as `-log10(.)` and `(1-.)/2` for relative overlap size and correlation respectively; in case of Jensen-Shannon divergence no scaling is performed. Node colors correspond to factor value.
 
 [[/images/modules/intersect-batch-dendro.png]]
 
-Multi-dimensional scaling is performed using `isoMDS` function from `MASS` R package with number of dimensions set as `k=2`.
+Multi-dimensional scaling is performed using `isoMDS` function from `MASS` R package with number of dimensions set as `k=2`. The file is suffixed `mds.coords.[value of -i argument].[value of -m argument].pdf`.
 
 [[/images/modules/intersect-batch-mds.png]]
 
-A plot showing the significance of sample distances within- and between-groups is generated in case the factor is non-numeric (`-n`). It contains a histogram of distances obtained using permutations with red vertical line indicating the observed distance and P-value.
+A plot showing the significance of sample distances within- and between-groups is generated in case the factor is non-numeric (`-n`). It contains a histogram of distances obtained using permutations with red vertical line indicating the observed distance and P-value. The file is suffixed `perms.[value of -i argument].[value of -m argument].pdf`.
 
 [[/images/modules/intersect-batch-perms.png]]
 
 ### IntersectSequential
+
+This routine performs an all-vs-all intersection between an ordered list of samples for clonotype tracking purposes. Users can specify clonotypes from which sample to trace, e.g. the pre-therapy sample. Alternatively, the output will contain all clonotypes present in at lease 2+ samples.
+
 ### PoolSamples
 
 ## Manipulation
