@@ -417,7 +417,7 @@ java -Xmx4G -jar vdjtools.jar IntersectPair [options] sample1.txt sample2.txt ou
 |:-----------:|:-----------:|:----------:|------------
 |`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-i`|`--intersect-type`|string| Sample intersection rule. Defaults to `strict`. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
-|`-t`|`--top`|int|Number of top clonotypes to visualize on stack are plot and provide in the collapsed joint table. Should not exceed 100, default is 200
+|`-t`|`--top`|int|Number of top clonotypes to visualize explicitly on stack are plot and provide in the collapsed joint table. Should not exceed 100, default is 20
 |`-p`|`--plot`||Turns on plotting. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-h`|`--help`||Display help message
 
@@ -555,7 +555,59 @@ A plot showing the significance of sample distances within- and between-groups i
 
 This routine performs an all-vs-all intersection between an ordered list of samples for clonotype tracking purposes. Users can specify clonotypes from which sample to trace, e.g. the pre-therapy sample. Alternatively, the output will contain all clonotypes present in at lease 2+ samples.
 
+**Command line usage**
+
+```
+java -Xmx4G -jar vdjtools.jar IntersectSequential \
+[options] [sample1.txt sample2.txt sample3.txt ... if -m is not specified] output_prefix
+```
+
+**Parameters**
+
+|Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
+|:-----------:|:-----------:|:----------:|------------
+|`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-i`|`--intersect-type`|string| Sample intersection rule. Defaults to `strict`. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-f`|`--factor`|string|Specifies factor that should be treated as time variable. Factor values should be numeric. Defaults to 'time'. If such column is not present in metadata, time points are taken either from values provided with `-s` argument or sample order. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-x`|`--track-sample`|integer|A zero-based index of time point to track. If not provided, will consider all clonotypes that were detected in 2+ samples
+|`-s`|`--sequence`|`[t1,t2,...]`|Time point sequence. Unused if -m is specified. If not specified, either time values from metadata, or sample indexes (as in command line) are used.
+|`-t`|`--top`|int|Number of top clonotypes to visualize explicitly on stack are plot and provide in the collapsed joint table. Should not exceed 100, default is 200
+|`-p`|`--plot`||Turns on plotting. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-h`|`--help`||Display help message
+
+**Tabular output**
+
+Summary table suffixed `sequential.[value of -i argument].summary.txt` is created with the following columns.
+
+|Column|Description
+|------|-----------
+|1_sample_id|First sample unique identifier
+|2_sample_id|Second sample unique identifier
+|value|Value of the intersection metric
+|metric|Metric type: `diversity`, `frequency` or `count`. Metrics correspond to the number of unique clonotypes, total frequency and total read count for clonotypes overlapping between first and second sample. In case tracking is on (`-x`), only clonotypes present in tracked sample are counted. 
+|1_time|Time value for the first sample
+|2_time|Time value for the second sample
+|1_...|First sample metadata columns. See [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
+|2_...|Second sample metadata columns
+
+Two joint clonotype abundance tables with `sequential.[intersection type shorthand].table.txt` and `sequential.[intersection type shorthand].table.collapsed.txt` suffices are generated. The latter one is collapsed up to top N clonotypes. Those tables contain the following columns.
+
+
+|Column|Description
+|------|-----------
+
+**Graphical output**
+
+[[/images/modules/intersect-seq-summary.png]]
+
+[[/images/modules/intersect-seq-stackplot.png]]
+
+[[/images/modules/intersect-seq-heatplot.png]]
+
 ### PoolSamples
+
+&lt;_UNDER DEVELOPMENT_&gt;
 
 ## Manipulation
 
