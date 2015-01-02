@@ -770,7 +770,7 @@ none
 
 ### ScanDatabase
 
-Annotates a set of samples using immune receptor database based on V-(D)-J junction matching. By default uses [VDJdb](), which contains CDR3 sequences, Variable and Joining segments of known specificity obtained using literature mining. This routine supports user-provided databases and allows flexible filtering of results based on database fields. The output of ScanDatabase includes both detailed (clonotype-wise) annotation of samples and summary statistics. Only amino-acid CDR3 sequences are used in database querying.
+Annotates a set of samples using immune receptor database based on V-(D)-J junction matching. By default uses [VDJdb](https://github.com/mikessh/vdjdb), which contains CDR3 sequences, Variable and Joining segments of known specificity obtained using literature mining. This routine supports user-provided databases and allows flexible filtering of results based on database fields. The output of ScanDatabase includes both detailed (clonotype-wise) annotation of samples and summary statistics. Only amino-acid CDR3 sequences are used in database querying.
 
 **Command line usage**
 
@@ -787,10 +787,10 @@ java -Xmx4G -jar vdjtools.jar ScanDatabase \
 |`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-D`|`--database`|path|Path to an external database file. Will use built-in VDJdb if not specified.
 |`-d`|`--details`||Will provide a detailed output for each sample with annotated clonotype matches
-|`-f`|`--fuzzy`||Will query database allowing at most 2 substitutions, 1 deletion and 1 insertion but no more than 2 mismatches simultaneously.
+|`-f`|`--fuzzy`||Will query database allowing at most 2 substitutions, 1 deletion and 1 insertion but no more than 2 mismatches simultaneously. If not set, only exact matches will be reported
 ||`--filter`|`expression`|Logical filter on database columns. Supports Regex, .contains(), .startsWith(), etc. Database field names should be surrounded with `__` and will be substituted during execution. For example `"__origin__=~/EBV/"`
-||`--v-match`||V segments are required to match
-||`--j-match`||J segments are required to match
+||`--v-match`||V segment must to match
+||`--j-match`||J segment must to match
 |`-h`|`--help`||Display help message
 
 **Tabular output**
@@ -808,7 +808,7 @@ A summary table suffixed `annot.[database name].summary.txt` is generated. First
 |db_diversity_in_matches|Number of unique clonotypes in the database that matched clonotypes from the sample
 |sample_freq_in_matches|Overall frequency of unique clonotypes in the sample that matched clonotypes from the database
 
-Detailed database query results are provided for each sample if `-d` is specified. Those tables are suffixed `annot.[database name].[sample id].txt` and contain the following columns.
+Detailed database query results will be also reported for each sample if `-d` is specified. Those tables are suffixed `annot.[database name].[sample id].txt` and contain the following columns.
 
 
 |Column|Description
