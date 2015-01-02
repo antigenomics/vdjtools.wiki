@@ -698,6 +698,8 @@ Outputs filtered samples to the path specified by output prefix and creates a co
 
 none
 
+***
+
 ### ApplySampleAsFilter
 
 Retains/filters out all clonotypes found in a given sample _S_ from other samples. Useful when _S_ contains some specific cells of interest e.g. tumor-infiltrating T-cells or sorted tetramer+ T-cells.
@@ -727,6 +729,8 @@ Outputs filtered samples to the path specified by output prefix and creates a co
 **Graphical output**
 
 none
+
+***
 
 ### Decontaminate
 
@@ -760,6 +764,36 @@ Outputs filtered samples to the path specified by output prefix and creates a co
 
 none
 
+***
 
 ## Annotation
+
 ### ScanDatabase
+
+Annotates a set of samples using immune receptor database based on V-(D)-J junction matching. By default uses [VDJdb](), which contains CDR3 sequences, Variable and Joining segments of known specificity obtained using literature mining. This routine supports user-provided databases and allows flexible filtering of results based on database fields. The output of ScanDatabase includes both detailed (clonotype-wise) annotation of samples and summary statistics.
+
+**Command line usage**
+
+```
+java -Xmx4G -jar vdjtools.jar ScanDatabase \
+[options] [sample1.txt sample2.txt ... if -m is not specified] output_prefix
+```
+
+**Parameters**
+
+|Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
+|:-----------:|:-----------:|:----------:|------------
+|`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-D`|`--database`|path|Path to an external database file. Will use built-in VDJdb if not specified.
+|`-d`|`--details`||Will provide a detailed output for each sample with annotated clonotype matches
+|`-f`|`--fuzzy`||Will query database allowing a fuzzy match containing an amino-acid substitution
+||`--filter`|`logical(__field__,...)`|Logical filter on database columns. Supports Regex, .contains(), .startsWith(), etc. Database field names should be marked with `__` and will be substituted during execution. For example `"__origin__=~/EBV/"`
+|`-h`|`--help`||Display help message
+
+**Tabular output**
+
+
+**Graphical output**
+
+none
