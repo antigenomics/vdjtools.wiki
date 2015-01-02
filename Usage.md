@@ -66,12 +66,15 @@ $VDJTOOLS CalcDiversityStats $PARAMS -x 5000 ./out/7
 $VDJTOOLS RarefactionPlot $PARAMS -f age -n -l sample.id ./out/8
 
 # Intersect
-$VDJTOOLS IntersectPair -S mitcr -c 100 -p ./samples/A4-i189.txt.gz ./samples/A4-i190.txt.gz ./out/9
+$VDJTOOLS IntersectPair -S mitcr -p ./samples/A4-i189.txt.gz ./samples/A4-i190.txt.gz ./out/9
 # computes various metrics characterizing divergence between repertoires
 $VDJTOOLS BatchIntersectPair $PARAMS ./out/10
 # plotting routine is separated from time-consuming batch intersection
-# sample clustering is performed on this stage
-$VDJTOOLS BatchIntersectPairPlot -f age -n -l sample.id ./out/10
+# sample clustering is performed on this stage.
+# Here we use relative sample overlap as metric and age as continuous factor
+$VDJTOOLS BatchIntersectPairPlot -f age -n -l sample.id ./out/10 ./out/10.age
+# here we use Variable segment Jensen-Shannon divergence and sex as discrete factor
+$VDJTOOLS BatchIntersectPairPlot -m vJSD -f sex -l sample.id ./out/10 ./out/10.sex
 
 # Annotation
 # you can use flexible filter for scanning dataset that accepts regexp syntax, 
@@ -95,25 +98,29 @@ PARAMS="-S simple -m samples/metadata.txt"
 ```
 
 The following analysis routines are 
+
 ```bash
 # Basic
 $VDJTOOLS CalcBasicStats $PARAMS ./out/0
 $VDJTOOLS CalcSpectratype $PARAMS ./out/1
-$VDJTOOLS CalcSegmentUsage $PARAMS -p -f time -n ./out/2
+$VDJTOOLS CalcSegmentUsage $PARAMS -p -f "Time post HSCT, months" -n ./out/2
 
 # Diversity
+# Note that selecting the factor having spaces in its name requires using double quotes
 $VDJTOOLS CalcDiversityStats $PARAMS ./out/3
-$VDJTOOLS RarefactionPlot $PARAMS -f time -n -l sample.id ./out/4
+$VDJTOOLS RarefactionPlot $PARAMS -f "Time post HSCT, months" -n -l sample.id ./out/4
 
 # Intersect
 # this routine by default detects clonotypes that are present in 2 or more samples
-# and builds a time course for them
-$VDJTOOLS IntersectSequential $PARAMS -c 100 -p ./out/5
+# and builds a time course for them, 
+# but here we trace clonotypes from first time point setting -x 0
+$VDJTOOLS IntersectPair -S simple -p ./samples/minus48months.txt.gz ./samples/4months.txt.gz ./out/5
+$VDJTOOLS IntersectSequential $PARAMS -f "Time post HSCT, months" -x 0 -p ./out/6
 
 # Annotation
 # can also use Groovy/Java syntax in filter
 $VDJTOOLS ScanDatabase $PARAMS -f --filter \
-"__origin__.contains('CMV')||__origin__.contains('EBV')" ./out/6
+"__origin__.contains('CMV')||__origin__.contains('EBV')" ./out/7
 ```
 
 Rarefaction plot shows how repertoire diversity is lost and restored during post-HSCT period. The output of ```ScanDatabase``` displays that CMV- and EBV-specific clonotypes start to dominate in the repertoire: they comprise ~4% of repertoire prior to HSCT, but increase more than 2-fold in post-HSCT period. Stackplot showing time course for the abundance of top 100 clonotypes is displayed below:

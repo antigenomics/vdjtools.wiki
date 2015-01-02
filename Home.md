@@ -1,6 +1,6 @@
 ## Introduction
 
-VDJtools is an open-source Java/Groovy-based framework designed to facilitate analysis of immune repertoire sequencing ([RepSeq](http://www.ncbi.nlm.nih.gov/pubmed/22043864)) data. VDJtools computes a wide set of statistics and is able to perform diverse cross-sample analysis. Both comprehensive tabular output and publication-ready plots are provided.
+VDJtools is an open-source Java/Groovy-based framework designed to facilitate analysis of immune repertoire sequencing ([RepSeq](http://www.ncbi.nlm.nih.gov/pubmed/22043864)) data. VDJtools computes a wide set of statistics and is able to perform various forms of cross-sample analysis. Both comprehensive tabular output and publication-ready plots are provided.
 
 During my experience with RepSeq data analysis I've found myself surrounded by an overwhelming number in-house scripts and was re-inventing the bicycle too many times. Therefore I've decided to organize those scripts that are (presumably) of most use into a library that could be easily maintained, distributed and executed.
 
@@ -32,7 +32,7 @@ The framework is currently capable to analyze the output of the following V-(D)-
 * [MiGEC](https://github.com/mikessh/migec)/[CdrBlast](https://github.com/mikessh/migec#4-cdrblast-batch)
 * [IgBlastWrapper](https://github.com/mikessh/igblastwrp)
 
-As well as a simple tab-delimited file, see [Input](https://github.com/mikessh/vdjtools/wiki/Input) section for details.
+As well as a _simple_ tab-delimited file, see [Input](https://github.com/mikessh/vdjtools/wiki/Input) section for details.
 
 **NOTE:**
 > Unfortunately, overwhelming number of RepSeq software doesn't allow grouping V-(D)-J junctions into a clonotype abundance tables. In theory the output of most RepSeq software could be collapsed to them, yet this is a tricky procedure involving heuristics for CDR3 sequence clustering. Moreover, it is quite painful to develop a parser for all the available software. It would also be more technically appropriate to implement it at the RepSeq processing software side. Therefore I've only focused on developing a wrapper for IgBlast, which provides very accurate V-(D)-J alignments. Any contributions on this [issue](https://github.com/mikessh/vdjtools/issues/13) are welcome!

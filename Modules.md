@@ -654,6 +654,7 @@ java -Xmx4G -jar vdjtools.jar FilterNonFunctional \
 |`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-e`|`--negative`||Negative filtering, i.e. only non-functional clonotypes are retained
+|`-c`|`--compress`|Compress output sample files
 |`-h`|`--help`||Display help message
 
 **Tabular output**
@@ -686,6 +687,7 @@ java -Xmx4G -jar vdjtools.jar Downsample \
 |`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-x`|`--num-reads`|integer|Number of reads to take. **Required**
+|`-c`|`--compress`|Compress output sample files
 |`-h`|`--help`||Display help message
 
 **Tabular output**
@@ -715,6 +717,8 @@ java -Xmx4G -jar vdjtools.jar ApplySampleAsFilter \
 |`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-i`|`--intersect-type`|string|Sample intersection rule. Defaults to `strict`. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-e`|`--negative`||Negative filtering, i.e. only clonotypes absent in sample _S_ are retained
+|`-c`|`--compress`|Compress output sample files
+|`-h`|`--help`||Display help message
 
 **Tabular output**
 
@@ -743,9 +747,10 @@ java -Xmx4G -jar vdjtools.jar ApplySampleAsFilter \
 |:-----------:|:-----------:|:----------:|------------
 |`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
-|`-i`|`--intersect-type`|string|Clonotype match rule. Defaults to `strict`. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
 |`-r`|`--ratio`|numeric|Parent-to-child clonotype frequency ratio for contamination filtering. Defaults to `20`
 ||`--low-mem`||Will process all sample pairs sequentially, avoiding loading all of them into memory. Slower but memory-efficient mode
+|`-c`|`--compress`|Compress output sample files
+|`-h`|`--help`||Display help message
 
 **Tabular output**
 
