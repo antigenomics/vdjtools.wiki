@@ -437,6 +437,8 @@ The second plot file with `.paired.[intersection type shorthand].table.collapsed
 
 [[/images/modules/intersect-pair-stack.png]]
 
+***
+
 ### BatchIntersectPair
 
 Performs clonotype list intersections between all possible pairs of provided samples. At least 3 samples should be provided. Note that this is one of most memory-demanding routines, as it will load all samples into memory at once (unless used with `--low-mem` option). While this tool provides only a tabular output, it should be used together with [BatchIntersectPairPlot](https://github.com/mikessh/vdjtools/wiki/Modules#batchintersectpairplot) which performs cluster analysis and visualization.
@@ -508,6 +510,8 @@ A table suffixed `intersect.batch.[intersection type shorthand].summary.txt` wit
 
 none
 
+***
+
 ### BatchIntersectPairPlot
 
 This routine provides cluster analysis and plotting for BatchIntersectPair output. Note that this routine requires 1) setting input file prefix same as the output prefix of BatchIntersectPair and 2) setting the same `-i` argument.
@@ -551,6 +555,8 @@ A plot showing the significance of sample distances within- and between-groups i
 
 [[/images/modules/intersect-batch-perms.png]]
 
+***
+
 ### IntersectSequential
 
 This routine performs an all-vs-all intersection between an ordered list of samples for clonotype tracking purposes. Users can specify clonotypes from which sample to trace, e.g. the pre-therapy sample. Alternatively, the output will contain all clonotypes present in at lease 2+ samples.
@@ -585,7 +591,7 @@ Summary table suffixed `sequential.[value of -i argument].summary.txt` is create
 |1_sample_id|First sample unique identifier
 |2_sample_id|Second sample unique identifier
 |value|Value of the intersection metric
-|metric|Metric type: `diversity`, `frequency` or `count`. Metrics correspond to the number of unique clonotypes, total frequency and total read count for clonotypes overlapping between first and second sample. In case tracking is on (`-x`), only clonotypes present in tracked sample are counted. 
+|metric|Metric type: `diversity`, `frequency` or `count`. Metrics correspond to the number of unique clonotypes, total frequency and total read count for clonotypes overlapping between first and second sample. In case tracking is on (`-x`), only clonotypes present in tracked sample are counted.
 |1_time|Time value for the first sample
 |2_time|Time value for the second sample
 |1_...|First sample metadata columns. See [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata) section
@@ -610,11 +616,19 @@ Two joint clonotype abundance tables with `sequential.[intersection type shortha
 
 **Graphical output**
 
+Summary table is visualized in a plot file suffixed `sequential.[value of -i argument].summary.pdf`.
+
 [[/images/modules/intersect-seq-summary.png]]
+
+A plot file with `.sequential.[intersection type shorthand].stackplot.pdf` suffix contains a clonotype abundance stack area plot. It shows details for top N clonotypes, as well as collapsed ("NotShown") and non-overlapping ("NonOverlapping") clonotypes. Clonotype CDR3 amino acid sequence is plotted against the sample where the clonotype reaches maximum abundance. Clonotypes are colored by the peak position of their abundance profile.
 
 [[/images/modules/intersect-seq-stackplot.png]]
 
+Clonotype abundance for top N clonotypes is also visualized using heatmap (`.sequential.[intersection type shorthand].heatplot.pdf`). It also includes a dendrogram showing the clustering of clonotype abundance profiles. suffix contains a clonotype abundance stack area plot. Clonotypes that are missing in a given sample are shown with grey.
+
 [[/images/modules/intersect-seq-heatplot.png]]
+
+***
 
 ### PoolSamples
 
