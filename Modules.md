@@ -25,11 +25,11 @@ Repertoire richness and diversity
 
 Clonotype overlap between samples
 
-*[IntersectPair](https://github.com/mikessh/vdjtools/wiki/Modules-intersection#intersectpair) Computes intersection between a pair of samples
-*[BatchIntersectPair](https://github.com/mikessh/vdjtools/wiki/Modules-intersection#batchintersectpair) Computes pairwise intersections for a list of samples
-*[BatchIntersectPairPlot](https://github.com/mikessh/vdjtools/wiki/Modules-intersection#batchintersectpairplot) Plots results of batch intersection
-*[IntersectSequential](https://github.com/mikessh/vdjtools/wiki/Modules-intersection#intersectsequential) Intersects an ordered list of samples
-*[PoolSamples](https://github.com/mikessh/vdjtools/wiki/Modules-intersection#poolsamples) Pools several samples together
+* [IntersectPair](https://github.com/mikessh/vdjtools/wiki/Modules-intersection#intersectpair) Computes intersection between a pair of samples
+* [BatchIntersectPair](https://github.com/mikessh/vdjtools/wiki/Modules-intersection#batchintersectpair) Computes pairwise intersections for a list of samples
+* [BatchIntersectPairPlot](https://github.com/mikessh/vdjtools/wiki/Modules-intersection#batchintersectpairplot) Plots results of batch intersection
+* [IntersectSequential](https://github.com/mikessh/vdjtools/wiki/Modules-intersection#intersectsequential) Intersects an ordered list of samples
+* [PoolSamples](https://github.com/mikessh/vdjtools/wiki/Modules-intersection#poolsamples) Pools several samples together
 
 ###[Manipulation](https://github.com/mikessh/vdjtools/wiki/Modules-manipulation)
 
