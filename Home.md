@@ -4,7 +4,7 @@ VDJtools is an open-source Java/Groovy-based framework designed to facilitate an
 
 To the best of our knowledge, currently there is no other software tool able to perform RepSeq post-analysis. Therefore most of the analysis of this kind is done using in-house scripts, which definitely leads to "re-inventing the bicycle" problem.
 
-The main aims of VDJtools are:
+The main aims of **VDJtools Project** are:
 
 * To ensure consistency between post-analysis methods and results
 * To save the time of bioinformaticians analyzing RepSeq data
