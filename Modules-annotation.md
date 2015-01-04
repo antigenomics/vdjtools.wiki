@@ -52,8 +52,8 @@ Detailed database query results will be also reported for each sample if `-d` is
 |subject_cdr3aa|Subject CDR3 amino acid sequence
 |subject_v|Subject Variable segment
 |subject_j|Subject Joining segment
-|v_match|Does Variable segment match?
-|j_match|Does Joining segment match?
+|v_match|`true` if Variable segments of query and subject clonotypes match
+|j_match|`true` if Joining segments of query and subject clonotypes match
 |mismatches|Comma-separated list of query->subject mismatches
 |...|Database fields corresponding to subject clonotype
 
