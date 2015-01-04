@@ -20,7 +20,6 @@
       * [IgBlast](https://github.com/mikessh/vdjtools/wiki/Input#igblast)
       * [Simple](https://github.com/mikessh/vdjtools/wiki/Input#simple)
    * [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata)
-   * [Intersection type](https://github.com/mikessh/vdjtools/wiki/Input#intersection-type)
 * [Analysis modules](https://github.com/mikessh/vdjtools/wiki/Modules)
    * [Basic](https://github.com/mikessh/vdjtools/wiki/Modules-basic)
       * [CalcBasicStats](https://github.com/mikessh/vdjtools/wiki/Modules-basic#calcbasicstats)
@@ -47,4 +46,5 @@
    * [Annotation](https://github.com/mikessh/vdjtools/wiki/Modules-annotation)
       * [ScanDatabase](https://github.com/mikessh/vdjtools/wiki/Modules-annotation#scandatabase)
    * [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+   * [Intersection type](https://github.com/mikessh/vdjtools/wiki/Modules#intersection-type)
 * [VDJviz](https://github.com/mikessh/vdjtools/wiki/VDJviz)
