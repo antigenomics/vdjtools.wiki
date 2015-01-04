@@ -165,18 +165,3 @@ Metadata is introduced to allow easy organizing files to be analyzed. VDJtools w
 * When performing tasks that involve modifying clonotype abundance tables themselves, such as down-sampling, VDJtools will also provide a copy of metadata file pointing to newly generated samples.
 
 * Newly generated metadata file would contain an additional ```..filter..``` column, which has a comma-separated list of filters that were applied. For example the downsample routine run with ```-n 50000``` will append ```ds:50000``` to the ```..filter..``` column. Note that this column name is reserved and should not be modified.
-
-## Intersection type
-
-Some of VDJtools routines require to define clonotype matching strategy. For example a common situation is when one is interested in calculating overlap between samples or estimating the extent of convergent recombination, which is the number of distinct nucleotide CDR3 sequences per one CDR3 amino acid sequence. The list of strategies is given below.
-
-|Shorthand|Rule|Note
-|---------|----|-----
-|strict|_CDR3nt_(AND)_V_(AND)_J_(AND)_SHMs_|Require full match for receptor nucleotide sequence
-|nt|_CDR3nt_| 
-|ntV|_CDR3nt_(AND)_V_| 
-|ntVJ|_CDR3nt_(AND)_V_(AND)_J_| 
-|aa|_CDR3aa_| 
-|aaV|_CDR3aa_(AND)_V_| 
-|aaVJ|_CDR3aa_(AND)_V_(AND)_J_| 
-|aa!nt|_CDR3aa_(AND)((NOT)_CDR3nt_)|Removes nearly all contamination bias from overlap results. Should not be used for samples from the same donor/tracking experiments
