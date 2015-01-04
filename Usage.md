@@ -31,6 +31,8 @@ Output prefix could be either an output directory name (if ended with ```/```) o
 
 There are several data bundles and shell scripts that cover most of VDJtools usage scenarios. All of the examples contain a folder with clonotype abundance tables (```samples/```) and a [metadata](https://github.com/mikessh/vdjtools/wiki/Metadata) file, as well as a shell script ```run.sh``` that contains a line-by-line execution of various VDJtools routines. The user should modify the shell script to ensure that ```$VDJTOOLS``` variable points to executable JAR file.
 
+***
+
 ### Aging
 
 [[/images/age-logo.jpg]]
@@ -86,6 +88,8 @@ Below is an example of ```CalcSegmentUsage``` graphical output:
 
 [[/images/age-vusage.png]]
 
+***
+
 ### Hematopoietic stem cell transfer (HSCT)
 
 [[/images/hsct-logo.jpg]]
@@ -126,6 +130,8 @@ $VDJTOOLS ScanDatabase $PARAMS -f --filter \
 Rarefaction plot shows how repertoire diversity is lost and restored during post-HSCT period. The output of ```ScanDatabase``` displays that CMV- and EBV-specific clonotypes start to dominate in the repertoire: they comprise ~4% of repertoire prior to HSCT, but increase more than 2-fold in post-HSCT period. Stackplot showing time course for the abundance of top 100 clonotypes is displayed below:
 
 [[/images/hsct-stackplot.png]]
+
+***
 
 ### Multiple sclerosis (MS)
 
