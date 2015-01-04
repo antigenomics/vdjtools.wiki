@@ -2,7 +2,14 @@
 
 VDJtools is an open-source Java/Groovy-based framework designed to facilitate analysis of immune repertoire sequencing ([RepSeq](http://www.ncbi.nlm.nih.gov/pubmed/22043864)) data. VDJtools computes a wide set of statistics and is able to perform various forms of cross-sample analysis. Both comprehensive tabular output and publication-ready plots are provided.
 
-During my experience with RepSeq data analysis I've found myself surrounded by an overwhelming number in-house scripts and was re-inventing the bicycle too many times. Therefore I've decided to organize those scripts that are (presumably) of most use into a library that could be easily maintained, distributed and executed.
+To the best of our knowledge, currently there is no other software tool able to perform RepSeq post-analysis. Therefore most of the analysis of this kind is done using in-house scripts, which definitely leads to "re-inventing the bicycle" problem.
+
+The main aims of VDJtools are:
+
+* To ensure consistency between post-analysis methods and results
+* To save the time of bioinformaticians analyzing RepSeq data
+* To create an API framework facilitating development of new RepSeq analysis applications
+* To provide a simple enough command line tool so it could be used by immunologists and biologists with little computational background
 
 ***
 
