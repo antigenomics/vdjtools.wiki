@@ -39,6 +39,7 @@ A summary table suffixed `annot.[database name].summary.txt` is generated. First
 |sample_diversity_in_matches|Number of unique clonotypes in the sample that matched clonotypes from the database
 |db_diversity_in_matches|Number of unique clonotypes in the database that matched clonotypes from the sample
 |sample_freq_in_matches|Overall frequency of unique clonotypes in the sample that matched clonotypes from the database
+|mean_matched_clone_size|Geometric mean of frequency of unique clonotypes in the sample that matched clonotypes from the database
 
 Detailed database query results will be also reported for each sample if `-d` is specified. Those tables are suffixed `annot.[database name].[sample id].txt` and contain the following columns.
 
