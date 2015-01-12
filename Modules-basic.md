@@ -28,7 +28,7 @@ The following table with `.basicstats.txt` suffix is generated,
 |count|Number of reads in a given sample
 |diversity|Number of clonotypes in a given sample
 |mean_frequency|Mean clonotype frequency
-|median_frequency|Median clonotype frequency
+|geomean_frequency|Geometric mean of clonotype frequency
 |nc_diversity|Number of non-coding clonotypes
 |nc_frequency|Frequency of reads that belong to non-coding clonotypes
 |mean_cdr3nt_length|Mean length of CDR3 nucleotide sequence. Weighted by clonotype frequency
