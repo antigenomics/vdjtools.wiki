@@ -41,14 +41,18 @@ install.packages(c("ggplot2","reshape2","grid",
 
 ## Compiling from source
 
-VDJtools could be compiled from source code using [Apache Maven](http://maven.apache.org/).
+VDJtools could be compiled from source code using [Apache Maven](http://maven.apache.org/). Compilation should be performed under Java v1.7.
 
-The only dependency that needs to be manually installed is [VDJdb](https://github.com/mikessh/vdjdb), used for clonotype annotation purposes:
+The only dependencies that need to be manually installed are [VDJdb](https://github.com/mikessh/vdjdb) and [MiLib](https://github.com/milaboratory/milib), used for clonotype annotation purposes:
+
 ```bash
+git clone --branch 1.0 --depth 1 https://github.com/milaboratory/milib.git
+cd milib && mvn clean install && cd ..
 git clone https://github.com/mikessh/vdjdb.git
 cd vdjdb
 mvn clean install
 ```
+
 Then proceed with compiling VDJtools itself:
 ```bash
 git clone https://github.com/mikessh/vdjtools.git
