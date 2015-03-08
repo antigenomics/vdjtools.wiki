@@ -32,6 +32,8 @@ VDJtools also supports parsing somatic hypermutations (*SHMs*) in antibody seque
 
 VDJtools could also read [gzip](http://www.gzip.org/)-compressed files, such files should have an ```.gz``` suffix. VDJtools currently supports four input types, specified by a mandatory ```-S``` argument, with the following table layouts.
 
+---
+
 ### MiTCR `-S mitcr`
 
 Output from [MiTCR](mitcr.milaboratory.com) software in ```full``` mode can be used without any pre-processing. The table should start with **two header lines** (default MiTCR output stores processing options and version in the first line), which are skipped by VDJtools. Clonotypes are then listed one at a line. Fields marked as &lt;unused&gt; are skipped by VDJtools but are necessary for correct table layout.
@@ -60,6 +62,8 @@ Table example:
 
 To use this input type execute VDJtools routines with ```-S mitcr``` argument.
 
+---
+
 ### MiGEC `-S migec`
 
 Default output of [MiGEC](https://github.com/mikessh/migec) software can be directly used with VDJtools. The table should start with a **single header line**. The table should have the following columns:
@@ -80,6 +84,8 @@ Default output of [MiGEC](https://github.com/mikessh/migec) software can be dire
 |10                        |.                          |.                         |31
 
 To use this input type execute VDJtools routines with ```-S migec``` argument.
+
+---
 
 ### IgBlast `-S igblast`
 
@@ -118,6 +124,8 @@ As IgBlast doesn't provide means for clonotype abundance table generation, I wro
 See the IgBlastWrapper repository for details on hypermutation encoding.
 To use this input type execute VDJtools routines with ```-S igblast``` argument.
 
+---
+
 ### ImmunoSEQ `-S immunoseq`
 
 Due to the fact that more than 90% of recently published RepSeq studies were performed using immunoSEQ &trade; assay, we have implemented parsing of clonotype tables as returned by Adaptive Biotechnologies &trade;.
@@ -129,6 +137,8 @@ Due to the fact that more than 90% of recently published RepSeq studies were per
 * Clonotype tables in this format initially are missing CDR3 nucleotide sequence. Instead, they have an entire sequencing read (first column). Therefore, we have implemented additional algorithms for CDR3 extraction and "virtual" translation for out-of-frame clonotypes.
 
   > Note that many clonotype entries are dropped as they contain an incomplete CDR3 sequence, which is due to short reads used in immunoSEQ &trade; assay.
+
+---
 
 ### Simple `-S simple`
 
