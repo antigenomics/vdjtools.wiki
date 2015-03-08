@@ -152,6 +152,8 @@ Simple format is a lightweight clonotype abundance table format that allows to u
 
 To use this input type execute VDJtools routines with ```-S simple``` argument.
 
+---
+
 ## Metadata
 
 Most VDJtools routines could be run with a sample batch. In this case the paths for the sample files to be analyzed could be provided via command line, but a more elegant solution is to specify a metadata file via ```-m``` option. Basic guidelines for creating metadata file are the following.
