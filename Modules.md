@@ -39,6 +39,7 @@ Filtering and resampling
 * [DownSample](https://github.com/mikessh/vdjtools/wiki/Modules-manipulation#downsample) Performs down-sampling
 * [ApplySampleAsFilter](https://github.com/mikessh/vdjtools/wiki/Modules-manipulation#applysampleasfilter) Given a list of samples filters clonotypes that are present in a specified sample
 * [Decontaminate](https://github.com/mikessh/vdjtools/wiki/Modules-manipulation#decontaminate) Filters possible cross-sample contamination
+* [Convert](https://github.com/mikessh/vdjtools/wiki/Modules-manipulation#convert) Converts from one software format to another
 
 ###[Annotation](https://github.com/mikessh/vdjtools/wiki/Modules-annotation)
 
