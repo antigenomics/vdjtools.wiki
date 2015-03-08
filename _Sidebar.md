@@ -44,6 +44,7 @@
       * [DownSample](https://github.com/mikessh/vdjtools/wiki/Modules-manipulation#downsample)
       * [ApplySampleAsFilter](https://github.com/mikessh/vdjtools/wiki/Modules-manipulation#applysampleasfilter)
       * [Decontaminate](https://github.com/mikessh/vdjtools/wiki/Modules-manipulation#decontaminate)
+      * [Convert](https://github.com/mikessh/vdjtools/wiki/Modules-manipulation#covert)
    * [Annotation](https://github.com/mikessh/vdjtools/wiki/Modules-annotation)
       * [ScanDatabase](https://github.com/mikessh/vdjtools/wiki/Modules-annotation#scandatabase)
    * [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
