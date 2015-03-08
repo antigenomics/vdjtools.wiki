@@ -1,38 +1,40 @@
 ## Formats
 
-Raw reads with mapped V-(D)-J junctions should assembled into clonotypes by the RepSeq processing software prior to post-analysis using VDJtools. VDJtools supports input files in form of tab-delimited clonotype abundance tables. To fully characterize a **clonotype**, the following fields are required:
+Raw reads with mapped V-(D)-J junctions should assembled into clonotypes by the RepSeq processing software prior to post-analysis using VDJtools. VDJtools supports input files in form of tab-delimited clonotype abundance tables.
 
-* Variable (*V*) segment name
+* To fully characterize a **clonotype**, the following fields are required:
 
-* Diversity (*D*) segment name for some of the receptor chains (TRB, TRD and IGH)
+  * Variable (*V*) segment name
 
-* Joining (*J*) segment name
+  * Diversity (*D*) segment name for some of the receptor chains (TRB, TRD and IGH)
 
-> NOTE: in case a comma separated list of segment names is provided, only the first one is selected
+  * Joining (*J*) segment name
 
-* Complementarity determining region 3 nucleotide sequence (*CDR3nt*)
+    > NOTE: in case a comma separated list of segment names is provided, only the first one is selected
 
-* CDR3 amino acid sequence (*CDR3aa*)
+  * Complementarity determining region 3 nucleotide sequence (*CDR3nt*)
 
-   * In case of non-coding nucleotide sequences, the convention is to translate both starting from V segment and backwards from J segment up to the CDR3 mid point, producing sequence like ```CASSLAgg?TNEKFF``` where ```gg?``` marks the incomplete codon (MiGEC). This could also be replaced by ```~``` symbol (MiTCR).
+  * CDR3 amino acid sequence (*CDR3aa*)
 
-Clonotype **abundance** data is provided in the following fields:
+  * In case of non-coding nucleotide sequences, the convention is to translate both starting from V segment and backwards from J segment up to the CDR3 mid point, producing sequence like ```CASSLAgg?TNEKFF``` where ```gg?``` marks the incomplete codon (MiGEC). An alternative symbol ```~``` is used to mark out-of-frame events in MiTCR.
 
-* *Count*: number of reads or cDNA/DNA molecules in case [UMIs](https://github.com/mikessh/migec#migec-molecular-identifier-group-based-error-correction-pipeline) are used.
+* Clonotype **abundance** data is provided in the following fields:
 
-* *Frequency*: the share of clonotype in the sample. While seemingly redundant, this property is left for compatibility with cases when the sample represents a subset of another one, e.g. clonotypes from PBMCs filtered by intersection with lymph node clonotypes.
+  * *Count*: number of reads or cDNA/DNA molecules in case [UMIs](https://github.com/mikessh/migec#migec-molecular-identifier-group-based-error-correction-pipeline) are used.
 
-The following fields are optional, but are used for computing various statistics and visualization:
+  * *Frequency*: the share of clonotype in the sample. While seemingly redundant, this property is left for compatibility with cases when the sample represents a subset of another one, e.g. clonotypes from PBMCs filtered by intersection with lymph node clonotypes.
 
-* *Vend*, *Dstart*, *Dend* and *Jstart* - marking V, D and J segment boundaries within CDR3 nucleotide sequence
+* The following fields are optional, but are used for computing various statistics and visualization:
+
+  * *Vend*, *Dstart*, *Dend* and *Jstart* - marking V, D and J segment boundaries within CDR3 nucleotide sequence
 
 VDJtools also supports parsing somatic hypermutations (*SHMs*) in antibody sequences, as hypermutation analysis modules are planned to be added in future versions.
 
 VDJtools could also read [gzip](http://www.gzip.org/)-compressed files, such files should have an ```.gz``` suffix. VDJtools currently supports four input types, specified by a mandatory ```-S``` argument, with the following table layouts.
 
-### MiTCR
+### MiTCR `-S mitcr`
 
-Output from [MiTCR](mitcr.milaboratory.com) software in ```full``` mode can be used without any pre-processing. The table shoul start with **two header lines** (default MiTCR output stores processing options and version in the first line), which are skipped by VDJtools. Clonotypes are then listed one at a line. Fields marked as &lt;unused&gt; are skipped by VDJtools but are necessary for correct table layout.
+Output from [MiTCR](mitcr.milaboratory.com) software in ```full``` mode can be used without any pre-processing. The table should start with **two header lines** (default MiTCR output stores processing options and version in the first line), which are skipped by VDJtools. Clonotypes are then listed one at a line. Fields marked as &lt;unused&gt; are skipped by VDJtools but are necessary for correct table layout.
 
 Table example:
 
@@ -58,7 +60,7 @@ Table example:
 
 To use this input type execute VDJtools routines with ```-S mitcr``` argument.
 
-### MiGEC
+### MiGEC `-S migec`
 
 Default output of [MiGEC](https://github.com/mikessh/migec) software can be directly used with VDJtools. The table should start with a **single header line**. The table should have the following columns:
 
@@ -79,7 +81,7 @@ Default output of [MiGEC](https://github.com/mikessh/migec) software can be dire
 
 To use this input type execute VDJtools routines with ```-S migec``` argument.
 
-### IgBlast
+### IgBlast `-S igblast`
 
 As IgBlast doesn't provide means for clonotype abundance table generation, I wrote a small wrapper to handle this task (see [IgBlastWrapper](https://github.com/mikessh/igblastwrp) repository). IgBlastWrapper should be run with ```-l 2``` argument to generate the full table.
 
@@ -116,19 +118,36 @@ As IgBlast doesn't provide means for clonotype abundance table generation, I wro
 See the IgBlastWrapper repository for details on hypermutation encoding.
 To use this input type execute VDJtools routines with ```-S igblast``` argument.
 
-### Simple
+### ImmunoSEQ `-S immunoseq`
 
-Simple format is a lightweight clonotype abundance table format that allows to use data that was generated with software not currently supported by VDJtools / in-house processed data / incomplete data.
+Due to the fact that more than 90% of recently published RepSeq studies were performed using immunoSEQ &trade; assay, we have implemented parsing of clonotype tables as returned by Adaptive Biotechnologies &trade;.
+
+* Example datasets in this format could be found in the [Supplementary Data](http://ard.bmj.com/content/suppl/2014/12/11/annrheumdis-2014-206226.DC1/annrheumdis-2014-206226supp_tcr-primary-data.zip) of Spreafico R *et al.* Ann Rheum Dis. 2014.
+
+* As always, we are using V/J segment information only at the family level, as many of the clonotypes miss segment (`-X`) and allele (`-X*0Y`) information. The clonotype table is then collapsed to handle unique V/J/CDR3 entries.
+
+* Clonotype tables in this format initially are missing CDR3 nucleotide sequence. Instead, they have an entire sequencing read (first column). Therefore, we have implemented additional algorithms for CDR3 extraction and "virtual" translation for out-of-frame clonotypes.
+
+  > Note that many clonotype entries are dropped as they contain an incomplete CDR3 sequence, which is due to short reads used in immunoSEQ &trade; assay.
+
+### Simple `-S simple`
+
+Simple format is a lightweight clonotype abundance table format that allows to use data that was generated with software not currently supported by VDJtools / in-house processed data / incomplete data. Header line (if present) should begin with `#` symbol. Columns 8-11 are optional.
 
 |column1|column2|column3|column4
 |-------|-------|-------|-------
-|count|frequency|CDR3nt|CDR3aa
+|#count|frequency|CDR3nt|CDR3aa
 |1176|9.90E-02|TGTGCCAGC...AAGCTTTCTTT|CASTVDSLDTEAFF
 
 |column5|column6|column7
 |-------|-------|-------
 |V|D|J
 |TRBV12-4|.|TRBJ1-1
+
+|column8|column9|column10|column11
+|-------|-------|--------|--------
+|vEnd   |dStart |dEnd    |jStart
+|16     |18     |26      |31
 
 
 To use this input type execute VDJtools routines with ```-S simple``` argument.
