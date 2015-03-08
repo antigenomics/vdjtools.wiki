@@ -44,6 +44,7 @@ As well as a _simple_ tab-delimited file, see [Input](https://github.com/mikessh
 
 **NOTE:**
 > Unfortunately, overwhelming number of RepSeq software doesn't allow grouping V-(D)-J junctions into a clonotype abundance tables. In theory the output of most RepSeq software could be collapsed to them, yet this is a tricky procedure involving heuristics for CDR3 sequence clustering. Moreover, it is quite painful to develop a parser for all the available software. It would also be more technically appropriate to implement it at the RepSeq processing software side. Therefore I've only focused on developing a wrapper for IgBlast, which provides very accurate V-(D)-J alignments. Any contributions on this [issue](https://github.com/mikessh/vdjtools/issues/13) are welcome!
+
 > We also do not guarantee compatibility for output of proprietary/closed-source software. We can only indicate the version that is supported, in case version information is provided by software developer.
 
 ***
