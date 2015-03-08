@@ -127,3 +127,36 @@ Outputs filtered samples to the path specified by output prefix and creates a co
 **Graphical output**
 
 none
+
+***
+
+### Convert
+
+Converts a sample from one RepSeq software format to another. Converting to the same format can be used to groom and fix the sample:
+* Perform *in silico* translation for out-of-frame sequences and discard clonotypes with incomplete CDR3 for immunoSEQ&trade; data
+* Collapse by-read output produced by some RepSeq software (e.g. IMGT-V/QUEST)
+
+**Command line usage**
+
+```
+java -Xmx4G -jar vdjtools.jar Convert \
+[options] [sample1.txt sample2.txt ... if -m is not specified] output_prefix
+```
+
+**Parameters**
+
+|Shorthand | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Long&nbsp;name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Argument | Description
+|:-----------:|:-----------:|:----------:|------------
+|`-S`|`--software`|string|Input format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-S2`|`--software2`|string|Output format. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-m`|`--metadata`|path|Path to metadata file. See [Common parameters](https://github.com/mikessh/vdjtools/wiki/Modules#common-parameters)
+|`-c`|`--compress`||Compress output sample files
+|`-h`|`--help`||Display help message
+
+**Tabular output**
+
+Outputs filtered samples to the path specified by output prefix and creates a corresponding metadata file. Will also append `convert:[-S value]:[-S2 value]` to `..filter..` metadata column.
+
+**Graphical output**
+
+none
