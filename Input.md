@@ -130,7 +130,7 @@ To use this input type execute VDJtools routines with ```-S igblast``` argument.
 
 Due to the fact that more than 90% of recently published RepSeq studies were performed using immunoSEQ&trade; assay, we have implemented parsing of clonotype tables as returned by Adaptive Biotechnologies&trade;.
 
-* Example datasets in this format could be found in the [Supplementary Data](http://ard.bmj.com/content/suppl/2014/12/11/annrheumdis-2014-206226.DC1/annrheumdis-2014-206226supp_tcr-primary-data.zip) of Spreafico R *et al.* Ann Rheum Dis. 2014.
+* Example datasets in this format could be found in the [Supplementary Data](http://ard.bmj.com/content/suppl/2014/12/11/annrheumdis-2014-206226.DC1/annrheumdis-2014-206226supp_tcr-primary-data.zip) section of [Spreafico R *et al.* Ann Rheum Dis. 2014](http://ard.bmj.com/content/early/2014/12/11/annrheumdis-2014-206226.full).
 
 * As always, we are using V/J segment information only at the family level, as many of the clonotypes miss segment (`-X`) and allele (`-X*0Y`) information. The clonotype table is then collapsed to handle unique V/J/CDR3 entries.
 
