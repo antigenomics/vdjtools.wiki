@@ -132,7 +132,7 @@ Due to the fact that more than 90% of recently published RepSeq studies were per
 
 * Example datasets in this format could be found in the [Supplementary Data](http://ard.bmj.com/content/suppl/2014/12/11/annrheumdis-2014-206226.DC1/annrheumdis-2014-206226supp_tcr-primary-data.zip) section of [Spreafico R *et al.* Ann Rheum Dis. 2014](http://ard.bmj.com/content/early/2014/12/11/annrheumdis-2014-206226.full).
 
-* Column header information could be found at p24 of the corresponding [manual](https://clients.adaptivebiotech.com/assets/downloads/immunoSEQ_AnalyzerManual.pdf).
+* Column header information could be found at **page 24** of the corresponding [manual](https://clients.adaptivebiotech.com/assets/downloads/immunoSEQ_AnalyzerManual.pdf).
 
 * As always, we are using V/J segment information only at the family level, as many of the clonotypes miss segment (`-X`) and allele (`-X*0Y`) information. The clonotype table is then collapsed to handle unique V/J/CDR3 entries.
 
