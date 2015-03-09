@@ -38,7 +38,7 @@ The framework is currently capable to analyze the output of the following V-(D)-
 * [MiTCR](http://mitcr.milaboratory.com/)
 * [MiGEC](https://github.com/mikessh/migec)/[CdrBlast](https://github.com/mikessh/migec#4-cdrblast-batch)
 * [IgBlastWrapper](https://github.com/mikessh/igblastwrp)
-* [ImmunoSEQ&trade;](http://www.adaptivebiotech.com/content/immunoseq-0)
+* [ImmunoSEQ](http://www.adaptivebiotech.com/content/immunoseq-0)
 
 As well as a _simple_ tab-delimited file, see [Input](https://github.com/mikessh/vdjtools/wiki/Input) section for details.
 
