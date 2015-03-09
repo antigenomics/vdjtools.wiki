@@ -18,7 +18,7 @@
       * [MiTCR](https://github.com/mikessh/vdjtools/wiki/Input#mitcr--s-mitcr)
       * [MiGEC](https://github.com/mikessh/vdjtools/wiki/Input#migec--s-migec)
       * [IgBlast](https://github.com/mikessh/vdjtools/wiki/Input#igblast--s-igblast)
-      * [immunoSEQ&trade;](https://github.com/mikessh/vdjtools/wiki/Input#immunoseq--s-immunoseq)
+      * [immunoSEQ](https://github.com/mikessh/vdjtools/wiki/Input#immunoseq--s-immunoseq)
       * [Simple](https://github.com/mikessh/vdjtools/wiki/Input#simple--s-simple)
    * [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata)
 * [Analysis modules](https://github.com/mikessh/vdjtools/wiki/Modules)
