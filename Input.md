@@ -128,7 +128,7 @@ To use this input type execute VDJtools routines with ```-S igblast``` argument.
 
 ### ImmunoSEQ `-S immunoseq`
 
-Due to the fact that more than 90% of recently published RepSeq studies were performed using immunoSEQ&trade; assay, we have implemented parsing of clonotype tables as returned by Adaptive Biotechnologies&trade;.
+Due to the fact that more than 90% of recently published RepSeq studies were performed using [immunoSEQ](http://www.adaptivebiotech.com/content/immunoseq-0) assay, we have implemented parsing of clonotype tables as returned by [Adaptive Biotechnologies](http://www.adaptivebiotech.com/).
 
 * Example datasets in this format could be found in the [Supplementary Data](http://ard.bmj.com/content/suppl/2014/12/11/annrheumdis-2014-206226.DC1/annrheumdis-2014-206226supp_tcr-primary-data.zip) section of [Spreafico R *et al.* Ann Rheum Dis. 2014](http://ard.bmj.com/content/early/2014/12/11/annrheumdis-2014-206226.full).
 
