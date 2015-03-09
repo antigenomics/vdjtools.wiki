@@ -138,7 +138,7 @@ Due to the fact that more than 90% of recently published RepSeq studies were per
 
 * Clonotype tables in this format initially are missing CDR3 nucleotide sequence. Instead, they have an entire sequencing read (first column). Therefore, we have implemented additional algorithms for CDR3 extraction and "virtual" translation for out-of-frame clonotypes.
 
-  > Note that many clonotype entries are dropped as they contain an incomplete CDR3 sequence, which is due to short reads used in immunoSEQ&trade; assay.
+  > Note that many clonotype entries are dropped as they contain an incomplete CDR3 sequence (lacking J segment), which is due to short reads used in immunoSEQ assay, see this [blog post](http://www.immunoseq.com/comparing-adaptive-data-and-imgt-data-on-cdr3-region-amino-acid-sequences/) for details.
 
 ---
 
