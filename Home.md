@@ -59,3 +59,4 @@ As well as a _simple_ tab-delimited file, see [Input](https://github.com/mikessh
    * Visualization of hypermutation graphs 
 * Working with CDR3 amino acid sequence motifs
    * Implementation of PWM analysis framework
+   * Motif discovery and refinement
