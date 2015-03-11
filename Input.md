@@ -144,7 +144,7 @@ Due to the fact that more than 90% of recently published RepSeq studies were per
 
 ### IMGT/HighV-QUEST `-S imgthighvquest`
 
-Another commonly used RepSeq processing tool is [IMGT/HighV-QUEST](http://www.imgt.org/IMGTindex/IMGTHighV-QUEST.html) web server. Note that the output for each submission consists of several files and only `6_Junction_???.txt` should be used as an input for VDJtools. Please refer to the official [documentation](http://www.imgt.org/HighV-QUEST/help.action?section=doc) to see the description of more than a hundred of output columns.
+Another commonly used RepSeq processing tool is [IMGT/HighV-QUEST](http://www.imgt.org/IMGTindex/IMGTHighV-QUEST.html) web server. Note that the output for each submission consists of several files and only `6_Junction_(chain)_(sx)_(date).txt` should be used as an input for VDJtools. Please refer to the official [documentation](http://www.imgt.org/HighV-QUEST/help.action?section=doc) to see the description of more than a hundred of output columns.
 
 ---
 
