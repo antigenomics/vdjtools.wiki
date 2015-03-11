@@ -89,7 +89,7 @@ To use this input type execute VDJtools routines with ```-S migec``` argument.
 
 ### IgBlast `-S igblast`
 
-As IgBlast doesn't provide means for clonotype abundance table generation, I wrote a small wrapper to handle this task (see [IgBlastWrapper](https://github.com/mikessh/igblastwrp) repository). IgBlastWrapper should be run with ```-l 2``` argument to generate the full table.
+As IgBlast doesn't provide means for clonotype abundance table generation, we have implemented a wrapper to handle this task (see [IgBlastWrapper](https://github.com/mikessh/igblastwrp) repository). IgBlastWrapper should be run with ```-l 2``` argument to generate the full table.
 
 |column1|column2|column3|column4
 |-------|-------|-------|--------
@@ -139,6 +139,12 @@ Due to the fact that more than 90% of recently published RepSeq studies were per
 * Clonotype tables in this format initially are missing CDR3 nucleotide sequence. Instead, they have an entire sequencing read (first column). Therefore, we have implemented additional algorithms for CDR3 extraction and "virtual" translation for out-of-frame clonotypes.
 
   > Note that many clonotype entries are dropped as they contain an incomplete CDR3 sequence (lacking J segment), which is due to short reads used in immunoSEQ assay, see this [blog post](http://www.immunoseq.com/comparing-adaptive-data-and-imgt-data-on-cdr3-region-amino-acid-sequences/) for details.
+
+---
+
+### IMGT/HighV-QUEST `-S imgthighvquest`
+
+Another commonly used RepSeq processing tool is [IMGT/HighV-QUEST](http://www.imgt.org/IMGTindex/IMGTHighV-QUEST.html) web server. Note that the output for each submission consists of several files and only `6_Junction_???.txt` should be used as an input for VDJtools. Please refer to the official [documentation](http://www.imgt.org/HighV-QUEST/help.action?section=doc) to see the description of more than a hundred of output columns.
 
 ---
 
