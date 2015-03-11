@@ -32,6 +32,8 @@ VDJtools also supports parsing somatic hypermutations (*SHMs*) in antibody seque
 
 VDJtools could also read [gzip](http://www.gzip.org/)-compressed files, such files should have an ```.gz``` suffix. VDJtools currently supports four input types, specified by a mandatory ```-S``` argument, with the following table layouts.
 
+VDJtools does not support multiple input formats, so samples should first be converted to a common format (e.g. Simple) with the [Convert](https://github.com/mikessh/vdjtools/wiki/Modules-manipulation#convert) routine.
+
 ---
 
 ### MiTCR `-S mitcr`
