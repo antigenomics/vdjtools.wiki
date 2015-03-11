@@ -39,8 +39,9 @@ The framework is currently capable to analyze the output of the following V-(D)-
 * [MiGEC](https://github.com/mikessh/migec)/[CdrBlast](https://github.com/mikessh/migec#4-cdrblast-batch)
 * [IgBlastWrapper](https://github.com/mikessh/igblastwrp)
 * [ImmunoSEQ](http://www.adaptivebiotech.com/content/immunoseq-0)
+* [IMGT/HighV-QUEST](https://github.com/mikessh/vdjtools/wiki/Input#imgthighv-quest--s-imgthighvquest)
 
-As well as a _simple_ tab-delimited file, see [Input](https://github.com/mikessh/vdjtools/wiki/Input) section for details.
+As well as a _simple_ tab-delimited file containing all the columns necessary for analysis, see [Input](https://github.com/mikessh/vdjtools/wiki/Input) section for details.
 
 **NOTE:**
 > Unfortunately, overwhelming number of RepSeq software doesn't allow grouping V-(D)-J junctions into a clonotype abundance tables. In theory the output of most RepSeq software could be collapsed to them, yet this is a tricky procedure involving heuristics for CDR3 sequence clustering. Moreover, it is quite painful to develop a parser for all the available software. It would also be more technically appropriate to implement it at the RepSeq processing software side. Therefore I've only focused on developing a wrapper for IgBlast, which provides very accurate V-(D)-J alignments. Any contributions on this [issue](https://github.com/mikessh/vdjtools/issues/13) are welcome!
