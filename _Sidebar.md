@@ -19,6 +19,7 @@
       * [MiGEC](https://github.com/mikessh/vdjtools/wiki/Input#migec--s-migec)
       * [IgBlast](https://github.com/mikessh/vdjtools/wiki/Input#igblast--s-igblast)
       * [ImmunoSEQ](https://github.com/mikessh/vdjtools/wiki/Input#immunoseq--s-immunoseq)
+      * [IMGT/HighV-QUEST](https://github.com/mikessh/vdjtools/wiki/Input#imgthighv-quest--s-imgthighvquest)
       * [Simple](https://github.com/mikessh/vdjtools/wiki/Input#simple--s-simple)
    * [Metadata](https://github.com/mikessh/vdjtools/wiki/Input#metadata)
 * [Analysis modules](https://github.com/mikessh/vdjtools/wiki/Modules)
